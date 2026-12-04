@@ -35,3 +35,60 @@
 | [Three-model China scene comparison](../README.md#case-31) | scene recording | [@RezAIT00](https://x.com/RezAIT00) | 2026-11-25 |
 | [Exploded-view Roadster animation](../README.md#case-32) | scene recording | [@Mr_Salio](https://x.com/Mr_Salio) | 2026-11-24 |
 | [Pelican ride at dusk](../README.md#case-33) | video recording | [@GKev1n](https://x.com/GKev1n) | 2026-11-24 |
+| [Nighttime render comparison](../README.md#case-34) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-12-03 |
+| [A launch film for Earth](../README.md#case-35) | video recording | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | 2026-12-03 |
+| [Gingerbread figure comparison](../README.md#case-36) | scene recording | [@0xRhinoX](https://x.com/0xRhinoX) | 2026-12-03 |
+| [Samurai animation comparison](../README.md#case-37) | scene recording | [@0xOrionVega](https://x.com/0xOrionVega) | 2026-12-03 |
+| [Aura Farm short](../README.md#case-38) | video recording | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ) | 2026-12-03 |
+| [Reflective sphere animation](../README.md#case-39) | video recording | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ) | 2026-12-03 |
+| [Storybook ocean animation](../README.md#case-40) | video recording | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ) | 2026-12-02 |
+| [Vehicle scene comparison](../README.md#case-41) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-12-02 |
+| [Ship of the line comparison](../README.md#case-42) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-12-02 |
+| [Statue of Liberty comparison](../README.md#case-43) | scene recording | [@masamunecode](https://x.com/masamunecode) | 2026-12-02 |
+| [Character prompt revisions](../README.md#case-44) | scene recording | [@0xCodder](https://x.com/0xCodder) | 2026-12-02 |
+| [Grinch prompt revisions](../README.md#case-45) | scene recording | [@0xRhinoX](https://x.com/0xRhinoX) | 2026-12-02 |
+| [Cat-ear character revisions](../README.md#case-46) | scene recording | [@0xOrionVega](https://x.com/0xOrionVega) | 2026-12-02 |
+| [Catgirl Blender comparison](../README.md#case-47) | scene recording | [@semichenkko](https://x.com/semichenkko) | 2026-12-02 |
+| [Rough terrain vehicle comparison](../README.md#case-48) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-12-02 |
+| [Character rigging and cloth motion](../README.md#case-49) | scene recording | [@zuvexxx](https://x.com/zuvexxx) | 2026-12-02 |
+| [B-25 engine explainer](../README.md#case-50) | video recording | [@exploraX_](https://x.com/exploraX_) | 2026-12-02 |
+| [Orbital spaceship comparison](../README.md#case-51) | scene recording | [@vib3coded](https://x.com/vib3coded) | 2026-12-02 |
+| [Polar explorer figurine](../README.md#case-52) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-12-02 |
+| [Weathered bronze helmet comparison](../README.md#case-53) | scene recording | [@Marlenuii](https://x.com/Marlenuii) | 2026-12-02 |
+| [Skins concept ad](../README.md#case-54) | video recording | [@Pulkit_Kudiwal](https://x.com/Pulkit_Kudiwal) | 2026-12-02 |
+| [The World in Reverse](../README.md#case-55) | video recording | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | 2026-12-02 |
+| [Mirror Sea cycling scene](../README.md#case-56) | scene recording | [@leo114119](https://x.com/leo114119) | 2026-12-02 |
+| [Wooded road render comparison](../README.md#case-57) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-12-01 |
+| [Cybertruck in Blender and Three.js](../README.md#case-58) | scene recording | [@shmopixbzn](https://x.com/shmopixbzn) | 2026-12-01 |
+| [Anime swordswoman prompt revisions](../README.md#case-59) | scene recording | [@0xOrionVega](https://x.com/0xOrionVega) | 2026-12-01 |
+| [Nefertiti sculpture comparison](../README.md#case-60) | scene recording | [@masamunecode](https://x.com/masamunecode) | 2026-12-01 |
+| [Santa prompt revisions](../README.md#case-61) | scene recording | [@0xRhinoX](https://x.com/0xRhinoX) | 2026-12-01 |
+| [Snowy terrain comparison](../README.md#case-62) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-12-01 |
+| [WALL-E model comparison](../README.md#case-63) | scene recording | [@0xCodder](https://x.com/0xCodder) | 2026-12-01 |
+| [LEGO fighter pilot comparison](../README.md#case-64) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-12-01 |
+| [Astronaut sculpture comparison](../README.md#case-65) | scene recording | [@0xbobaaa](https://x.com/0xbobaaa) | 2026-12-01 |
+| [Camouflaged tank in Blender and HTML](../README.md#case-66) | scene recording | [@shmopixbzn](https://x.com/shmopixbzn) | 2026-12-01 |
+| [Forest road lighting comparison](../README.md#case-67) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-12-01 |
+| [Hazmat diver across three workflows](../README.md#case-68) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-12-01 |
+| [Ancient Rome reconstruction comparison](../README.md#case-69) | scene recording | [@JamesMalsawm](https://x.com/JamesMalsawm) | 2026-12-01 |
+| [Baymax Blender comparison](../README.md#case-70) | scene recording | [@0xCodder](https://x.com/0xCodder) | 2026-11-30 |
+| [Huggy Wuggy prompt revisions](../README.md#case-71) | scene recording | [@semichenkko](https://x.com/semichenkko) | 2026-11-30 |
+| [Vintage diving suit comparison](../README.md#case-72) | scene recording | [@vib3coded](https://x.com/vib3coded) | 2026-11-30 |
+| [Michelangelo’s David comparison](../README.md#case-73) | scene recording | [@0xRhinoX](https://x.com/0xRhinoX) | 2026-11-30 |
+| [Blender penguin short](../README.md#case-74) | video recording | [@chetaslua](https://x.com/chetaslua) | 2026-11-30 |
+| [Airline pilot figurine comparison](../README.md#case-75) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-11-30 |
+| [Snow helicopter scene comparison](../README.md#case-76) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-11-30 |
+| [Desert off-road vehicle comparison](../README.md#case-77) | scene recording | [@realdrovex](https://x.com/realdrovex) | 2026-11-30 |
+| [Three.js anti-gravity racing](../README.md#case-78) | game recording | [@vib3coded](https://x.com/vib3coded) | 2026-11-30 |
+| [Antique pocket watch comparison](../README.md#case-79) | scene recording | [@Marlenuii](https://x.com/Marlenuii) | 2026-11-30 |
+| [Dragon Ball code animation](../README.md#case-80) | video recording | [@chetaslua](https://x.com/chetaslua) | 2026-11-30 |
+| [Chameleon Blender comparison](../README.md#case-81) | scene recording | [@AIMind_Ai](https://x.com/AIMind_Ai) | 2026-11-30 |
+| [Construction worker figurine comparison](../README.md#case-82) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-11-30 |
+| [Nighttime rotorcraft comparison](../README.md#case-83) | scene recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-11-30 |
+| [Knight armor comparison](../README.md#case-84) | scene recording | [@andreysuperior](https://x.com/andreysuperior) | 2026-11-30 |
+| [Strike Labs concept ad](../README.md#case-85) | video recording | [@Pulkit_Kudiwal](https://x.com/Pulkit_Kudiwal) | 2026-11-30 |
+| [Armoured vehicle in Blender and Three.js](../README.md#case-86) | scene recording | [@shmopixbzn](https://x.com/shmopixbzn) | 2026-11-29 |
+| [PzH 2000 Three.js comparison](../README.md#case-87) | scene recording | [@vib3coded](https://x.com/vib3coded) | 2026-11-29 |
+| [Samurai kabuto and mask comparison](../README.md#case-88) | scene recording | [@0xOrionVega](https://x.com/0xOrionVega) | 2026-11-29 |
+| [Warrior helmet in Blender](../README.md#case-89) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-11-29 |
+| [Tutankhamun mask comparison](../README.md#case-90) | scene recording | [@0xRhinoX](https://x.com/0xRhinoX) | 2026-11-29 |
