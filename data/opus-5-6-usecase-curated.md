@@ -92,3 +92,25 @@
 | [Samurai kabuto and mask comparison](../README.md#case-88) | scene recording | [@0xOrionVega](https://x.com/0xOrionVega) | 2026-11-29 |
 | [Warrior helmet in Blender](../README.md#case-89) | scene recording | [@N1njaCodex](https://x.com/N1njaCodex) | 2026-11-29 |
 | [Tutankhamun mask comparison](../README.md#case-90) | scene recording | [@0xRhinoX](https://x.com/0xRhinoX) | 2026-11-29 |
+| [A 160-second film made with code](../README.md#case-91) | video recording | [@nayuengin](https://x.com/nayuengin) | 2026-12-21 |
+| [Animating type from real object motion](../README.md#case-92) | video recording | [@AmirMushich](https://x.com/AmirMushich) | 2026-12-21 |
+| [Knitting a sneaker in a 36-second ad](../README.md#case-93) | video recording | [@chetaslua](https://x.com/chetaslua) | 2026-12-21 |
+| [Three takes on a mobile animation](../README.md#case-94) | video recording | [@jaimintf](https://x.com/jaimintf) | 2026-12-21 |
+| [A red line through changing landscapes](../README.md#case-95) | video recording | [@snicklink](https://x.com/snicklink) | 2026-12-21 |
+| [From Earth to a purple monster](../README.md#case-96) | video recording | [@EmperorYTA](https://x.com/EmperorYTA) | 2026-12-21 |
+| [Kinetic type in under five minutes](../README.md#case-97) | video recording | [@DamianoNotes](https://x.com/DamianoNotes) | 2026-12-21 |
+| [Mapping a network for Kamino](../README.md#case-98) | video recording | [@Dupxyz](https://x.com/Dupxyz) | 2026-12-21 |
+| [A moment of color in static](../README.md#case-99) | video recording | [@cammakingminds](https://x.com/cammakingminds) | 2026-12-21 |
+| [From a redwood forest to atoms](../README.md#case-100) | video recording | [@claudeai](https://x.com/claudeai) | 2026-12-21 |
+| [A pelican pedals through autumn leaves](../README.md#case-101) | video recording | [@CuiMao](https://x.com/CuiMao) | 2026-12-21 |
+| [Taking a mechanical watch apart in motion](../README.md#case-102) | video recording | [@claudeai](https://x.com/claudeai) | 2026-12-21 |
+| [How 26 letters learn to race](../README.md#case-103) | video recording | [@claudeai](https://x.com/claudeai) | 2026-12-21 |
+| [A racing world that changes every lap](../README.md#case-104) | game recording | [@higgsfield_ai](https://x.com/higgsfield_ai) | 2026-12-21 |
+| [Surfing a wave in the browser](../README.md#case-105) | game recording | [@Leo_Elory](https://x.com/Leo_Elory) | 2026-12-21 |
+| [A first-person game with Blender and Python](../README.md#case-106) | game recording | [@higgsfield_ai](https://x.com/higgsfield_ai) | 2026-12-21 |
+| [Counting tokens for a running game](../README.md#case-107) | game recording | [@adilinthewild](https://x.com/adilinthewild) | 2026-12-21 |
+| [Tracing a snowboard through powder](../README.md#case-108) | game recording | [@madmadhere](https://x.com/madmadhere) | 2026-12-21 |
+| [Storms and hull damage at sea](../README.md#case-109) | game recording | [@higgsfield_ai](https://x.com/higgsfield_ai) | 2026-12-21 |
+| [Building a pinball table in Copilot](../README.md#case-110) | game recording | [@github](https://x.com/github) | 2026-12-21 |
+| [Racing on a rain-soaked track](../README.md#case-111) | game recording | [@alexalbert__](https://x.com/alexalbert__) | 2026-12-21 |
+| [Animating the Golden Gate Bridge through sunset](../README.md#case-112) | video recording | [@claudeai](https://x.com/claudeai) | 2026-12-21 |
