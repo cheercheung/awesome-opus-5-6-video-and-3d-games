@@ -11,7 +11,7 @@
 
 ## Hinweise
 
-**Zwei Flipperspiele setzen dieselbe kurze Vorgabe um.**
+**Zwei Flipperspiele setzen dieselbe Vorgabe um.**
 
 Bei diesen Tests meldet der Urheber 43 Minuten für Opus 5.6 und 20 für Gemini 4 Neon.
 

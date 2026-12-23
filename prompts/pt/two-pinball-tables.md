@@ -11,7 +11,7 @@
 
 ## Notas
 
-**Dois jogos de pinball põem à prova o mesmo pedido curto.**
+**Dois jogos de pinball põem à prova o mesmo pedido.**
 
 Nesses testes, o criador registrou 43 minutos para o Opus 5.6 e 20 para o Gemini 4 Neon.
 

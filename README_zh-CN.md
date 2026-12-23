@@ -52,7 +52,7 @@
 - [建造特诺奇蒂特兰](prompts/zh-CN/tenochtitlan-builder.md)
 - [手机上的即时战略对战](prompts/zh-CN/glowmarch.md)
 - [倒计时练乘法](prompts/zh-CN/times-table-countdown.md)
-- [一句提示词，两张弹球台](prompts/zh-CN/two-pinball-tables.md)
+- [一份提示词，两张弹球台](prompts/zh-CN/two-pinball-tables.md)
 - [《Last Drop》里不断上涨的血水](prompts/zh-CN/last-drop.md)
 - [从 1977 年一路开到 2077 年](prompts/zh-CN/race-through-eras.md)
 - [两款田园生活游戏](prompts/zh-CN/homestead-pair.md)
@@ -271,7 +271,7 @@
 </tr>
 <tr>
 <td width="33%" valign="top"><a id="case-144"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/times-table-countdown.gif?v=851ec4b588e32c06" alt="倒计时练乘法" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>倒计时练乘法</b></a><br><sub><a href="https://x.com/histaarmy">@histaarmy</a> · <a href="prompts/zh-CN/times-table-countdown.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-145"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/two-pinball-tables.gif?v=059b37cba5ff68b0" alt="一句提示词，两张弹球台" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>一句提示词，两张弹球台</b></a><br><sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · <a href="prompts/zh-CN/two-pinball-tables.md">查看案例 · 提示词</a></sub></td>
+<td width="33%" valign="top"><a id="case-145"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/two-pinball-tables.gif?v=059b37cba5ff68b0" alt="一份提示词，两张弹球台" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>一份提示词，两张弹球台</b></a><br><sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · <a href="prompts/zh-CN/two-pinball-tables.md">查看案例 · 提示词</a></sub></td>
 <td width="33%" valign="top"><a id="case-146"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/last-drop.gif?v=a75f51b4c428fff6" alt="《Last Drop》里不断上涨的血水" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>《Last Drop》里不断上涨的血水</b></a><br><sub><a href="https://x.com/rohit3a">@rohit3a</a> · <a href="prompts/zh-CN/last-drop.md">查看案例</a></sub></td>
 </tr>
 <tr>

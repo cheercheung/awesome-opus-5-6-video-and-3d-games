@@ -1,17 +1,17 @@
 <a id="case-145"></a>
 
-# 一句提示詞，兩座彈珠台
+# 一份提示詞，兩座彈珠台
 
 [▶ 觀看完整影片 · 0:44](https://video.twimg.com/amplify_video/2135526562321534976/vid/avc1/1920x1080/yk_V7cOU07QTdf9G.mp4?tag=29) · [原始貼文](https://x.com/ZazaGDev/status/2135526745977627020) · [← 回到畫廊](../../README_zh-TW.md#case-145)
 
 - **分類:** 遊戲與原型
 - **發文帳號:** [@ZazaGDev](https://x.com/ZazaGDev) · 2026-12-23
 
-<a href="https://video.twimg.com/amplify_video/2135526562321534976/vid/avc1/1920x1080/yk_V7cOU07QTdf9G.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2135526562321534976/img/FTCHpZvTGtpx2X7I.jpg" width="760" alt="一句提示詞，兩座彈珠台"></a>
+<a href="https://video.twimg.com/amplify_video/2135526562321534976/vid/avc1/1920x1080/yk_V7cOU07QTdf9G.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2135526562321534976/img/FTCHpZvTGtpx2X7I.jpg" width="760" alt="一份提示詞，兩座彈珠台"></a>
 
 ## 補充說明
 
-**同一個簡短要求產生了兩款彈珠遊戲。**
+**兩款彈珠遊戲採用了同一份提示詞。**
 
 據作者記錄，這次 Opus 5.6 花了 43 分鐘，Gemini 4 Neon 則花了 20 分鐘。
 

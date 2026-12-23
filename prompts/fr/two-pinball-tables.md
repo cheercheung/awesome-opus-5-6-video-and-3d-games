@@ -11,7 +11,7 @@
 
 ## Notes
 
-**Deux jeux de flipper mettent à l’épreuve la même brève consigne.**
+**Deux jeux de flipper mettent à l’épreuve la même consigne.**
 
 Le créateur rapporte des durées de 43 minutes pour Opus 5.6 et de 20 minutes pour Gemini 4 Neon lors de ces essais.
 

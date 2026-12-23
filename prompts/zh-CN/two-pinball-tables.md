@@ -1,17 +1,17 @@
 <a id="case-145"></a>
 
-# 一句提示词，两张弹球台
+# 一份提示词，两张弹球台
 
 [▶ 观看完整视频 · 0:44](https://video.twimg.com/amplify_video/2135526562321534976/vid/avc1/1920x1080/yk_V7cOU07QTdf9G.mp4?tag=29) · [原帖](https://x.com/ZazaGDev/status/2135526745977627020) · [← 返回画廊](../../README_zh-CN.md#case-145)
 
 - **分类:** 游戏与原型
 - **发帖账号:** [@ZazaGDev](https://x.com/ZazaGDev) · 2026-12-23
 
-<a href="https://video.twimg.com/amplify_video/2135526562321534976/vid/avc1/1920x1080/yk_V7cOU07QTdf9G.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2135526562321534976/img/FTCHpZvTGtpx2X7I.jpg" width="760" alt="一句提示词，两张弹球台"></a>
+<a href="https://video.twimg.com/amplify_video/2135526562321534976/vid/avc1/1920x1080/yk_V7cOU07QTdf9G.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2135526562321534976/img/FTCHpZvTGtpx2X7I.jpg" width="760" alt="一份提示词，两张弹球台"></a>
 
 ## 说明
 
-**同一个简短要求产生了两款弹球游戏。**
+**两款弹球游戏使用了同一份提示词。**
 
 据作者记录，这次 Opus 5.6 用了 43 分钟，Gemini 4 Neon 用了 20 分钟。
 

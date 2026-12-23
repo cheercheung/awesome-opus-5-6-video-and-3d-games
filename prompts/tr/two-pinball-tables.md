@@ -11,7 +11,7 @@
 
 ## Notlar
 
-**İki pinball oyunu aynı kısa isteği sınava sokuyor.**
+**İki pinball oyunu aynı isteği sınava sokuyor.**
 
 Bu denemelerde yapımcı Opus 5.6 için 43 dakika, Gemini 4 Neon için 20 dakika kaydetmiş.
 

@@ -11,7 +11,7 @@
 
 ## Notes
 
-**Two pinball games put the same short request to the test.**
+**Two pinball games put the same set of instructions to the test.**
 
 The creator reports 43 minutes for Opus 5.6 and 20 for Gemini 4 Neon in these runs.
 
