@@ -114,3 +114,44 @@
 | [Building a pinball table in Copilot](../README.md#case-110) | game recording | [@github](https://x.com/github) | 2026-12-21 |
 | [Racing on a rain-soaked track](../README.md#case-111) | game recording | [@alexalbert__](https://x.com/alexalbert__) | 2026-12-21 |
 | [Animating the Golden Gate Bridge through sunset](../README.md#case-112) | video recording | [@claudeai](https://x.com/claudeai) | 2026-12-21 |
+| [Four patrol cars chase a flying cab](../README.md#case-113) | video recording | [@ezjones_here](https://news.ycombinator.com/user?id=ezjones_here) | 2026-12-22 |
+| [Red Riding Hood in the dark](../README.md#case-114) | video recording | [@00_fff0](https://x.com/00_fff0) | 2026-12-23 |
+| [Transferring a dance to a 3D character](../README.md#case-115) | video recording | [@rotejin](https://x.com/rotejin) | 2026-12-23 |
+| [A clockwork solar system opens the story](../README.md#case-116) | video recording | [@yeemio](https://x.com/yeemio) | 2026-12-23 |
+| [A mug handle comes loose](../README.md#case-117) | video recording | [@hakanorens](https://x.com/hakanorens) | 2026-12-23 |
+| [Two images become a game trailer](../README.md#case-118) | trailer | [@wilianzilv](https://x.com/wilianzilv) | 2026-12-23 |
+| [A goalkeeper’s hands give away the illusion](../README.md#case-119) | video recording | [@jl19831113](https://x.com/jl19831113) | 2026-12-23 |
+| [Two views of a snowy complex](../README.md#case-120) | video recording | [@routeking_](https://x.com/routeking_) | 2026-12-23 |
+| [Dancing inside a looping snow globe](../README.md#case-121) | video recording | [@Kashiko_AIart](https://x.com/Kashiko_AIart) | 2026-12-23 |
+| [A short promo for ClipMax](../README.md#case-122) | video recording | [@JoshKarasik](https://x.com/JoshKarasik) | 2026-12-23 |
+| [A bonsai grows in time lapse](../README.md#case-123) | video recording | [@tanabe_fragm](https://x.com/tanabe_fragm) | 2026-12-23 |
+| [Backlighting a stream of syrup](../README.md#case-124) | video recording | [@h_tambareni](https://x.com/h_tambareni) | 2026-12-23 |
+| [A music video for Somniomancer](../README.md#case-125) | video recording | [@pa_pa_cat](https://x.com/pa_pa_cat) | 2026-12-23 |
+| [A snow crystal and an upside-down tree](../README.md#case-126) | video recording | [@kimura_0314](https://x.com/kimura_0314) | 2026-12-23 |
+| [The winning glove changes during a timeout](../README.md#case-127) | video recording | [@jl19831113](https://x.com/jl19831113) | 2026-12-23 |
+| [Thirty seconds through a dolphin’s eyes](../README.md#case-128) | video recording | [@koyuri1900](https://x.com/koyuri1900) | 2026-12-23 |
+| [Two versions of a seaside sunrise](../README.md#case-129) | video recording | [@ftsyus](https://x.com/ftsyus) | 2026-12-23 |
+| [A lighthouse in two storms](../README.md#case-130) | video recording | [@nonclerr](https://x.com/nonclerr) | 2026-12-23 |
+| [Through the branches with a squirrel](../README.md#case-131) | video recording | [@DanielZambrini](https://x.com/DanielZambrini) | 2026-12-22 |
+| [Glass pendulums in a motion reel](../README.md#case-132) | video recording | [@DaLucasGonzalez](https://x.com/DaLucasGonzalez) | 2026-12-21 |
+| [From cave shadows to the future](../README.md#case-133) | video recording | [@SudoGundem](https://x.com/SudoGundem) | 2026-12-23 |
+| [Rubber ducks set off a chain reaction](../README.md#case-134) | video recording | [@cosmoscharf](https://x.com/cosmoscharf) | 2026-12-22 |
+| [A wet lap from the cockpit](../README.md#case-135) | video recording | [@CoderRw11326](https://x.com/CoderRw11326) | 2026-12-22 |
+| [A horror trailer in fifteen shots](../README.md#case-136) | trailer | [@Solidlod](https://x.com/Solidlod) | 2026-12-22 |
+| [A single T-pose becomes moving sprites](../README.md#case-137) | video recording | [@rutgermegahertz](https://x.com/rutgermegahertz) | 2026-12-22 |
+| [An ’80s sharpshooter prototype](../README.md#case-138) | game recording | [@AllenSherrod](https://x.com/AllenSherrod) | 2026-12-23 |
+| [Giving a drone model flight controls](../README.md#case-139) | game recording | [@VizRecap](https://x.com/VizRecap) | 2026-12-23 |
+| [Downhill riding in DOWN WILD](../README.md#case-140) | game recording | [@iqbalsurya_p](https://x.com/iqbalsurya_p) | 2026-12-23 |
+| [Samurai Kassen across two versions](../README.md#case-141) | game recording | [@andreeliasdev](https://x.com/andreeliasdev) | 2026-12-23 |
+| [Building Tenochtitlán](../README.md#case-142) | game recording | [@cesargdm](https://x.com/cesargdm) | 2026-12-23 |
+| [A strategy battle on a phone](../README.md#case-143) | game recording | [@CipherJC](https://x.com/CipherJC) | 2026-12-23 |
+| [Multiplication against the clock](../README.md#case-144) | game recording | [@histaarmy](https://x.com/histaarmy) | 2026-12-23 |
+| [One prompt, two pinball tables](../README.md#case-145) | game recording | [@ZazaGDev](https://x.com/ZazaGDev) | 2026-12-23 |
+| [A rising tide in Last Drop](../README.md#case-146) | game recording | [@rohit3a](https://x.com/rohit3a) | 2026-12-22 |
+| [Driving from 1977 to 2077](../README.md#case-147) | game recording | [@mkeremturhan](https://x.com/mkeremturhan) | 2026-12-22 |
+| [Two takes on a homestead](../README.md#case-148) | game recording | [@the_romaniuk](https://x.com/the_romaniuk) | 2026-12-22 |
+| [Mining gems for English words](../README.md#case-149) | game recording | [@rockpoppocom](https://x.com/rockpoppocom) | 2026-12-22 |
+| [Reworking a lane battle](../README.md#case-150) | game recording | [@MrV_777](https://x.com/MrV_777) | 2026-12-22 |
+| [Zombies on the roof of a train](../README.md#case-151) | game recording | [@Sajin_Chandran2](https://x.com/Sajin_Chandran2) | 2026-12-22 |
+| [Driving with body tracking](../README.md#case-152) | game recording | [@travelerkitty](https://x.com/travelerkitty) | 2026-12-22 |
+| [A rhythm platformer with broken physics](../README.md#case-153) | game recording | [@HomuHomu833](https://x.com/HomuHomu833) | 2026-12-23 |
