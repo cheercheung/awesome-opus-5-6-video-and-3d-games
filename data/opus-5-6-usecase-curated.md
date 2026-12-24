@@ -155,3 +155,47 @@
 | [Zombies on the roof of a train](../README.md#case-151) | game recording | [@Sajin_Chandran2](https://x.com/Sajin_Chandran2) | 2026-12-22 |
 | [Driving with body tracking](../README.md#case-152) | game recording | [@travelerkitty](https://x.com/travelerkitty) | 2026-12-22 |
 | [A rhythm platformer with broken physics](../README.md#case-153) | game recording | [@HomuHomu833](https://x.com/HomuHomu833) | 2026-12-23 |
+| [From a proton to the cosmic web](../README.md#case-154) | video recording | [@higgsfield_ai](https://x.com/higgsfield_ai) | 2026-12-23 |
+| [A robot vacuum takes the lead](../README.md#case-155) | video recording | [@higgsfield_ai](https://x.com/higgsfield_ai) | 2026-12-23 |
+| [Through the eyes of an ant](../README.md#case-156) | video recording | [@Jeremybtc](https://x.com/Jeremybtc) | 2026-12-23 |
+| [A film about mortality](../README.md#case-157) | video recording | [@koneeek](https://x.com/koneeek) | 2026-12-23 |
+| [Two minutes aboard Voyager 1](../README.md#case-158) | video recording | [@AravSrinivas](https://x.com/AravSrinivas) | 2026-12-23 |
+| [The last person online](../README.md#case-159) | video recording | [@xcfg](https://x.com/xcfg) | 2026-12-23 |
+| [Keeping five animated characters consistent](../README.md#case-160) | video recording | [@MiraMusic_AI](https://x.com/MiraMusic_AI) | 2026-12-23 |
+| [A seaplane flies through gaming history](../README.md#case-161) | video recording | [@boilerplatedev](https://x.com/boilerplatedev) | 2026-12-22 |
+| [Kyoto rises from a map](../README.md#case-162) | video recording | [@studio_yebisu](https://x.com/studio_yebisu) | 2026-12-22 |
+| [Animating a documentary map](../README.md#case-163) | video recording | [@vfxproxima](https://x.com/vfxproxima) | 2026-12-22 |
+| [Four scenes from Blender scripts](../README.md#case-164) | video recording | [@adilinthewild](https://x.com/adilinthewild) | 2026-12-22 |
+| [An episode of AKANE](../README.md#case-165) | video recording | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) | 2026-12-23 |
+| [A night walk in one shot](../README.md#case-166) | video recording | [@FilmJouno](https://x.com/FilmJouno) | 2026-12-23 |
+| [A short film about justice](../README.md#case-167) | video recording | [@hasanimer](https://x.com/hasanimer) | 2026-12-23 |
+| [A short documentary on the Seljuks](../README.md#case-168) | video recording | [@FahrettinAltay_](https://x.com/FahrettinAltay_) | 2026-12-23 |
+| [Three animated welcome screens](../README.md#case-169) | video recording | [@SujinBuilds](https://x.com/SujinBuilds) | 2026-12-23 |
+| [An open-world coastal drive](../README.md#case-170) | game recording | [@Leo_Elory](https://x.com/Leo_Elory) | 2026-12-23 |
+| [Riding a sandworm through canyons](../README.md#case-171) | game recording | [@Haruk9an](https://x.com/Haruk9an) | 2026-12-23 |
+| [Surfing inside a breaking wave](../README.md#case-172) | game recording | [@sobedominik](https://x.com/sobedominik) | 2026-12-23 |
+| [A tiny scooter in a house](../README.md#case-173) | game recording | [@j_h_h_3](https://x.com/j_h_h_3) | 2026-12-23 |
+| [A drive through Komorebi Forest](../README.md#case-174) | game recording | [@LexnLin](https://x.com/LexnLin) | 2026-12-23 |
+| [Awkward archery in an idle game](../README.md#case-175) | game recording | [@loktar00](https://x.com/loktar00) | 2026-12-23 |
+| [Two wingsuit flights through a city](../README.md#case-176) | game recording | [@Octoberry](https://x.com/Octoberry) | 2026-12-23 |
+| [Rewriting a samurai game prompt](../README.md#case-177) | game recording | [@semichenkko](https://x.com/semichenkko) | 2026-12-23 |
+| [A spell duel in ClaudeCraft Arena](../README.md#case-178) | game recording | [@MrAndy](https://x.com/MrAndy) | 2026-12-23 |
+| [A flying carpet above waterfalls](../README.md#case-179) | game recording | [@premwomp](https://x.com/premwomp) | 2026-12-23 |
+| [A teapot battle over a plate](../README.md#case-180) | game recording | [@nayuengin](https://x.com/nayuengin) | 2026-12-22 |
+| [Two versions of an earthquake escape](../README.md#case-181) | game recording | [@pr0mptcat](https://x.com/pr0mptcat) | 2026-12-22 |
+| [A dark fantasy boss duel](../README.md#case-182) | game recording | [@Leo_Elory](https://x.com/Leo_Elory) | 2026-12-22 |
+| [A cozy game over lunch](../README.md#case-183) | game recording | [@Ltlisgood](https://x.com/Ltlisgood) | 2026-12-22 |
+| [A boat ride through eight worlds](../README.md#case-184) | game recording | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | 2026-12-22 |
+| [Surviving the corridors of HARROW](../README.md#case-185) | game recording | [@TokenGremlin](https://x.com/TokenGremlin) | 2026-12-22 |
+| [Ice hockey in the browser](../README.md#case-186) | game recording | [@Rubzem](https://x.com/Rubzem) | 2026-12-22 |
+| [Street racing in Tokyo](../README.md#case-187) | game recording | [@Leo_Elory](https://x.com/Leo_Elory) | 2026-12-22 |
+| [One last hill on an empty tank](../README.md#case-188) | game recording | [@ItsMeTazzDev](https://x.com/ItsMeTazzDev) | 2026-12-23 |
+| [Facing the Mountain King](../README.md#case-189) | game recording | [@prasenx](https://x.com/prasenx) | 2026-12-23 |
+| [A snow bike against the clock](../README.md#case-190) | game recording | [@exploraX_](https://x.com/exploraX_) | 2026-12-23 |
+| [Finding people across time](../README.md#case-191) | game recording | [@sankitdev](https://x.com/sankitdev) | 2026-12-23 |
+| [Restoring sunlight in Last Light](../README.md#case-192) | game recording | [@aniketjart](https://x.com/aniketjart) | 2026-12-23 |
+| [An arcade boxing match](../README.md#case-193) | game recording | [@madeitallback](https://x.com/madeitallback) | 2026-12-23 |
+| [Playing tennis with body movements](../README.md#case-194) | game recording | [@rohitgrowth](https://x.com/rohitgrowth) | 2026-12-23 |
+| [A downhill run in Low Sun](../README.md#case-195) | game recording | [@RoundtableSpace](https://x.com/RoundtableSpace) | 2026-12-23 |
+| [Learning to fly in Unreal Engine](../README.md#case-196) | game recording | [@arshi_mohib](https://x.com/arshi_mohib) | 2026-12-23 |
+| [Three games for the Famicom](../README.md#case-197) | game recording | [@tonarino4chan](https://x.com/tonarino4chan) | 2026-12-23 |
