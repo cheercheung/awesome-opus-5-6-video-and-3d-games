@@ -1,6 +1,6 @@
 # Maintain the video prompt gallery
 
-The English README is the editorial source. The [case data](../data/opus-5-6-usecase-curated.json) records source URLs, posting accounts, dates, prompt sources and the evidence type. [Content layout](../data/content-layout.json) records the case routes and media. The ten translated READMEs carry the same cards in the same category order. The data index keeps case numbers in ascending order. The layout lists the newest batch first within each category. The browser section links to four standalone games and to Glowmarch and Vesperwing, which already have numbered recordings. Play links never add a second entry to the case count.
+The English README is the editorial source. The [case data](../data/opus-5-6-usecase-curated.json) records source URLs, posting accounts, dates, prompt sources and the evidence type. [Content layout](../data/content-layout.json) records the case routes and media. The ten translated READMEs carry the same cards in the same category order. The data index keeps case numbers in ascending order. The layout lists the newest batch first within each category. In the browser section, a case number links a playable build to its recording. Standalone games have no case number. Play links never add a second entry to the case count.
 
 ## Choosing evidence
 
