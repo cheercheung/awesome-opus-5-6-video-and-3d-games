@@ -15,7 +15,7 @@
 
 據開發者介紹，Last Drop 是一款每局 1 分鐘的網頁遊戲。按住加速，放開減速。
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 

@@ -1,0 +1,20 @@
+<a id="case-358"></a>
+
+# Um veículo na poeira lunar
+
+[▶ Assistir ao vídeo completo · 1:00](https://video.twimg.com/amplify_video/2135432490521419776/vid/avc1/1280x720/NIA3_bA3Mweu36zY.mp4?tag=14) · [Publicação original](https://x.com/MangRBLX/status/2135432994685157485) · [← Voltar à galeria](../../README_pt.md#case-358)
+
+- **Categoria:** Jogos e protótipos
+- **Conta que publicou:** [@MangRBLX](https://x.com/MangRBLX) · 2026-12-22
+
+<a href="https://video.twimg.com/amplify_video/2135432490521419776/vid/avc1/1280x720/NIA3_bA3Mweu36zY.mp4?tag=14"><img src="https://pbs.twimg.com/amplify_video_thumb/2135432490521419776/img/pNuZf9xXCNhTrHUJ.jpg" width="760" alt="Um veículo na poeira lunar"></a>
+
+## Notas
+
+**O veículo lunar deixa um rastro ao quicar pelas cristas cinzentas.**
+
+O desenvolvedor do Roblox testou o simulador com o Opus no nível baixo de esforço.
+
+---
+
+[← Voltar à galeria](../../README_pt.md#case-358)

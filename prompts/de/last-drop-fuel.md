@@ -15,7 +15,7 @@
 
 Der Entwickler beschreibt Last Drop als einminütiges Browserspiel. Halte zum Beschleunigen gedrückt und lass zum Abbremsen los.
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 

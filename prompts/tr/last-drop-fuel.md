@@ -15,7 +15,7 @@
 
 Geliştirici, Last Drop’u bir dakikalık tarayıcı oyunu olarak tanımlıyor. Hızlanmak için basılı tutun, yavaşlamak için bırakın.
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 

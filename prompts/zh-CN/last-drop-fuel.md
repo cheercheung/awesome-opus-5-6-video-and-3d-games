@@ -15,7 +15,7 @@
 
 据开发者介绍，Last Drop 是一款单局 1 分钟的网页游戏。按住加速，松开减速。
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 
