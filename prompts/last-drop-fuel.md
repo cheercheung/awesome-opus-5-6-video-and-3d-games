@@ -15,7 +15,7 @@
 
 The developer describes Last Drop as a one-minute browser game. Hold to accelerate and release to slow down.
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 

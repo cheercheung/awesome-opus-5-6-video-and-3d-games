@@ -15,7 +15,7 @@
 
 개발자에 따르면 Last Drop은 한 판이 1분인 브라우저 게임입니다. 누르고 있으면 가속하고 놓으면 감속합니다.
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 

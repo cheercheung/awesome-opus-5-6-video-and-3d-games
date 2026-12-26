@@ -15,7 +15,7 @@
 
 開発者によると、Last Drop は 1 分間のブラウザゲームです。押し続けると加速し、離すと減速します。
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 

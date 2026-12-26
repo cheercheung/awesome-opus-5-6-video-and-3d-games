@@ -15,7 +15,7 @@
 
 Le développeur présente Last Drop comme un jeu sur navigateur d’une minute. Maintenez la pression pour accélérer et relâchez pour ralentir.
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 

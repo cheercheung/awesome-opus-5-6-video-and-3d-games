@@ -15,7 +15,7 @@
 
 Разработчик описывает Last Drop как минутную браузерную игру. Удерживайте кнопку для разгона и отпускайте, чтобы замедлиться.
 
-[🎮 Last Drop](https://tazz-lastdrop.vercel.app)
+[🎮 Last Drop](https://lastdrop.tazz.games/) · [@ItsMeTazzDev](https://x.com/ItsMeTazzDev/status/2136196731264188792)
 
 ---
 
