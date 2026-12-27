@@ -398,3 +398,124 @@
 | [A race above a neon city](../README.md#case-394) | game recording | [@bladevsworld](https://x.com/bladevsworld) | 2026-12-25 |
 | [A winter snowball fight in VR](../README.md#case-395) | game recording | [@BeardyBrandon](https://x.com/BeardyBrandon) | 2026-12-25 |
 | [Patrolling a snowy ridge](../README.md#case-396) | game recording | [@MrAndy](https://x.com/MrAndy) | 2026-12-25 |
+| [The siege of Toulon in 1793](../README.md#case-397) | video recording | [@iantic3d](https://x.com/iantic3d) | 2026-12-27 |
+| [A cursed ronin in the snow](../README.md#case-398) | video recording | [@NiphermeDave](https://x.com/NiphermeDave) | 2026-12-27 |
+| [A kagura dance in paper](../README.md#case-399) | video recording | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | 2026-12-27 |
+| [A fight on a burning bridge](../README.md#case-400) | video recording | [@axultan](https://x.com/axultan) | 2026-12-27 |
+| [Newton’s life in animation](../README.md#case-401) | video recording | [@madmadhere](https://x.com/madmadhere) | 2026-12-26 |
+| [A voyage into cosmic horror](../README.md#case-402) | video recording | [@bozurik](https://x.com/bozurik) | 2026-12-26 |
+| [A blade cuts through empty space](../README.md#case-403) | video recording | [@JohnKlerAI](https://x.com/JohnKlerAI) | 2026-12-26 |
+| [A figure in a dark hall](../README.md#case-404) | video recording | [@adilinthewild](https://x.com/adilinthewild) | 2026-12-26 |
+| [A journey through painted hands](../README.md#case-405) | video recording | [@livelaughgreg](https://x.com/livelaughgreg) | 2026-12-26 |
+| [A race at Arima Kinen](../README.md#case-406) | video recording | [@AIPRE_GALLOP](https://x.com/AIPRE_GALLOP) | 2026-12-27 |
+| [A burglar with backward knees](../README.md#case-407) | video recording | [@AnAIRenaissance](https://x.com/AnAIRenaissance) | 2026-12-27 |
+| [Inside Tokyo a century from now](../README.md#case-408) | video recording | [@niramayo2096](https://x.com/niramayo2096) | 2026-12-27 |
+| [A rocket engine in cross section](../README.md#case-409) | video recording | [@christoph_roh](https://x.com/christoph_roh) | 2026-12-27 |
+| [A horse changes its gait](../README.md#case-410) | video recording | [@azakhary](https://x.com/azakhary) | 2026-12-27 |
+| [Inside the corridors of Asylum Zero](../README.md#case-411) | video recording | [@Diesol](https://x.com/Diesol) | 2026-12-26 |
+| [A short product spot for Monica](../README.md#case-412) | video recording | [@thesekinah](https://x.com/thesekinah) | 2026-12-26 |
+| [Three models animate a horse](../README.md#case-413) | video recording | [@EnvolDev](https://x.com/EnvolDev) | 2026-12-26 |
+| [Two figures against a burning sky](../README.md#case-414) | video recording | [@aytyen](https://x.com/aytyen) | 2026-12-26 |
+| [A train derails at night](../README.md#case-415) | video recording | [@ARTiV3RSE](https://x.com/ARTiV3RSE) | 2026-12-26 |
+| [A dream among giant chess pieces](../README.md#case-416) | video recording | [@RezAIT00](https://x.com/RezAIT00) | 2026-12-26 |
+| [Red streaks across a dark street](../README.md#case-417) | video recording | [@szounft](https://x.com/szounft) | 2026-12-26 |
+| [An animated photograph in the dark](../README.md#case-418) | video recording | [@qavhel](https://x.com/qavhel) | 2026-12-26 |
+| [Kinetic type takes over the screen](../README.md#case-419) | video recording | [@aadrivv_](https://x.com/aadrivv_) | 2026-12-27 |
+| [A race under the floodlights](../README.md#case-420) | video recording | [@ksy8624](https://x.com/ksy8624) | 2026-12-27 |
+| [A dance on a blue stage](../README.md#case-421) | video recording | [@Thorn_luxury](https://x.com/Thorn_luxury) | 2026-12-27 |
+| [A moving map of wartime Europe](../README.md#case-422) | video recording | [@tj3CaLeQ0IUxlhx](https://x.com/tj3CaLeQ0IUxlhx) | 2026-12-27 |
+| [A dancer made of light](../README.md#case-423) | video recording | [@futatabi_rojode](https://x.com/futatabi_rojode) | 2026-12-27 |
+| [A wheel becomes a flower](../README.md#case-424) | video recording | [@yu_hito_00](https://x.com/yu_hito_00) | 2026-12-27 |
+| [An eye opens on a metal bird](../README.md#case-425) | video recording | [@barisgcynr](https://x.com/barisgcynr) | 2026-12-27 |
+| [An arm bends the wrong way](../README.md#case-426) | video recording | [@ArenaSiegeGame](https://x.com/ArenaSiegeGame) | 2026-12-27 |
+| [A cartoon slips into darkness](../README.md#case-427) | video recording | [@MaxCasu](https://x.com/MaxCasu) | 2026-12-27 |
+| [A trip through early Heisei graphics](../README.md#case-428) | video recording | [@miyayu_jp](https://x.com/miyayu_jp) | 2026-12-27 |
+| [The last day of Pompeii](../README.md#case-429) | video recording | [@imjustnewatai](https://x.com/imjustnewatai) | 2026-12-26 |
+| [A lifetime on a counter](../README.md#case-430) | video recording | [@loshmi](https://x.com/loshmi) | 2026-12-26 |
+| [Inside Santa’s workshop](../README.md#case-431) | video recording | [@internetphysics](https://x.com/internetphysics) | 2026-12-26 |
+| [An animated biography of Samuel Crowther](../README.md#case-432) | video recording | [@Lionieio](https://x.com/Lionieio) | 2026-12-26 |
+| [Cutting an animated fight together](../README.md#case-433) | video recording | [@learnbyIsmail](https://x.com/learnbyIsmail) | 2026-12-26 |
+| [Directing a face frame by frame](../README.md#case-434) | video recording | [@ElevenCreative](https://x.com/ElevenCreative) | 2026-12-26 |
+| [A penguin in a snowstorm](../README.md#case-435) | video recording | [@lumpusai](https://x.com/lumpusai) | 2026-12-26 |
+| [A wish told through code](../README.md#case-436) | video recording | [@AIPlayerDayu](https://x.com/AIPlayerDayu) | 2026-12-26 |
+| [A reader notices the camera](../README.md#case-437) | video recording | [@AshizawaKamome](https://x.com/AshizawaKamome) | 2026-12-27 |
+| [A dive beneath the ice](../README.md#case-438) | video recording | [@synergyproduct5](https://x.com/synergyproduct5) | 2026-12-27 |
+| [An argument between two clarinets](../README.md#case-439) | video recording | [@Aventurinedre_m](https://x.com/Aventurinedre_m) | 2026-12-27 |
+| [A question turns into a film](../README.md#case-440) | video recording | [@Lourdy_PIERRE](https://x.com/Lourdy_PIERRE) | 2026-12-27 |
+| [A yellow figure comes ashore](../README.md#case-441) | video recording | [@_Tony_TT_](https://x.com/_Tony_TT_) | 2026-12-27 |
+| [An astronaut at the controls](../README.md#case-442) | video recording | [@Tito_Kiragu](https://x.com/Tito_Kiragu) | 2026-12-27 |
+| [Letters made of living materials](../README.md#case-443) | video recording | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 2026-12-26 |
+| [Planning a courtyard shot in Blender](../README.md#case-444) | video recording | [@michail_bul](https://x.com/michail_bul) | 2026-12-26 |
+| [From Hamburg’s harbor to a miniature railway](../README.md#case-445) | video recording | [@lima9910](https://x.com/lima9910) | 2026-12-26 |
+| [A cut from eye to moon](../README.md#case-446) | video recording | [@Oasiszn](https://x.com/Oasiszn) | 2026-12-26 |
+| [The flight of a honeybee](../README.md#case-447) | video recording | [@AravSrinivas](https://x.com/AravSrinivas) | 2026-12-26 |
+| [Letters throw a New Year party](../README.md#case-448) | video recording | [@agentgid](https://x.com/agentgid) | 2026-12-26 |
+| [A trailer for a voxel game](../README.md#case-449) | video recording | [@capajj](https://x.com/capajj) | 2026-12-27 |
+| [Changing a dancer mid-step](../README.md#case-450) | video recording | [@nevesbdev](https://x.com/nevesbdev) | 2026-12-27 |
+| [Illustrating time and gravity](../README.md#case-451) | video recording | [@Brandondoyle](https://x.com/Brandondoyle) | 2026-12-27 |
+| [One road through four seasons](../README.md#case-452) | video recording | [@SnooptyX](https://x.com/SnooptyX) | 2026-12-26 |
+| [A jester rides toward the camera](../README.md#case-453) | video recording | [@charliejhills](https://x.com/charliejhills) | 2026-12-26 |
+| [A keypad opens the next room](../README.md#case-454) | game recording | [@9nty_official](https://x.com/9nty_official) | 2026-12-27 |
+| [A dumpling takes on a wok](../README.md#case-455) | game recording | [@buildwithmikee](https://x.com/buildwithmikee) | 2026-12-27 |
+| [A wizard enters the arena](../README.md#case-456) | game recording | [@kachersoft](https://x.com/kachersoft) | 2026-12-27 |
+| [A dogfight above the clouds](../README.md#case-457) | game recording | [@theLazyLuigi](https://x.com/theLazyLuigi) | 2026-12-27 |
+| [A battle fills the screen](../README.md#case-458) | game recording | [@babo_dark](https://x.com/babo_dark) | 2026-12-27 |
+| [Tracking wildlife in Timberline](../README.md#case-459) | game recording | [@BigAL1486](https://x.com/BigAL1486) | 2026-12-27 |
+| [Driving through Miraflores in Lima](../README.md#case-460) | game recording | [@adam_rosler](https://x.com/adam_rosler) | 2026-12-26 |
+| [A desert convoy through a scope](../README.md#case-461) | game recording | [@Leo_Elory](https://x.com/Leo_Elory) | 2026-12-26 |
+| [Moving above Manhattan traffic](../README.md#case-462) | game recording | [@0xKense1](https://x.com/0xKense1) | 2026-12-26 |
+| [A drive in Gridiron Football League](../README.md#case-463) | game recording | [@M__Houser](https://x.com/M__Houser) | 2026-12-27 |
+| [A dogfight from the cockpit](../README.md#case-464) | game recording | [@ForkedPush](https://x.com/ForkedPush) | 2026-12-26 |
+| [A firefight in Last Fathom](../README.md#case-465) | game recording | [@DeepAI](https://x.com/DeepAI) | 2026-12-26 |
+| [A voxel adventure in Extronus](../README.md#case-466) | game recording | [@42Ohms](https://x.com/42Ohms) | 2026-12-27 |
+| [A night mission in virtual reality](../README.md#case-467) | game recording | [@BenjaminDEKR](https://x.com/BenjaminDEKR) | 2026-12-27 |
+| [Two dads chase the last toy](../README.md#case-468) | game recording | [@titepommee](https://x.com/titepommee) | 2026-12-27 |
+| [Two cats chase the same light](../README.md#case-469) | game recording | [@jeffbruchado](https://x.com/jeffbruchado) | 2026-12-27 |
+| [Tokyo goes dark behind a rider](../README.md#case-470) | game recording | [@ratelimited_](https://x.com/ratelimited_) | 2026-12-26 |
+| [An army marches into Calamity](../README.md#case-471) | game recording | [@DevoidSloth](https://x.com/DevoidSloth) | 2026-12-26 |
+| [Testing a fighting game’s timing](../README.md#case-472) | game recording | [@BackshotsFGC](https://x.com/BackshotsFGC) | 2026-12-26 |
+| [A jet leaves the runway](../README.md#case-473) | game recording | [@maymunakli](https://x.com/maymunakli) | 2026-12-26 |
+| [Kart racing at Swamp Dock](../README.md#case-474) | game recording | [@NGBxShpend](https://x.com/NGBxShpend) | 2026-12-26 |
+| [Managing a team in Rivals Rise](../README.md#case-475) | game recording | [@albertoomagno](https://x.com/albertoomagno) | 2026-12-26 |
+| [Racing through highway traffic](../README.md#case-476) | game recording | [@bijanbowen](https://x.com/bijanbowen) | 2026-12-26 |
+| [A flying roadster over Tel Aviv](../README.md#case-477) | game recording | [@UBTaylor](https://x.com/UBTaylor) | 2026-12-26 |
+| [A Viking faces the Kraken](../README.md#case-478) | game recording | [@0xVitalya](https://x.com/0xVitalya) | 2026-12-26 |
+| [Catching a returning rocket](../README.md#case-479) | game recording | [@10thusername](https://x.com/10thusername) | 2026-12-26 |
+| [Dinosaurs in the undergrowth](../README.md#case-480) | game recording | [@jensmansfeld](https://x.com/jensmansfeld) | 2026-12-26 |
+| [Landing on the last fuel](../README.md#case-481) | game recording | [@blakthor0](https://x.com/blakthor0) | 2026-12-26 |
+| [Exploring a dark manor](../README.md#case-482) | game recording | [@AyontMe](https://x.com/AyontMe) | 2026-12-26 |
+| [Minigames in a voxel world](../README.md#case-483) | game recording | [@dresnite](https://x.com/dresnite) | 2026-12-26 |
+| [Letting animals out in order](../README.md#case-484) | game recording | [@hazem_ozmen](https://x.com/hazem_ozmen) | 2026-12-26 |
+| [Giving a garden a haircut](../README.md#case-485) | game recording | [@pradeepXkapoor](https://x.com/pradeepXkapoor) | 2026-12-26 |
+| [Carving through a wave in Groundswell](../README.md#case-486) | game recording | [@Shuo_C](https://x.com/Shuo_C) | 2026-12-26 |
+| [Riding downhill in Descenso](../README.md#case-487) | game recording | [@suriadesign](https://x.com/suriadesign) | 2026-12-26 |
+| [Building a home on Surprise Island](../README.md#case-488) | game recording | [@acevail_](https://x.com/acevail_) | 2026-12-26 |
+| [A healer’s journey in Arborcane](../README.md#case-489) | game recording | [@wisefool](https://x.com/wisefool) | 2026-12-26 |
+| [Riding a creature made of candlesticks](../README.md#case-490) | game recording | [@hammertime_one](https://x.com/hammertime_one) | 2026-12-26 |
+| [Surviving waves of asteroids](../README.md#case-491) | game recording | [@bladevsworld](https://x.com/bladevsworld) | 2026-12-26 |
+| [Drawing light trails through city streets](../README.md#case-492) | game recording | [@C_Revul](https://x.com/C_Revul) | 2026-12-26 |
+| [Terminal commands become combat moves](../README.md#case-493) | game recording | [@constechDev](https://x.com/constechDev) | 2026-12-27 |
+| [Trying out different world endings](../README.md#case-494) | game recording | [@cufaloza](https://x.com/cufaloza) | 2026-12-27 |
+| [A family builds a co-op arcade game](../README.md#case-495) | game recording | [@Ltlisgood](https://x.com/Ltlisgood) | 2026-12-26 |
+| [Tactical ship combat in Clanker Wars](../README.md#case-496) | game recording | [@HaloEsports](https://x.com/HaloEsports) | 2026-12-26 |
+| [An arithmetic grid full of ninjas](../README.md#case-497) | game recording | [@frog_tadano](https://x.com/frog_tadano) | 2026-12-26 |
+| [Taking turns in the ruins](../README.md#case-498) | game recording | [@MengTo](https://x.com/MengTo) | 2026-12-26 |
+| [A wingsuit flight between smoke trails](../README.md#case-499) | game recording | [@rewind02](https://x.com/rewind02) | 2026-12-26 |
+| [A character breaks into blocks](../README.md#case-500) | game recording | [@minzutv](https://x.com/minzutv) | 2026-12-26 |
+| [A panda explores the Round Gardens](../README.md#case-501) | game recording | [@dhinckley](https://x.com/dhinckley) | 2026-12-26 |
+| [Paragliding over Pokhara](../README.md#case-502) | game recording | [@freaktopusWho](https://x.com/freaktopusWho) | 2026-12-26 |
+| [A duel in a temple courtyard](../README.md#case-503) | game recording | [@dharmautomo](https://x.com/dharmautomo) | 2026-12-26 |
+| [Surviving a dinosaur encounter](../README.md#case-504) | game recording | [@robertocamber2](https://x.com/robertocamber2) | 2026-12-26 |
+| [A brush becomes a fighting machine](../README.md#case-505) | game recording | [@Untethered_X](https://x.com/Untethered_X) | 2026-12-26 |
+| [A small hero faces the Moth King](../README.md#case-506) | game recording | [@Tattsu_0722](https://x.com/Tattsu_0722) | 2026-12-26 |
+| [A snake crosses a living room](../README.md#case-507) | game recording | [@Robin_QQQ](https://x.com/Robin_QQQ) | 2026-12-26 |
+| [A small creature gets blown off course](../README.md#case-508) | game recording | [@EmrecanGulay](https://x.com/EmrecanGulay) | 2026-12-26 |
+| [Animating a dungeon crawl](../README.md#case-509) | game recording | [@bigironchris](https://x.com/bigironchris) | 2026-12-26 |
+| [A body becomes a game map](../README.md#case-510) | game recording | [@numankarakas_](https://x.com/numankarakas_) | 2026-12-26 |
+| [A multiplayer lobby before and after](../README.md#case-511) | game recording | [@uthgames](https://x.com/uthgames) | 2026-12-26 |
+| [An early journey through Starfall Woods](../README.md#case-512) | game recording | [@Nightowl_Vt](https://x.com/Nightowl_Vt) | 2026-12-26 |
+| [A subway ride in NYC Overworld](../README.md#case-513) | game recording | [@volkopat2](https://news.ycombinator.com/user?id=volkopat2) | 2026-12-26 |
+| [Fighting the sun in Spellscape](../README.md#case-514) | game recording | [@tc_lnx](https://x.com/tc_lnx) | 2026-12-25 |
+| [From a gray model to combat](../README.md#case-515) | game recording | [@saro_vivek](https://x.com/saro_vivek) | 2026-12-26 |
+| [Skating downhill in San Francisco](../README.md#case-516) | game recording | [@higgsfield_ai](https://x.com/higgsfield_ai) | 2026-12-25 |
+| [Stealing from a sleeping dragon](../README.md#case-517) | game recording | [@0xvosss](https://x.com/0xvosss) | 2026-12-25 |

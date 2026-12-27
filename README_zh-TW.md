@@ -28,7 +28,7 @@
 
 ## 🍌 簡介
 
-探索 396 個 Claude Opus 5.6 案例，包含 175 部影片與動畫、164 段遊戲示範，以及先前收錄的 57 個 3D 場景與模擬。
+探索 517 個 Claude Opus 5.6 案例，包含 232 部影片與動畫、228 段遊戲示範，以及先前收錄的 57 個 3D 場景與模擬。
 
 [影片與動畫](#video-and-animation) · [遊戲與原型](#3d-games) · [3D 場景與模擬器](#3d-scenes-and-simulations)
 
@@ -38,145 +38,137 @@
 
 **最新收錄**
 
-[十個保齡球瓶躲球記](prompts/zh-TW/dodging-bowling-pins.md) · [騎車穿過曼徹斯特](prompts/zh-TW/ride-manchester.md) · [和巨型渡鴉玩球](prompts/zh-TW/raven-ball-companion.md)
+[乘地鐵穿越紐約](prompts/zh-TW/nyc-overworld.md) · [剪紙神樂舞](prompts/zh-TW/paper-kagura.md) · [維京人迎戰北海巨妖](prompts/zh-TW/last-longship.md)
 
 <details>
-<summary>瀏覽全部 129 個新案例</summary>
+<summary>查看全部 121 個新案例</summary>
 
 **🎮 遊戲與原型** · 64
 
-- [飛越龍橋](prompts/zh-TW/dragon-bridge-drone.md)
-- [初次沿水岸兜風](prompts/zh-TW/street-drive-first-pass.md)
-- [用四天調整披甲戰士](prompts/zh-TW/armor-boss-iterations.md)
-- [在 Mineshop 街頭施法](prompts/zh-TW/mineshop-godot.md)
-- [第一人稱射擊遊戲的五個關卡](prompts/zh-TW/five-stage-fps.md)
-- [在駕駛艙裡玩 Dune Race](prompts/zh-TW/dune-race-cockpit.md)
-- [Roblox 裡的發光特效](prompts/zh-TW/roblox-violet-glow.md)
-- [幫蜥蜴剝去舊皮](prompts/zh-TW/lizard-skin-game.md)
-- [在 Torka Rasante 跑一圈](prompts/zh-TW/torka-rasante-track.md)
-- [在 Wickhollow 選擇守護者](prompts/zh-TW/wickhollow-keepers.md)
-- [關東煮鍋裡的相撲賽](prompts/zh-TW/oden-sumo.md)
-- [兩次衝上北齋的巨浪](prompts/zh-TW/great-wave-surf-test.md)
-- [一件件組裝機器](prompts/zh-TW/custom-mech-builder.md)
-- [像素港灣裡的聚會](prompts/zh-TW/pixel-harbour-social.md)
-- [穿越剪影森林](prompts/zh-TW/forest-side-scroll.md)
-- [和巨型渡鴉玩球](prompts/zh-TW/raven-ball-companion.md)
-- [騎車穿越科爾多瓦](prompts/zh-TW/cordoba-free-ride.md)
-- [在 Galsen Run 沿海衝刺](prompts/zh-TW/galsen-run.md)
-- [塵土飛揚的競技場魔法](prompts/zh-TW/dust-arena-spells.md)
-- [Wiperdrive 的雨刷一掃就換個世界](prompts/zh-TW/wiperdrive-swipe.md)
-- [Laurea 的近身格鬥](prompts/zh-TW/laurea-combat.md)
-- [在 Initial Midnight 跑山路](prompts/zh-TW/initial-midnight-drive.md)
-- [在 Long Curve King 踢出弧線球](prompts/zh-TW/long-curve-king.md)
-- [和廚師打匹克球](prompts/zh-TW/kitchen-kings-pickleball.md)
-- [在公會大廳測試角色](prompts/zh-TW/guild-hall-character.md)
-- [開著月球車碾過月塵](prompts/zh-TW/roblox-moon-rover.md)
-- [和 Astra 下西洋棋](prompts/zh-TW/chess-opus-astra.md)
-- [用幾張照片做貓咪遊戲](prompts/zh-TW/cat-photo-game.md)
-- [在戰場上送披薩](prompts/zh-TW/pizza-battle-delivery.md)
-- [怪物逼近前，說出一種披薩配料](prompts/zh-TW/quiz-monster-attack.md)
-- [公路上的貨運公司](prompts/zh-TW/truck-company-sim.md)
-- [駕駛無人機繞飛混凝土柱](prompts/zh-TW/drone-pillar-flight.md)
-- [從飯店望向水下](prompts/zh-TW/submerged-hotel-game.md)
-- [飛車穿環競速](prompts/zh-TW/flying-car-rings.md)
-- [從大氣層飛向帶環行星](prompts/zh-TW/space-game-systems.md)
-- [群島上空的街機飛行](prompts/zh-TW/island-air-arcade.md)
-- [在 Cart Chaos 挑選小車](prompts/zh-TW/roblox-cart-chaos.md)
-- [慢動作重播終結技](prompts/zh-TW/weapon-finishers.md)
-- [沙塵暴中的車輛對戰](prompts/zh-TW/desert-car-combat.md)
-- [在實物間穿行的桌面遊戲](prompts/zh-TW/tabletop-ar-game.md)
-- [騎車穿過曼徹斯特](prompts/zh-TW/ride-manchester.md)
-- [全速衝刺的 Skybreak](prompts/zh-TW/skybreak-racing.md)
-- [駕車穿過海得拉巴](prompts/zh-TW/hyderabad-driving.md)
-- [瀑布旁的摩托車小徑](prompts/zh-TW/waterfall-motorbike.md)
-- [競技場裡擴散的閃電](prompts/zh-TW/arena-lightning.md)
-- [從灌裝香水到開店](prompts/zh-TW/perfume-factory-tycoon.md)
-- [踩著輪子逛杜克大學校園](prompts/zh-TW/duke-campus-ride.md)
-- [在 LULL 的黑暗中搜尋](prompts/zh-TW/lull-horror-puzzle.md)
-- [摩托車駛過濕漉漉的街道](prompts/zh-TW/neon-motorcycle.md)
-- [在 Frost Brawl 凍住對手](prompts/zh-TW/frost-brawl.md)
-- [以第一人稱跑過都柏林](prompts/zh-TW/dead-eire.md)
-- [Veyr 藏骨堂的混戰](prompts/zh-TW/ossuary-of-veyr.md)
-- [懸崖邊的單車小徑](prompts/zh-TW/nonrox-bike.md)
-- [在 Mud Wheels 越野](prompts/zh-TW/mud-wheels.md)
-- [夕陽下的街機對決](prompts/zh-TW/arcade-four-fighters.md)
-- [在車流上方奔跑](prompts/zh-TW/rooftop-night-game.md)
-- [地板變成了熔岩](prompts/zh-TW/floor-lava-browser.md)
-- [從 Marine Drive 到慕納爾](prompts/zh-TW/india-free-drive.md)
-- [花園小徑上的迷你車](prompts/zh-TW/tiny-cart-quest.md)
-- [在瀏覽器裡玩 Quench 對決](prompts/zh-TW/quench-fighter.md)
-- [林間的手電筒](prompts/zh-TW/night-camera-game.md)
-- [霓虹城市上空的競速賽](prompts/zh-TW/neon-sky-course.md)
-- [VR 裡的冬日雪仗](prompts/zh-TW/snowball-split-screen.md)
-- [在積雪的山脊上巡邏](prompts/zh-TW/snow-ridge-patrol.md)
+- [用密碼鍵盤開啟下一間房](prompts/zh-TW/keypad-prototype.md)
+- [餃子大戰炒鍋](prompts/zh-TW/dumpling-versus-wok.md)
+- [巫師登上競技場](prompts/zh-TW/wizard-arena-rpg.md)
+- [雲端空戰](prompts/zh-TW/cloud-dogfight.md)
+- [法術鋪滿戰場](prompts/zh-TW/crowded-battle-rpg.md)
+- [在 Timberline 追蹤獵物](prompts/zh-TW/timberline-hunt.md)
+- [駕車穿過利馬街區](prompts/zh-TW/garua-lima.md)
+- [瞄準鏡裡的沙漠車隊](prompts/zh-TW/desert-convoy.md)
+- [飛越曼哈頓車流](prompts/zh-TW/above-manhattan.md)
+- [美式足球帶球突破](prompts/zh-TW/gridiron-football-league.md)
+- [駕駛艙裡的空戰](prompts/zh-TW/brrrrt-dogfight.md)
+- [Last Fathom 水城交火](prompts/zh-TW/last-fathom.md)
+- [Extronus 體素冒險](prompts/zh-TW/extronus.md)
+- [虛擬實境夜間任務](prompts/zh-TW/quest-night-mission.md)
+- [兩位爸爸搶最後一件玩具](prompts/zh-TW/last-toy-standing.md)
+- [兩隻貓追同一個光點](prompts/zh-TW/sleeping-owner.md)
+- [騎手身後的東京熄燈了](prompts/zh-TW/blackout-tokyo.md)
+- [大軍進擊 Calamity](prompts/zh-TW/calamity-mode.md)
+- [格鬥遊戲的出招時機](prompts/zh-TW/fighting-game-timing.md)
+- [噴射機離地升空](prompts/zh-TW/jet-runway.md)
+- [Swamp Dock 卡丁車賽](prompts/zh-TW/swamp-dock.md)
+- [在 Rivals Rise 管理球隊](prompts/zh-TW/rivals-rise.md)
+- [在高速公路車流中競速](prompts/zh-TW/godot-highway-cruise.md)
+- [飛越特拉維夫的跑車](prompts/zh-TW/tel-aviv-roadster.md)
+- [維京人迎戰北海巨妖](prompts/zh-TW/last-longship.md)
+- [接住返航的火箭](prompts/zh-TW/rocket-catch.md)
+- [林間的恐龍](prompts/zh-TW/dino-forest.md)
+- [靠最後一點燃料登月](prompts/zh-TW/lunar-dust.md)
+- [探索幽暗莊園](prompts/zh-TW/hollow-manor.md)
+- [體素世界裡的小遊戲](prompts/zh-TW/voxel-minigames.md)
+- [按順序放動物出門](prompts/zh-TW/open-the-barn.md)
+- [給頭頂的花園理髮](prompts/zh-TW/head-gardener.md)
+- [在 Groundswell 穿過浪管](prompts/zh-TW/groundswell.md)
+- [在 Descenso 騎車速降](prompts/zh-TW/descenso.md)
+- [在 Surprise Island 建家園](prompts/zh-TW/surprise-island.md)
+- [Arborcane 治療師之旅](prompts/zh-TW/arborcane.md)
+- [騎上 K 線巨獸](prompts/zh-TW/volatility-rider.md)
+- [小行星群中求生](prompts/zh-TW/asteroid-orbit.md)
+- [在城市街道上畫光軌](prompts/zh-TW/traza.md)
+- [終端機指令變成戰鬥招式](prompts/zh-TW/kurogane.md)
+- [嘗試不同的世界結局](prompts/zh-TW/pre-alpha-world.md)
+- [一家人做的合作型街機遊戲](prompts/zh-TW/cooperative-arcade.md)
+- [Clanker Wars 戰術艦戰](prompts/zh-TW/clanker-wars.md)
+- [算術格子裡的忍者](prompts/zh-TW/ninja-arithmetic.md)
+- [廢墟中的回合制戰鬥](prompts/zh-TW/turn-based-ruins.md)
+- [穿翼裝飛越煙霧標記](prompts/zh-TW/wingsuit-smoke.md)
+- [角色碎成方塊](prompts/zh-TW/blocks-in-motion.md)
+- [貓熊探訪 Round Gardens](prompts/zh-TW/panda-gardens.md)
+- [滑翔傘飛越博卡拉](prompts/zh-TW/pokhara.md)
+- [寺院裡的決鬥](prompts/zh-TW/bara-versus-tirta.md)
+- [遭遇恐龍後求生](prompts/zh-TW/laramidia.md)
+- [毛筆化身戰鬥機甲](prompts/zh-TW/four-treasures.md)
+- [小英雄迎戰飛蛾王](prompts/zh-TW/wick-moth-king.md)
+- [客廳裡的貪吃蛇](prompts/zh-TW/house-python.md)
+- [小傢伙被風吹偏了方向](prompts/zh-TW/thumpkin.md)
+- [讓地牢探險動起來](prompts/zh-TW/necromancer-roguelike.md)
+- [身體變成遊戲地圖](prompts/zh-TW/microbe-map.md)
+- [多人遊戲大廳改版前後](prompts/zh-TW/casino-before-after.md)
+- [初探 Starfall Woods](prompts/zh-TW/starfall-woods.md)
+- [乘地鐵穿越紐約](prompts/zh-TW/nyc-overworld.md)
+- [在 Spellscape 迎戰太陽](prompts/zh-TW/spellscape.md)
+- [從灰模到實戰](prompts/zh-TW/metahuman-gameplay.md)
+- [舊金山滑板速降](prompts/zh-TW/downhill-sf.md)
+- [從睡龍身邊偷取寶藏](prompts/zh-TW/sleeping-dragon.md)
 
-**🎬 影片與動畫** · 65
+**🎬 影片與動畫** · 57
 
-- [新雪上的八秒鐘](prompts/zh-TW/powder-skier-code.md)
-- [浪花破碎的兩種樣貌](prompts/zh-TW/clay-breakers.md)
-- [用程式碼畫出的愛情故事](prompts/zh-TW/coded-romance.md)
-- [音樂短片裡一本正經的舞步](prompts/zh-TW/dance-mv-kling.md)
-- [把草圖剪成音樂短片](prompts/zh-TW/line-art-music-cut.md)
-- [薑餅人來徵求 Cookie 許可](prompts/zh-TW/gingerbread-choice.md)
-- [植物主題關卡預告](prompts/zh-TW/plant-stage-trailer.md)
-- [一滴墨裡的群山](prompts/zh-TW/ink-mountains-film.md)
-- [在 Blender 裡預演運鏡](prompts/zh-TW/blender-camera-rehearsal.md)
-- [用一整個資料夾的素材剪出遊樂場短片](prompts/zh-TW/venue-reel-edit.md)
-- [一條線奔向奇點](prompts/zh-TW/line-to-singularity.md)
-- [棋盤格踩著節拍轉動](prompts/zh-TW/checkerboard-sync.md)
-- [一張產品照變成十秒廣告](prompts/zh-TW/can-commercial.md)
-- [小偷讓城市重新亮起來](prompts/zh-TW/night-thief-film.md)
-- [開發中遊戲的首支預告](prompts/zh-TW/indie-demo-cut.md)
-- [把現有影片重剪成預告片](prompts/zh-TW/footage-to-trailer.md)
-- [十分鐘動畫裡的企鵝](prompts/zh-TW/penguin-anime.md)
-- [讓拿破崙傳記動起來](prompts/zh-TW/napoleon-animated-biography.md)
-- [兩隻騎腳踏車的鵜鶘](prompts/zh-TW/pelican-cycle-test.md)
-- [五十秒科幻恐怖短片](prompts/zh-TW/ice-horror-film.md)
-- [春日花下的甜點](prompts/zh-TW/spring-sweets-animation.md)
-- [特寫裡的招呼](prompts/zh-TW/shrine-avatar-gestures.md)
-- [穿過 C1 的隧道](prompts/zh-TW/c1-tunnel-sequence.md)
-- [滿身是刺的小動物走上尖刺地面](prompts/zh-TW/spines-and-spikes.md)
-- [火花雨中的香水瓶](prompts/zh-TW/fragrance-particles.md)
-- [從甲板到深海](prompts/zh-TW/storm-at-sea.md)
-- [兩分鐘的 Python 動畫](prompts/zh-TW/python-animated-short.md)
-- [聖誕老人來挑釁](prompts/zh-TW/santa-showdown.md)
-- [千墓騎士](prompts/zh-TW/knight-of-graves.md)
-- [枝頭的燈火](prompts/zh-TW/tree-lights-film.md)
-- [從蹲伏到揮劍](prompts/zh-TW/sword-pose-study.md)
-- [一年的動畫作品集錦](prompts/zh-TW/year-in-clips.md)
-- [最後一刻的採購](prompts/zh-TW/last-minute-shopping.md)
-- [同一段動態圖像，兩種演繹](prompts/zh-TW/arabic-motion-comparison.md)
-- [鵜鶘和爆竹](prompts/zh-TW/pelican-firecracker.md)
-- [入夜後的海岸公路](prompts/zh-TW/coast-to-neon.md)
-- [十個保齡球瓶躲球記](prompts/zh-TW/dodging-bowling-pins.md)
-- [從一閃微光到木星](prompts/zh-TW/code-cosmos-film.md)
-- [手肘和小指](prompts/zh-TW/elbow-nerve-animation.md)
-- [最後的火把](prompts/zh-TW/last-torch-short.md)
-- [測試有翼生物的步態](prompts/zh-TW/winged-creature-motion.md)
-- [雪霧中的兩輛賽車](prompts/zh-TW/snow-track-sequence.md)
-- [檢查直式短片的最終剪輯](prompts/zh-TW/short-video-finishing.md)
-- [從鉛筆草圖到凌空飛行的噴射機](prompts/zh-TW/kaan-animation.md)
-- [穿越光影長廊](prompts/zh-TW/halls-of-light.md)
-- [雪中的蒸汽列車](prompts/zh-TW/steam-train-night.md)
-- [墜落途中穿過七個世界](prompts/zh-TW/seven-world-fall.md)
-- [雨夜來電](prompts/zh-TW/anime-neighbour.md)
-- [滿月前的人影](prompts/zh-TW/moonlit-anime.md)
-- [從剛破殼的小恐龍眼裡看世界](prompts/zh-TW/hatchling-pov.md)
-- [追隨長矛的弧線](prompts/zh-TW/spear-combination.md)
-- [三個角色共用一套拋接動作](prompts/zh-TW/trick-motion-rig.md)
-- [玩具車裡的童年記憶](prompts/zh-TW/childhood-memory-film.md)
-- [飛石打掉一小塊車漆後，車身為何會生鏽？](prompts/zh-TW/stone-chip-rust.md)
-- [困在電梯前的機器人](prompts/zh-TW/robots-at-lift.md)
-- [在時間軸上拆解一個鏡頭](prompts/zh-TW/effects-edit-timeline.md)
-- [聖誕追逐的四個版本](prompts/zh-TW/four-holiday-renders.md)
-- [從分鏡設計到動畫剪輯](prompts/zh-TW/anime-shot-planning.md)
-- [從座艙看低空掠過](prompts/zh-TW/cockpit-valley-flight.md)
-- [鮮奶油落在塔皮上](prompts/zh-TW/dessert-ad.md)
-- [穿越不同世界，手始終在畫面裡](prompts/zh-TW/handheld-scene-test.md)
-- [峇里島上的一副墨鏡](prompts/zh-TW/monkey-camera-bali.md)
-- [Roblox 裡的霓虹爆閃](prompts/zh-TW/neon-roblox-effects.md)
-- [鏡頭拉遠，一層世界包著另一層](prompts/zh-TW/nested-zoom-film.md)
-- [《蒙古人的秘聞》預告片](prompts/zh-TW/mongol-story-trailer.md)
+- [1793 年土倫圍城戰](prompts/zh-TW/toulon-under-fire.md)
+- [風雪中受詛咒的浪人](prompts/zh-TW/cursed-ronin.md)
+- [剪紙神樂舞](prompts/zh-TW/paper-kagura.md)
+- [火海中的橋上決鬥](prompts/zh-TW/bridge-of-flames.md)
+- [動畫裡的牛頓一生](prompts/zh-TW/newton-in-animation.md)
+- [駛向未知的恐懼](prompts/zh-TW/sea-of-cthulhu.md)
+- [刀鋒劃破虛空](prompts/zh-TW/crimson-slash.md)
+- [暗廳裡的人影](prompts/zh-TW/hall-of-shadows.md)
+- [畫中人的雙手](prompts/zh-TW/paintings-in-motion.md)
+- [有馬紀念賽馬](prompts/zh-TW/arima-running-test.md)
+- [膝蓋反著彎的小偷](prompts/zh-TW/burglar-knee-bug.md)
+- [百年後的東京剖面](prompts/zh-TW/future-tokyo-tower.md)
+- [火箭引擎剖面](prompts/zh-TW/rocket-engine-cutaway.md)
+- [馬匹變換步態](prompts/zh-TW/horse-gait-study.md)
+- [走進 Asylum Zero 的長廊](prompts/zh-TW/asylum-zero.md)
+- [Monica 產品短片](prompts/zh-TW/monica-product-spot.md)
+- [三個模型讓馬走起來](prompts/zh-TW/horse-animation-three-models.md)
+- [火紅天幕下的兩道身影](prompts/zh-TW/fire-and-silhouettes.md)
+- [夜間列車脫軌](prompts/zh-TW/derailment-at-night.md)
+- [巨型棋子間的夢境](prompts/zh-TW/chessboard-dream.md)
+- [暗街上的紅色光痕](prompts/zh-TW/red-streak-anime.md)
+- [暗處動起來的照片](prompts/zh-TW/photo-in-the-dark.md)
+- [跳出畫面的字母](prompts/zh-TW/doom-lettering.md)
+- [泛光燈下的賽車](prompts/zh-TW/formula-one-rain.md)
+- [藍色舞臺上的獨舞](prompts/zh-TW/dance-over-water.md)
+- [戰時歐洲動態地圖](prompts/zh-TW/great-war-map.md)
+- [光點組成的舞者](prompts/zh-TW/figure-of-light.md)
+- [車輪變成花朵](prompts/zh-TW/la-ronde-match-cuts.md)
+- [金屬鳥睜開眼睛](prompts/zh-TW/simurg-flight.md)
+- [手臂彎錯了方向](prompts/zh-TW/bent-arm-render.md)
+- [卡通角色隱入黑暗](prompts/zh-TW/stoppino.md)
+- [重訪平成初年的電腦動畫](prompts/zh-TW/early-heisei-cg.md)
+- [龐貝的最後一天](prompts/zh-TW/last-day-of-pompeii.md)
+- [計數器裡的一生](prompts/zh-TW/sixty-five-years.md)
+- [走進聖誕老人的工坊](prompts/zh-TW/north-pole-logistics.md)
+- [克勞瑟的動畫傳記](prompts/zh-TW/rescued-at-sea.md)
+- [剪出一場動畫對決](prompts/zh-TW/anime-fight-edit.md)
+- [逐格指導臉部表情](prompts/zh-TW/facial-expression-rig.md)
+- [暴風雪中的企鵝](prompts/zh-TW/penguin-storm.md)
+- [用程式碼許個願](prompts/zh-TW/code-only-wish.md)
+- [讀書的少女抬頭了](prompts/zh-TW/reading-break.md)
+- [潛入冰層之下](prompts/zh-TW/below-the-ice.md)
+- [兩支豎笛的爭論](prompts/zh-TW/clarinet-argument.md)
+- [一個問題變成一部短片](prompts/zh-TW/depths-of-thought.md)
+- [黃衣小人上岸記](prompts/zh-TW/gnormies-booty.md)
+- [控制台前的太空人](prompts/zh-TW/astronaut-console.md)
+- [會動的材質字](prompts/zh-TW/living-materials.md)
+- [用 Blender 規劃庭院鏡頭](prompts/zh-TW/planning-animated-locations.md)
+- [從漢堡港飛進微縮鐵路](prompts/zh-TW/hamburg-in-miniature.md)
+- [從眼睛切到月亮](prompts/zh-TW/eye-to-moon.md)
+- [蜜蜂的飛行](prompts/zh-TW/honeybee-flight.md)
+- [字母的跨年派對](prompts/zh-TW/letters-after-dark.md)
+- [體素遊戲預告片](prompts/zh-TW/voxel-launch-film.md)
+- [邊跳舞邊換造型](prompts/zh-TW/parametric-stage-dancer.md)
+- [用畫面解說時間與重力](prompts/zh-TW/time-and-gravity.md)
+- [一條路穿越四季](prompts/zh-TW/four-seasons-drive.md)
+- [小丑騎著獨輪車駛來](prompts/zh-TW/jester-unicycle.md)
 
 </details>
 
@@ -194,7 +186,7 @@
 
 [Vesperwing](https://agentbattle.dev/data/matches/pinball-52b667/demo-b/index.html) · [@ZazaGDev](https://x.com/ZazaGDev/status/2135526745977627020) · [#145](#case-145)
 
-[Times Table](https://play-times-table.netlify.app/) · [@emollick](https://x.com/emollick/status/2135627936141115717) · 遊玩時切換年代或遊戲類型，規則和畫面也會跟著變化。這款遊戲另外列出，未計入 396 段錄影。
+[Times Table](https://play-times-table.netlify.app/) · [@emollick](https://x.com/emollick/status/2135627936141115717) · 遊玩時切換年代或遊戲類型，規則和畫面也會跟著變化。這款遊戲另外列出，未計入 517 段錄影。
 
 [Second Reef](https://secondreef.surf) · [@sobedominik](https://x.com/sobedominik/status/2135809222478909569) · [#172](#case-172)
 
@@ -260,10 +252,65 @@
 
 [The Floor Is Lava](https://flxrnc.github.io/the-floor-is-lava/) · [@flxrnc](https://x.com/flxrnc/status/2136537555688464584) · [#389](#case-389)
 
+[Super Bao](https://baobash.com/games/super-bao?from=x-superbao) · [@buildwithmikee](https://x.com/buildwithmikee/status/2136996919990002029) · [#455](#case-455)
+
+[Sandur](https://lazyluigi.github.io/sandur/) · [@theLazyLuigi](https://x.com/theLazyLuigi/status/2136993190041546880) · [#457](#case-457)
+
+[GFL: Gridiron Football League](https://tesana.com/game/gfl-gridiron-football-league) · [@M__Houser](https://x.com/M__Houser/status/2136977003224211540) · [#463](#case-463)
+
+[Brrrrt Dogfight](https://forkedpush.itch.io/brrrrt-dogfight) · [@ForkedPush](https://x.com/ForkedPush/status/2136947670908563850) · [#464](#case-464)
+
+[Extronus](https://extronus.com/) · [@42Ohms](https://x.com/42Ohms/status/2136993557454221615) · [#466](#case-466)
+
+[Last Toy Standing](https://madebysourasith-sudo.github.io/last-toy-standing-game/) · [@titepommee](https://x.com/titepommee/status/2136982415771902222) · [#468](#case-468)
+
+[Calamity](https://vrep.org/) · [@DevoidSloth](https://x.com/DevoidSloth/status/2136971837712240820) · [#471](#case-471)
+
+[The Last Longship](https://claude.ai/artifact/1PFDxfcQBM1WaTufMzkSdH) · [@0xVitalya](https://x.com/0xVitalya/status/2136940320801648714) · [#478](#case-478)
+
+[Open the Barn](https://barn-prototype.pages.dev/?lang=en) · [@hazem_ozmen](https://x.com/hazem_ozmen/status/2136895525115122070) · [#484](#case-484)
+
+[Head Gardener](https://claude.ai/artifact/M9JeWw197wXjLeLxGgTv1T) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2136890886953042149) · [#485](#case-485)
+
+[Groundswell](https://groundswell.tinycode.ai/) · [@Shuo_C](https://x.com/Shuo_C/status/2136889288747037171) · [#486](#case-486)
+
+[Surprise Island](https://island.greimel.me/) · [@acevail_](https://x.com/acevail_/status/2136881061242318966) · [#488](#case-488)
+
+[Arborcane](https://www.trae.com/arborcane) · [@wisefool](https://x.com/wisefool/status/2136879919850287607) · [#489](#case-489)
+
+[Ride the Volatility](https://claude.ai/artifact/HmbrPSD7HwGNbhUMurKttV) · [@hammertime_one](https://x.com/hammertime_one/status/2136876195174072377) · [#490](#case-490)
+
+[Traza](https://revul.es/traza/) · [@C_Revul](https://x.com/C_Revul/status/2136870410922930212) · [#492](#case-492)
+
+[Kurogane](https://kurogane.constech.dev/play/start/) · [@constechDev](https://x.com/constechDev/status/2136985925544751492) · [#493](#case-493)
+
+[百忍組手](https://apps.junno.dev/x/hyakunin/) · [@frog_tadano](https://x.com/frog_tadano/status/2136960452840268223) · [#497](#case-497)
+
+[Panda and the Round Gardens](https://panda.worldphysics101.com/) · [@dhinckley](https://x.com/dhinckley/status/2136864345867042918) · [#501](#case-501)
+
+[Pokhara](https://play-pokhara.vercel.app/) · [@freaktopusWho](https://x.com/freaktopusWho/status/2136863230647763273) · [#502](#case-502)
+
+[Bara vs Tirta](https://bara-vs-tirta.vercel.app/) · [@dharmautomo](https://x.com/dharmautomo/status/2136849966509506892) · [#503](#case-503)
+
+[Laramidia](https://claude.ai/artifact/PANqaHbeQcaCQg4SJkSMSo) · [@robertocamber2](https://x.com/robertocamber2/status/2136849258229928244) · [#504](#case-504)
+
+[Four Treasures](https://degeninbtc.github.io/four-treasures/) · [@Untethered_X](https://x.com/Untethered_X/status/2136848189550694643) · [#505](#case-505)
+
+[Wick and the Moth King](https://wick-trial.tatsunoritojo.com/?lang=en) · [@Tattsu_0722](https://x.com/Tattsu_0722/status/2136846496226316377) · [#506](#case-506)
+
+[NYC Overworld](https://nycoverworld.volkopat.me/) · [@volkopat2](https://news.ycombinator.com/item?id=51065080) · [#513](#case-513)
+
+[Downhill SF](https://downhill-sf.pages.dev/) · [@higgsfield_ai](https://x.com/higgsfield_ai/status/2136478641848463818) · [#516](#case-516)
+
+[Escape-V](https://escape-v.com/play/claude-opus-5-6-claude-code-xhigh/) · [@cjonas](https://news.ycombinator.com/item?id=51067362) · 在這組模型比較的 Opus 5.6 版本中，駕駛貨運太空船往返於各顆衛星之間。
+
+[Salt & Putter](https://claude.ai/artifact/ARjjdphuH2BdctmGFpJoSZ) · [@ariwilson](https://news.ycombinator.com/item?id=51063389) · 在 Opus 5.6 版本中，到海島上打一場三洞迷你高爾夫。
+
 <a id="news"></a>
 
 ## 📰 更新
 
+- **2026-12-27** · 新增 57 部影片與動畫、64 段遊戲實機錄影。坐上曼哈頓的地鐵，或看看層層剪紙如何舞出一段神樂。
 - **2026-12-26** · 這次新增 65 部影片與動畫，以及 64 段遊戲實錄。看看 10 支保齡球瓶怎麼躲球，或騎著單車穿越曼徹斯特。
 - **2026-12-25** · 這次新增 27 部影片與動畫、43 段遊戲實機錄影。跟著蜂鳥穿越雨林，或看看格鬥遊戲裡的一拳為什麼打不中對手。
 - **2026-12-24** · 新增 16 部影片與動畫、28 段遊戲實錄，以及 5 則創作者公開的提示詞。可以試玩 Times Table，或是到 Second Reef 衝浪。
@@ -281,19 +328,341 @@
 - [快速開始](#quick-start)
 - [在瀏覽器中試玩](#play)
 - [更新](#news)
-- [🎬 影片與動畫](#video-and-animation) (175)
-- [🎮 遊戲與原型](#3d-games) (164)
+- [🎬 影片與動畫](#video-and-animation) (232)
+- [🎮 遊戲與原型](#3d-games) (228)
 - [🧊 3D 場景與模擬器](#3d-scenes-and-simulations) (57)
 - [相關資源](#related-repositories)
 - [致謝](#acknowledge)
 
 點選標題或 GIF 會開啟 EvoLink 模型頁面。從卡片下方的詳細連結可查看原始貼文及完整影片。
 
+[mv-preview]: https://evolink.ai/claude-opus-5-6?utm_source=github&utm_medium=gallery&utm_campaign=awesome-opus-5-6-video-and-3d-games&utm_content=gallery_preview
+[mv-title]: https://evolink.ai/claude-opus-5-6?utm_source=github&utm_medium=gallery&utm_campaign=awesome-opus-5-6-video-and-3d-games&utm_content=gallery_title
+
 <a id="video-and-animation"></a>
 
 ## 🎬 影片與動畫
 
 <table>
+<tr>
+<td width="33%" valign="top"><a id="case-397"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/toulon-under-fire.gif?v=4301b65d0fa96d46" alt="1793 年土倫圍城戰" width="100%">][mv-preview]<br>[<b>1793 年土倫圍城戰</b>][mv-title]<br><sub><a href="https://x.com/iantic3d">@iantic3d</a> · <a href="prompts/zh-TW/toulon-under-fire.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-398"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/cursed-ronin.gif?v=419dfa1713f018ae" alt="風雪中受詛咒的浪人" width="100%">][mv-preview]<br>[<b>風雪中受詛咒的浪人</b>][mv-title]<br><sub><a href="https://x.com/NiphermeDave">@NiphermeDave</a> · <a href="prompts/zh-TW/cursed-ronin.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-399"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/paper-kagura.gif?v=865addececfa3d36" alt="剪紙神樂舞" width="100%">][mv-preview]<br>[<b>剪紙神樂舞</b>][mv-title]<br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/zh-TW/paper-kagura.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-400"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/bridge-of-flames.gif?v=d016891120c2f603" alt="火海中的橋上決鬥" width="100%">][mv-preview]<br>[<b>火海中的橋上決鬥</b>][mv-title]<br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="prompts/zh-TW/bridge-of-flames.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-401"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/newton-in-animation.gif?v=ab567b8c57e62ae3" alt="動畫裡的牛頓一生" width="100%">][mv-preview]<br>[<b>動畫裡的牛頓一生</b>][mv-title]<br><sub><a href="https://x.com/madmadhere">@madmadhere</a> · <a href="prompts/zh-TW/newton-in-animation.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-402"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sea-of-cthulhu.gif?v=6b985aa542c836a4" alt="駛向未知的恐懼" width="100%">][mv-preview]<br>[<b>駛向未知的恐懼</b>][mv-title]<br><sub><a href="https://x.com/bozurik">@bozurik</a> · <a href="prompts/zh-TW/sea-of-cthulhu.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-403"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/crimson-slash.gif?v=31b178b3e56f9106" alt="刀鋒劃破虛空" width="100%">][mv-preview]<br>[<b>刀鋒劃破虛空</b>][mv-title]<br><sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · <a href="prompts/zh-TW/crimson-slash.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-404"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/hall-of-shadows.gif?v=447b354b336eddea" alt="暗廳裡的人影" width="100%">][mv-preview]<br>[<b>暗廳裡的人影</b>][mv-title]<br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="prompts/zh-TW/hall-of-shadows.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-405"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/paintings-in-motion.gif?v=0e020b598559d071" alt="畫中人的雙手" width="100%">][mv-preview]<br>[<b>畫中人的雙手</b>][mv-title]<br><sub><a href="https://x.com/livelaughgreg">@livelaughgreg</a> · <a href="prompts/zh-TW/paintings-in-motion.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-406"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/arima-running-test.gif?v=1a8ca1111c8965a8" alt="有馬紀念賽馬" width="100%">][mv-preview]<br>[<b>有馬紀念賽馬</b>][mv-title]<br><sub><a href="https://x.com/AIPRE_GALLOP">@AIPRE_GALLOP</a> · <a href="prompts/zh-TW/arima-running-test.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-407"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/burglar-knee-bug.gif?v=25ba2db403150121" alt="膝蓋反著彎的小偷" width="100%">][mv-preview]<br>[<b>膝蓋反著彎的小偷</b>][mv-title]<br><sub><a href="https://x.com/AnAIRenaissance">@AnAIRenaissance</a> · <a href="prompts/zh-TW/burglar-knee-bug.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-408"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/future-tokyo-tower.gif?v=944c49028e6dadc8" alt="百年後的東京剖面" width="100%">][mv-preview]<br>[<b>百年後的東京剖面</b>][mv-title]<br><sub><a href="https://x.com/niramayo2096">@niramayo2096</a> · <a href="prompts/zh-TW/future-tokyo-tower.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-409"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rocket-engine-cutaway.gif?v=f0fc6dbe9e212c36" alt="火箭引擎剖面" width="100%">][mv-preview]<br>[<b>火箭引擎剖面</b>][mv-title]<br><sub><a href="https://x.com/christoph_roh">@christoph_roh</a> · <a href="prompts/zh-TW/rocket-engine-cutaway.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-410"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/horse-gait-study.gif?v=46f779cea4be8ad8" alt="馬匹變換步態" width="100%">][mv-preview]<br>[<b>馬匹變換步態</b>][mv-title]<br><sub><a href="https://x.com/azakhary">@azakhary</a> · <a href="prompts/zh-TW/horse-gait-study.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-411"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/asylum-zero.gif?v=77c66d5758ceccdb" alt="走進 Asylum Zero 的長廊" width="100%">][mv-preview]<br>[<b>走進 Asylum Zero 的長廊</b>][mv-title]<br><sub><a href="https://x.com/Diesol">@Diesol</a> · <a href="prompts/zh-TW/asylum-zero.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-412"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/monica-product-spot.gif?v=2bf103aae709dba4" alt="Monica 產品短片" width="100%">][mv-preview]<br>[<b>Monica 產品短片</b>][mv-title]<br><sub><a href="https://x.com/thesekinah">@thesekinah</a> · <a href="prompts/zh-TW/monica-product-spot.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-413"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/horse-animation-three-models.gif?v=e0f6e26ab39d1dac" alt="三個模型讓馬走起來" width="100%">][mv-preview]<br>[<b>三個模型讓馬走起來</b>][mv-title]<br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="prompts/zh-TW/horse-animation-three-models.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-414"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/fire-and-silhouettes.gif?v=4e80af2ccf118088" alt="火紅天幕下的兩道身影" width="100%">][mv-preview]<br>[<b>火紅天幕下的兩道身影</b>][mv-title]<br><sub><a href="https://x.com/aytyen">@aytyen</a> · <a href="prompts/zh-TW/fire-and-silhouettes.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-415"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/derailment-at-night.gif?v=adf1f1fad83a3fa6" alt="夜間列車脫軌" width="100%">][mv-preview]<br>[<b>夜間列車脫軌</b>][mv-title]<br><sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · <a href="prompts/zh-TW/derailment-at-night.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-416"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/chessboard-dream.gif?v=0a7d4f0efdddde52" alt="巨型棋子間的夢境" width="100%">][mv-preview]<br>[<b>巨型棋子間的夢境</b>][mv-title]<br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="prompts/zh-TW/chessboard-dream.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-417"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/red-streak-anime.gif?v=e17df16cdd4ee76d" alt="暗街上的紅色光痕" width="100%">][mv-preview]<br>[<b>暗街上的紅色光痕</b>][mv-title]<br><sub><a href="https://x.com/szounft">@szounft</a> · <a href="prompts/zh-TW/red-streak-anime.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-418"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/photo-in-the-dark.gif?v=87b450c5d55d3a16" alt="暗處動起來的照片" width="100%">][mv-preview]<br>[<b>暗處動起來的照片</b>][mv-title]<br><sub><a href="https://x.com/qavhel">@qavhel</a> · <a href="prompts/zh-TW/photo-in-the-dark.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-419"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/doom-lettering.gif?v=286fd44cca5029f6" alt="跳出畫面的字母" width="100%">][mv-preview]<br>[<b>跳出畫面的字母</b>][mv-title]<br><sub><a href="https://x.com/aadrivv_">@aadrivv_</a> · <a href="prompts/zh-TW/doom-lettering.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-420"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/formula-one-rain.gif?v=d1ef446dd2dfa797" alt="泛光燈下的賽車" width="100%">][mv-preview]<br>[<b>泛光燈下的賽車</b>][mv-title]<br><sub><a href="https://x.com/ksy8624">@ksy8624</a> · <a href="prompts/zh-TW/formula-one-rain.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-421"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/dance-over-water.gif?v=5bc4b40230da1609" alt="藍色舞臺上的獨舞" width="100%">][mv-preview]<br>[<b>藍色舞臺上的獨舞</b>][mv-title]<br><sub><a href="https://x.com/Thorn_luxury">@Thorn_luxury</a> · <a href="prompts/zh-TW/dance-over-water.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-422"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/great-war-map.gif?v=33acabaae77f6b57" alt="戰時歐洲動態地圖" width="100%">][mv-preview]<br>[<b>戰時歐洲動態地圖</b>][mv-title]<br><sub><a href="https://x.com/tj3CaLeQ0IUxlhx">@tj3CaLeQ0IUxlhx</a> · <a href="prompts/zh-TW/great-war-map.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-423"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/figure-of-light.gif?v=1777db042a867a7e" alt="光點組成的舞者" width="100%">][mv-preview]<br>[<b>光點組成的舞者</b>][mv-title]<br><sub><a href="https://x.com/futatabi_rojode">@futatabi_rojode</a> · <a href="prompts/zh-TW/figure-of-light.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-424"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/la-ronde-match-cuts.gif?v=aa890325f2de08d0" alt="車輪變成花朵" width="100%">][mv-preview]<br>[<b>車輪變成花朵</b>][mv-title]<br><sub><a href="https://x.com/yu_hito_00">@yu_hito_00</a> · <a href="prompts/zh-TW/la-ronde-match-cuts.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-425"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/simurg-flight.gif?v=1c7c415c90d8a8b0" alt="金屬鳥睜開眼睛" width="100%">][mv-preview]<br>[<b>金屬鳥睜開眼睛</b>][mv-title]<br><sub><a href="https://x.com/barisgcynr">@barisgcynr</a> · <a href="prompts/zh-TW/simurg-flight.md">查看案例 · 提示詞</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-426"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/bent-arm-render.gif?v=5e4ca0c62f0ff11c" alt="手臂彎錯了方向" width="100%">][mv-preview]<br>[<b>手臂彎錯了方向</b>][mv-title]<br><sub><a href="https://x.com/ArenaSiegeGame">@ArenaSiegeGame</a> · <a href="prompts/zh-TW/bent-arm-render.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-427"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/stoppino.gif?v=79d1cfb756836e7a" alt="卡通角色隱入黑暗" width="100%">][mv-preview]<br>[<b>卡通角色隱入黑暗</b>][mv-title]<br><sub><a href="https://x.com/MaxCasu">@MaxCasu</a> · <a href="prompts/zh-TW/stoppino.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-428"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/early-heisei-cg.gif?v=5c6c89d832a5ea54" alt="重訪平成初年的電腦動畫" width="100%">][mv-preview]<br>[<b>重訪平成初年的電腦動畫</b>][mv-title]<br><sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · <a href="prompts/zh-TW/early-heisei-cg.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-429"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-day-of-pompeii.gif?v=56d36b0605c566aa" alt="龐貝的最後一天" width="100%">][mv-preview]<br>[<b>龐貝的最後一天</b>][mv-title]<br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/zh-TW/last-day-of-pompeii.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-430"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sixty-five-years.gif?v=796c48b53128f5a9" alt="計數器裡的一生" width="100%">][mv-preview]<br>[<b>計數器裡的一生</b>][mv-title]<br><sub><a href="https://x.com/loshmi">@loshmi</a> · <a href="prompts/zh-TW/sixty-five-years.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-431"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/north-pole-logistics.gif?v=2827543c51c4e4a9" alt="走進聖誕老人的工坊" width="100%">][mv-preview]<br>[<b>走進聖誕老人的工坊</b>][mv-title]<br><sub><a href="https://x.com/internetphysics">@internetphysics</a> · <a href="prompts/zh-TW/north-pole-logistics.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-432"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rescued-at-sea.gif?v=4b0235c95282f66e" alt="克勞瑟的動畫傳記" width="100%">][mv-preview]<br>[<b>克勞瑟的動畫傳記</b>][mv-title]<br><sub><a href="https://x.com/Lionieio">@Lionieio</a> · <a href="prompts/zh-TW/rescued-at-sea.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-433"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/anime-fight-edit.gif?v=8facd7e0cddb88c8" alt="剪出一場動畫對決" width="100%">][mv-preview]<br>[<b>剪出一場動畫對決</b>][mv-title]<br><sub><a href="https://x.com/learnbyIsmail">@learnbyIsmail</a> · <a href="prompts/zh-TW/anime-fight-edit.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-434"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/facial-expression-rig.gif?v=610ea6eabe0e7e40" alt="逐格指導臉部表情" width="100%">][mv-preview]<br>[<b>逐格指導臉部表情</b>][mv-title]<br><sub><a href="https://x.com/ElevenCreative">@ElevenCreative</a> · <a href="prompts/zh-TW/facial-expression-rig.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-435"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/penguin-storm.gif?v=e7d164c26b72fb3c" alt="暴風雪中的企鵝" width="100%">][mv-preview]<br>[<b>暴風雪中的企鵝</b>][mv-title]<br><sub><a href="https://x.com/lumpusai">@lumpusai</a> · <a href="prompts/zh-TW/penguin-storm.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-436"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/code-only-wish.gif?v=c445a9bff94b9b19" alt="用程式碼許個願" width="100%">][mv-preview]<br>[<b>用程式碼許個願</b>][mv-title]<br><sub><a href="https://x.com/AIPlayerDayu">@AIPlayerDayu</a> · <a href="prompts/zh-TW/code-only-wish.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-437"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/reading-break.gif?v=f1b2214752cf9c0f" alt="讀書的少女抬頭了" width="100%">][mv-preview]<br>[<b>讀書的少女抬頭了</b>][mv-title]<br><sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · <a href="prompts/zh-TW/reading-break.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-438"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/below-the-ice.gif?v=a0fd789327381e81" alt="潛入冰層之下" width="100%">][mv-preview]<br>[<b>潛入冰層之下</b>][mv-title]<br><sub><a href="https://x.com/synergyproduct5">@synergyproduct5</a> · <a href="prompts/zh-TW/below-the-ice.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-439"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/clarinet-argument.gif?v=5d5305b6238d03df" alt="兩支豎笛的爭論" width="100%">][mv-preview]<br>[<b>兩支豎笛的爭論</b>][mv-title]<br><sub><a href="https://x.com/Aventurinedre_m">@Aventurinedre_m</a> · <a href="prompts/zh-TW/clarinet-argument.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-440"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/depths-of-thought.gif?v=d042ae8505e8777c" alt="一個問題變成一部短片" width="100%">][mv-preview]<br>[<b>一個問題變成一部短片</b>][mv-title]<br><sub><a href="https://x.com/Lourdy_PIERRE">@Lourdy_PIERRE</a> · <a href="prompts/zh-TW/depths-of-thought.md">查看案例 · 提示詞</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-441"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/gnormies-booty.gif?v=67b75dc7a93ef5c4" alt="黃衣小人上岸記" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>黃衣小人上岸記</b></a><br><sub><a href="https://x.com/_Tony_TT_">@_Tony_TT_</a> · <a href="prompts/zh-TW/gnormies-booty.md">查看案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-442"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/astronaut-console.gif?v=ff5806ea8e8f203d" alt="控制台前的太空人" width="100%">][mv-preview]<br>[<b>控制台前的太空人</b>][mv-title]<br><sub><a href="https://x.com/Tito_Kiragu">@Tito_Kiragu</a> · <a href="prompts/zh-TW/astronaut-console.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-443"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/living-materials.gif?v=fa929ba2802856b9" alt="會動的材質字" width="100%">][mv-preview]<br>[<b>會動的材質字</b>][mv-title]<br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · <a href="prompts/zh-TW/living-materials.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-444"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/planning-animated-locations.gif?v=6e7b8f030d5f4fa9" alt="用 Blender 規劃庭院鏡頭" width="100%">][mv-preview]<br>[<b>用 Blender 規劃庭院鏡頭</b>][mv-title]<br><sub><a href="https://x.com/michail_bul">@michail_bul</a> · <a href="prompts/zh-TW/planning-animated-locations.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-445"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/hamburg-in-miniature.gif?v=e186d246c7da2fb8" alt="從漢堡港飛進微縮鐵路" width="100%">][mv-preview]<br>[<b>從漢堡港飛進微縮鐵路</b>][mv-title]<br><sub><a href="https://x.com/lima9910">@lima9910</a> · <a href="prompts/zh-TW/hamburg-in-miniature.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-446"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/eye-to-moon.gif?v=c912b6dfb44f5120" alt="從眼睛切到月亮" width="100%">][mv-preview]<br>[<b>從眼睛切到月亮</b>][mv-title]<br><sub><a href="https://x.com/Oasiszn">@Oasiszn</a> · <a href="prompts/zh-TW/eye-to-moon.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-447"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/honeybee-flight.gif?v=73479edf2ea99e78" alt="蜜蜂的飛行" width="100%">][mv-preview]<br>[<b>蜜蜂的飛行</b>][mv-title]<br><sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · <a href="prompts/zh-TW/honeybee-flight.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-448"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/letters-after-dark.gif?v=7c119dee5681f4c8" alt="字母的跨年派對" width="100%">][mv-preview]<br>[<b>字母的跨年派對</b>][mv-title]<br><sub><a href="https://x.com/agentgid">@agentgid</a> · <a href="prompts/zh-TW/letters-after-dark.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-449"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/voxel-launch-film.gif?v=530b284b88958a8f" alt="體素遊戲預告片" width="100%">][mv-preview]<br>[<b>體素遊戲預告片</b>][mv-title]<br><sub><a href="https://x.com/capajj">@capajj</a> · <a href="prompts/zh-TW/voxel-launch-film.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-450"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/parametric-stage-dancer.gif?v=e29a1b390a06ee08" alt="邊跳舞邊換造型" width="100%">][mv-preview]<br>[<b>邊跳舞邊換造型</b>][mv-title]<br><sub><a href="https://x.com/nevesbdev">@nevesbdev</a> · <a href="prompts/zh-TW/parametric-stage-dancer.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-451"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/time-and-gravity.gif?v=bd64504065da4bd8" alt="用畫面解說時間與重力" width="100%">][mv-preview]<br>[<b>用畫面解說時間與重力</b>][mv-title]<br><sub><a href="https://x.com/Brandondoyle">@Brandondoyle</a> · <a href="prompts/zh-TW/time-and-gravity.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-452"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/four-seasons-drive.gif?v=921ad384fd2ea93c" alt="一條路穿越四季" width="100%">][mv-preview]<br>[<b>一條路穿越四季</b>][mv-title]<br><sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · <a href="prompts/zh-TW/four-seasons-drive.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-453"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/jester-unicycle.gif?v=d3a1cd59893c12db" alt="小丑騎著獨輪車駛來" width="100%">][mv-preview]<br>[<b>小丑騎著獨輪車駛來</b>][mv-title]<br><sub><a href="https://x.com/charliejhills">@charliejhills</a> · <a href="prompts/zh-TW/jester-unicycle.md">查看案例</a></sub>
+
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top"><a id="case-268"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/powder-skier-code.gif?v=a5318070472a93df" alt="新雪上的八秒鐘" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>新雪上的八秒鐘</b></a><br><sub><a href="https://x.com/joeyrichxrds">@joeyrichxrds</a> · <a href="prompts/zh-TW/powder-skier-code.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-269"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/clay-breakers.gif?v=e68f8295f4acb499" alt="浪花破碎的兩種樣貌" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>浪花破碎的兩種樣貌</b></a><br><sub><a href="https://x.com/tuzuminami">@tuzuminami</a> · <a href="prompts/zh-TW/clay-breakers.md">查看案例</a></sub></td>
@@ -597,279 +966,640 @@
 
 <table>
 <tr>
+<td width="33%" valign="top"><a id="case-454"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/keypad-prototype.gif?v=800a5189fb27f902" alt="用密碼鍵盤開啟下一間房" width="100%">][mv-preview]<br>[<b>用密碼鍵盤開啟下一間房</b>][mv-title]<br><sub><a href="https://x.com/9nty_official">@9nty_official</a> · <a href="prompts/zh-TW/keypad-prototype.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-455"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/dumpling-versus-wok.gif?v=15163de6116fed34" alt="餃子大戰炒鍋" width="100%">][mv-preview]<br>[<b>餃子大戰炒鍋</b>][mv-title]<br><sub><a href="https://x.com/buildwithmikee">@buildwithmikee</a> · <a href="prompts/zh-TW/dumpling-versus-wok.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-456"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/wizard-arena-rpg.gif?v=5e7d97ca01d5f9fa" alt="巫師登上競技場" width="100%">][mv-preview]<br>[<b>巫師登上競技場</b>][mv-title]<br><sub><a href="https://x.com/kachersoft">@kachersoft</a> · <a href="prompts/zh-TW/wizard-arena-rpg.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-457"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/cloud-dogfight.gif?v=659d0dce9826f23f" alt="雲端空戰" width="100%">][mv-preview]<br>[<b>雲端空戰</b>][mv-title]<br><sub><a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · <a href="prompts/zh-TW/cloud-dogfight.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-458"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/crowded-battle-rpg.gif?v=47c67459af9a59af" alt="法術鋪滿戰場" width="100%">][mv-preview]<br>[<b>法術鋪滿戰場</b>][mv-title]<br><sub><a href="https://x.com/babo_dark">@babo_dark</a> · <a href="prompts/zh-TW/crowded-battle-rpg.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-459"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/timberline-hunt.gif?v=eeda7c92d4fce141" alt="在 Timberline 追蹤獵物" width="100%">][mv-preview]<br>[<b>在 Timberline 追蹤獵物</b>][mv-title]<br><sub><a href="https://x.com/BigAL1486">@BigAL1486</a> · <a href="prompts/zh-TW/timberline-hunt.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-460"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/garua-lima.gif?v=d4443e9067590a7a" alt="駕車穿過利馬街區" width="100%">][mv-preview]<br>[<b>駕車穿過利馬街區</b>][mv-title]<br><sub><a href="https://x.com/adam_rosler">@adam_rosler</a> · <a href="prompts/zh-TW/garua-lima.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-461"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/desert-convoy.gif?v=c28ec06bcfae28e6" alt="瞄準鏡裡的沙漠車隊" width="100%">][mv-preview]<br>[<b>瞄準鏡裡的沙漠車隊</b>][mv-title]<br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/desert-convoy.md">查看案例 · 提示詞</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-462"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/above-manhattan.gif?v=c5e847ee8f4550df" alt="飛越曼哈頓車流" width="100%">][mv-preview]<br>[<b>飛越曼哈頓車流</b>][mv-title]<br><sub><a href="https://x.com/0xKense1">@0xKense1</a> · <a href="prompts/zh-TW/above-manhattan.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-463"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/gridiron-football-league.gif?v=5024ece6f57e0e8c" alt="美式足球帶球突破" width="100%">][mv-preview]<br>[<b>美式足球帶球突破</b>][mv-title]<br><sub><a href="https://x.com/M__Houser">@M__Houser</a> · <a href="prompts/zh-TW/gridiron-football-league.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-464"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/brrrrt-dogfight.gif?v=fd7525c3a3215428" alt="駕駛艙裡的空戰" width="100%">][mv-preview]<br>[<b>駕駛艙裡的空戰</b>][mv-title]<br><sub><a href="https://x.com/ForkedPush">@ForkedPush</a> · <a href="prompts/zh-TW/brrrrt-dogfight.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-465"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-fathom.gif?v=aefd6c694ff7bb6b" alt="Last Fathom 水城交火" width="100%">][mv-preview]<br>[<b>Last Fathom 水城交火</b>][mv-title]<br><sub><a href="https://x.com/DeepAI">@DeepAI</a> · <a href="prompts/zh-TW/last-fathom.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-466"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/extronus.gif?v=f6bc3f93b01be5cf" alt="Extronus 體素冒險" width="100%">][mv-preview]<br>[<b>Extronus 體素冒險</b>][mv-title]<br><sub><a href="https://x.com/42Ohms">@42Ohms</a> · <a href="prompts/zh-TW/extronus.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-467"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/quest-night-mission.gif?v=3b9a7ae426ff9874" alt="虛擬實境夜間任務" width="100%">][mv-preview]<br>[<b>虛擬實境夜間任務</b>][mv-title]<br><sub><a href="https://x.com/BenjaminDEKR">@BenjaminDEKR</a> · <a href="prompts/zh-TW/quest-night-mission.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-468"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-toy-standing.gif?v=11d925d0b8602825" alt="兩位爸爸搶最後一件玩具" width="100%">][mv-preview]<br>[<b>兩位爸爸搶最後一件玩具</b>][mv-title]<br><sub><a href="https://x.com/titepommee">@titepommee</a> · <a href="prompts/zh-TW/last-toy-standing.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-469"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sleeping-owner.gif?v=d3120161fc99c7f9" alt="兩隻貓追同一個光點" width="100%">][mv-preview]<br>[<b>兩隻貓追同一個光點</b>][mv-title]<br><sub><a href="https://x.com/jeffbruchado">@jeffbruchado</a> · <a href="prompts/zh-TW/sleeping-owner.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-470"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/blackout-tokyo.gif?v=1a4d25ea94746bcb" alt="騎手身後的東京熄燈了" width="100%">][mv-preview]<br>[<b>騎手身後的東京熄燈了</b>][mv-title]<br><sub><a href="https://x.com/ratelimited_">@ratelimited_</a> · <a href="prompts/zh-TW/blackout-tokyo.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-471"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/calamity-mode.gif?v=0c1ea09ec2adeed6" alt="大軍進擊 Calamity" width="100%">][mv-preview]<br>[<b>大軍進擊 Calamity</b>][mv-title]<br><sub><a href="https://x.com/DevoidSloth">@DevoidSloth</a> · <a href="prompts/zh-TW/calamity-mode.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-472"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/fighting-game-timing.gif?v=e004d0255a0e552a" alt="格鬥遊戲的出招時機" width="100%">][mv-preview]<br>[<b>格鬥遊戲的出招時機</b>][mv-title]<br><sub><a href="https://x.com/BackshotsFGC">@BackshotsFGC</a> · <a href="prompts/zh-TW/fighting-game-timing.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-473"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/jet-runway.gif?v=391ee56dc60403bb" alt="噴射機離地升空" width="100%">][mv-preview]<br>[<b>噴射機離地升空</b>][mv-title]<br><sub><a href="https://x.com/maymunakli">@maymunakli</a> · <a href="prompts/zh-TW/jet-runway.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-474"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/swamp-dock.gif?v=08e11b499a4e1206" alt="Swamp Dock 卡丁車賽" width="100%">][mv-preview]<br>[<b>Swamp Dock 卡丁車賽</b>][mv-title]<br><sub><a href="https://x.com/NGBxShpend">@NGBxShpend</a> · <a href="prompts/zh-TW/swamp-dock.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-475"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rivals-rise.gif?v=8694bd0e1d040370" alt="在 Rivals Rise 管理球隊" width="100%">][mv-preview]<br>[<b>在 Rivals Rise 管理球隊</b>][mv-title]<br><sub><a href="https://x.com/albertoomagno">@albertoomagno</a> · <a href="prompts/zh-TW/rivals-rise.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-476"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/godot-highway-cruise.gif?v=a68ce324015148fd" alt="在高速公路車流中競速" width="100%">][mv-preview]<br>[<b>在高速公路車流中競速</b>][mv-title]<br><sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · <a href="prompts/zh-TW/godot-highway-cruise.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-477"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/tel-aviv-roadster.gif?v=270a2d6c04244f91" alt="飛越特拉維夫的跑車" width="100%">][mv-preview]<br>[<b>飛越特拉維夫的跑車</b>][mv-title]<br><sub><a href="https://x.com/UBTaylor">@UBTaylor</a> · <a href="prompts/zh-TW/tel-aviv-roadster.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-478"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-longship.gif?v=58111dba92464118" alt="維京人迎戰北海巨妖" width="100%">][mv-preview]<br>[<b>維京人迎戰北海巨妖</b>][mv-title]<br><sub><a href="https://x.com/0xVitalya">@0xVitalya</a> · <a href="prompts/zh-TW/last-longship.md">查看案例 · 提示詞</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-479"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rocket-catch.gif?v=32cec57f4801241c" alt="接住返航的火箭" width="100%">][mv-preview]<br>[<b>接住返航的火箭</b>][mv-title]<br><sub><a href="https://x.com/10thusername">@10thusername</a> · <a href="prompts/zh-TW/rocket-catch.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-480"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/dino-forest.gif?v=eb8806bd93ba6eca" alt="林間的恐龍" width="100%">][mv-preview]<br>[<b>林間的恐龍</b>][mv-title]<br><sub><a href="https://x.com/jensmansfeld">@jensmansfeld</a> · <a href="prompts/zh-TW/dino-forest.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-481"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/lunar-dust.gif?v=a9f5f4a60a1df433" alt="靠最後一點燃料登月" width="100%">][mv-preview]<br>[<b>靠最後一點燃料登月</b>][mv-title]<br><sub><a href="https://x.com/blakthor0">@blakthor0</a> · <a href="prompts/zh-TW/lunar-dust.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-482"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/hollow-manor.gif?v=e590795f692cf979" alt="探索幽暗莊園" width="100%">][mv-preview]<br>[<b>探索幽暗莊園</b>][mv-title]<br><sub><a href="https://x.com/AyontMe">@AyontMe</a> · <a href="prompts/zh-TW/hollow-manor.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-483"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/voxel-minigames.gif?v=70f6c8f5e3e3fc45" alt="體素世界裡的小遊戲" width="100%">][mv-preview]<br>[<b>體素世界裡的小遊戲</b>][mv-title]<br><sub><a href="https://x.com/dresnite">@dresnite</a> · <a href="prompts/zh-TW/voxel-minigames.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-484"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/open-the-barn.gif?v=b7327ab6d6daeec2" alt="按順序放動物出門" width="100%">][mv-preview]<br>[<b>按順序放動物出門</b>][mv-title]<br><sub><a href="https://x.com/hazem_ozmen">@hazem_ozmen</a> · <a href="prompts/zh-TW/open-the-barn.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-485"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/head-gardener.gif?v=7560559646399a1c" alt="給頭頂的花園理髮" width="100%">][mv-preview]<br>[<b>給頭頂的花園理髮</b>][mv-title]<br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · <a href="prompts/zh-TW/head-gardener.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-486"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/groundswell.gif?v=1e1e70054f322a50" alt="在 Groundswell 穿過浪管" width="100%">][mv-preview]<br>[<b>在 Groundswell 穿過浪管</b>][mv-title]<br><sub><a href="https://x.com/Shuo_C">@Shuo_C</a> · <a href="prompts/zh-TW/groundswell.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-487"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/descenso.gif?v=730d1807ee1f2e32" alt="在 Descenso 騎車速降" width="100%">][mv-preview]<br>[<b>在 Descenso 騎車速降</b>][mv-title]<br><sub><a href="https://x.com/suriadesign">@suriadesign</a> · <a href="prompts/zh-TW/descenso.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-488"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/surprise-island.gif?v=903e615983a82cdb" alt="在 Surprise Island 建家園" width="100%">][mv-preview]<br>[<b>在 Surprise Island 建家園</b>][mv-title]<br><sub><a href="https://x.com/acevail_">@acevail_</a> · <a href="prompts/zh-TW/surprise-island.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-489"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/arborcane.gif?v=399216972e5f71a9" alt="Arborcane 治療師之旅" width="100%">][mv-preview]<br>[<b>Arborcane 治療師之旅</b>][mv-title]<br><sub><a href="https://x.com/wisefool">@wisefool</a> · <a href="prompts/zh-TW/arborcane.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-490"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/volatility-rider.gif?v=aa962a0e7b7fb42a" alt="騎上 K 線巨獸" width="100%">][mv-preview]<br>[<b>騎上 K 線巨獸</b>][mv-title]<br><sub><a href="https://x.com/hammertime_one">@hammertime_one</a> · <a href="prompts/zh-TW/volatility-rider.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-491"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/asteroid-orbit.gif?v=89156d8a6341af5f" alt="小行星群中求生" width="100%">][mv-preview]<br>[<b>小行星群中求生</b>][mv-title]<br><sub><a href="https://x.com/bladevsworld">@bladevsworld</a> · <a href="prompts/zh-TW/asteroid-orbit.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-492"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/traza.gif?v=700ec5461ee08ee6" alt="在城市街道上畫光軌" width="100%">][mv-preview]<br>[<b>在城市街道上畫光軌</b>][mv-title]<br><sub><a href="https://x.com/C_Revul">@C_Revul</a> · <a href="prompts/zh-TW/traza.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-493"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/kurogane.gif?v=c74fc0b0b1a9550b" alt="終端機指令變成戰鬥招式" width="100%">][mv-preview]<br>[<b>終端機指令變成戰鬥招式</b>][mv-title]<br><sub><a href="https://x.com/constechDev">@constechDev</a> · <a href="prompts/zh-TW/kurogane.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-494"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/pre-alpha-world.gif?v=513857661660efd1" alt="嘗試不同的世界結局" width="100%">][mv-preview]<br>[<b>嘗試不同的世界結局</b>][mv-title]<br><sub><a href="https://x.com/cufaloza">@cufaloza</a> · <a href="prompts/zh-TW/pre-alpha-world.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-495"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/cooperative-arcade.gif?v=79cabc7fe05fcce5" alt="一家人做的合作型街機遊戲" width="100%">][mv-preview]<br>[<b>一家人做的合作型街機遊戲</b>][mv-title]<br><sub><a href="https://x.com/Ltlisgood">@Ltlisgood</a> · <a href="prompts/zh-TW/cooperative-arcade.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-496"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/clanker-wars.gif?v=63110994d75f887e" alt="Clanker Wars 戰術艦戰" width="100%">][mv-preview]<br>[<b>Clanker Wars 戰術艦戰</b>][mv-title]<br><sub><a href="https://x.com/HaloEsports">@HaloEsports</a> · <a href="prompts/zh-TW/clanker-wars.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-497"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/ninja-arithmetic.gif?v=643d96a078ca4083" alt="算術格子裡的忍者" width="100%">][mv-preview]<br>[<b>算術格子裡的忍者</b>][mv-title]<br><sub><a href="https://x.com/frog_tadano">@frog_tadano</a> · <a href="prompts/zh-TW/ninja-arithmetic.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-498"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/turn-based-ruins.gif?v=dce85aa5e1567bcf" alt="廢墟中的回合制戰鬥" width="100%">][mv-preview]<br>[<b>廢墟中的回合制戰鬥</b>][mv-title]<br><sub><a href="https://x.com/MengTo">@MengTo</a> · <a href="prompts/zh-TW/turn-based-ruins.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-499"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/wingsuit-smoke.gif?v=c6eb902af0d9b91b" alt="穿翼裝飛越煙霧標記" width="100%">][mv-preview]<br>[<b>穿翼裝飛越煙霧標記</b>][mv-title]<br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/zh-TW/wingsuit-smoke.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-500"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/blocks-in-motion.gif?v=42b7353a712865dd" alt="角色碎成方塊" width="100%">][mv-preview]<br>[<b>角色碎成方塊</b>][mv-title]<br><sub><a href="https://x.com/minzutv">@minzutv</a> · <a href="prompts/zh-TW/blocks-in-motion.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-501"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/panda-gardens.gif?v=42f63744507aec22" alt="貓熊探訪 Round Gardens" width="100%">][mv-preview]<br>[<b>貓熊探訪 Round Gardens</b>][mv-title]<br><sub><a href="https://x.com/dhinckley">@dhinckley</a> · <a href="prompts/zh-TW/panda-gardens.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-502"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/pokhara.gif?v=98557d42ab906f1b" alt="滑翔傘飛越博卡拉" width="100%">][mv-preview]<br>[<b>滑翔傘飛越博卡拉</b>][mv-title]<br><sub><a href="https://x.com/freaktopusWho">@freaktopusWho</a> · <a href="prompts/zh-TW/pokhara.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-503"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/bara-versus-tirta.gif?v=d2c94ade722fd2da" alt="寺院裡的決鬥" width="100%">][mv-preview]<br>[<b>寺院裡的決鬥</b>][mv-title]<br><sub><a href="https://x.com/dharmautomo">@dharmautomo</a> · <a href="prompts/zh-TW/bara-versus-tirta.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-504"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/laramidia.gif?v=f533928051a756eb" alt="遭遇恐龍後求生" width="100%">][mv-preview]<br>[<b>遭遇恐龍後求生</b>][mv-title]<br><sub><a href="https://x.com/robertocamber2">@robertocamber2</a> · <a href="prompts/zh-TW/laramidia.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-505"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/four-treasures.gif?v=aa06bcbed3663029" alt="毛筆化身戰鬥機甲" width="100%">][mv-preview]<br>[<b>毛筆化身戰鬥機甲</b>][mv-title]<br><sub><a href="https://x.com/Untethered_X">@Untethered_X</a> · <a href="prompts/zh-TW/four-treasures.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-506"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/wick-moth-king.gif?v=5afe599779f0d3e0" alt="小英雄迎戰飛蛾王" width="100%">][mv-preview]<br>[<b>小英雄迎戰飛蛾王</b>][mv-title]<br><sub><a href="https://x.com/Tattsu_0722">@Tattsu_0722</a> · <a href="prompts/zh-TW/wick-moth-king.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-507"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/house-python.gif?v=1632cabf1151c260" alt="客廳裡的貪吃蛇" width="100%">][mv-preview]<br>[<b>客廳裡的貪吃蛇</b>][mv-title]<br><sub><a href="https://x.com/Robin_QQQ">@Robin_QQQ</a> · <a href="prompts/zh-TW/house-python.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-508"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/thumpkin.gif?v=212c91afcbbb8810" alt="小傢伙被風吹偏了方向" width="100%">][mv-preview]<br>[<b>小傢伙被風吹偏了方向</b>][mv-title]<br><sub><a href="https://x.com/EmrecanGulay">@EmrecanGulay</a> · <a href="prompts/zh-TW/thumpkin.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-509"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/necromancer-roguelike.gif?v=44b7adec071c7cb6" alt="讓地牢探險動起來" width="100%">][mv-preview]<br>[<b>讓地牢探險動起來</b>][mv-title]<br><sub><a href="https://x.com/bigironchris">@bigironchris</a> · <a href="prompts/zh-TW/necromancer-roguelike.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-510"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/microbe-map.gif?v=43ba9f068cfc7ec5" alt="身體變成遊戲地圖" width="100%">][mv-preview]<br>[<b>身體變成遊戲地圖</b>][mv-title]<br><sub><a href="https://x.com/numankarakas_">@numankarakas_</a> · <a href="prompts/zh-TW/microbe-map.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-511"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/casino-before-after.gif?v=a4a40ad57a414c47" alt="多人遊戲大廳改版前後" width="100%">][mv-preview]<br>[<b>多人遊戲大廳改版前後</b>][mv-title]<br><sub><a href="https://x.com/uthgames">@uthgames</a> · <a href="prompts/zh-TW/casino-before-after.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-512"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/starfall-woods.gif?v=7994f669aeec6a92" alt="初探 Starfall Woods" width="100%">][mv-preview]<br>[<b>初探 Starfall Woods</b>][mv-title]<br><sub><a href="https://x.com/Nightowl_Vt">@Nightowl_Vt</a> · <a href="prompts/zh-TW/starfall-woods.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-513"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/nyc-overworld.gif?v=7fb0a577e2a0e61f" alt="乘地鐵穿越紐約" width="100%">][mv-preview]<br>[<b>乘地鐵穿越紐約</b>][mv-title]<br><sub><a href="https://news.ycombinator.com/user?id=volkopat2">@volkopat2</a> · <a href="prompts/zh-TW/nyc-overworld.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-514"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/spellscape.gif?v=98b30ccc741cd2d0" alt="在 Spellscape 迎戰太陽" width="100%">][mv-preview]<br>[<b>在 Spellscape 迎戰太陽</b>][mv-title]<br><sub><a href="https://x.com/tc_lnx">@tc_lnx</a> · <a href="prompts/zh-TW/spellscape.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-515"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/metahuman-gameplay.gif?v=097b041899d11839" alt="從灰模到實戰" width="100%">][mv-preview]<br>[<b>從灰模到實戰</b>][mv-title]<br><sub><a href="https://x.com/saro_vivek">@saro_vivek</a> · <a href="prompts/zh-TW/metahuman-gameplay.md">查看案例</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-516"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/downhill-sf.gif?v=cf13bc2d88a8c5bd" alt="舊金山滑板速降" width="100%">][mv-preview]<br>[<b>舊金山滑板速降</b>][mv-title]<br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-TW/downhill-sf.md">查看案例</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-517"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sleeping-dragon.gif?v=dd0b6c8af9bf4543" alt="從睡龍身邊偷取寶藏" width="100%">][mv-preview]<br>[<b>從睡龍身邊偷取寶藏</b>][mv-title]<br><sub><a href="https://x.com/0xvosss">@0xvosss</a> · <a href="prompts/zh-TW/sleeping-dragon.md">查看案例</a></sub>
+
+</td>
 <td width="33%" valign="top"><a id="case-333"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dragon-bridge-drone.gif?v=1a6c2500eb3629db" alt="飛越龍橋" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>飛越龍橋</b></a><br><sub><a href="https://x.com/psnpotato">@psnpotato</a> · <a href="prompts/zh-TW/dragon-bridge-drone.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-334"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/street-drive-first-pass.gif?v=7b61e3b8234db976" alt="初次沿水岸兜風" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>初次沿水岸兜風</b></a><br><sub><a href="https://x.com/Jackson77li">@Jackson77li</a> · <a href="prompts/zh-TW/street-drive-first-pass.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-335"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/armor-boss-iterations.gif?v=9dfe2b3454191368" alt="用四天調整披甲戰士" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用四天調整披甲戰士</b></a><br><sub><a href="https://x.com/nobanashi2023">@nobanashi2023</a> · <a href="prompts/zh-TW/armor-boss-iterations.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-335"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/armor-boss-iterations.gif?v=9dfe2b3454191368" alt="用四天調整披甲戰士" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用四天調整披甲戰士</b></a><br><sub><a href="https://x.com/nobanashi2023">@nobanashi2023</a> · <a href="prompts/zh-TW/armor-boss-iterations.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-336"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/mineshop-godot.gif?v=38e0666a6f41b811" alt="在 Mineshop 街頭施法" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Mineshop 街頭施法</b></a><br><sub><a href="https://x.com/OrbitSpazzy">@OrbitSpazzy</a> · <a href="prompts/zh-TW/mineshop-godot.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-337"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/five-stage-fps.gif?v=f1193b2a09ad563c" alt="第一人稱射擊遊戲的五個關卡" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>第一人稱射擊遊戲的五個關卡</b></a><br><sub><a href="https://x.com/koher">@koher</a> · <a href="prompts/zh-TW/five-stage-fps.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-338"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dune-race-cockpit.gif?v=8da74182b28707ca" alt="在駕駛艙裡玩 Dune Race" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在駕駛艙裡玩 Dune Race</b></a><br><sub><a href="https://x.com/DanSanchez">@DanSanchez</a> · <a href="prompts/zh-TW/dune-race-cockpit.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-338"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dune-race-cockpit.gif?v=8da74182b28707ca" alt="在駕駛艙裡玩 Dune Race" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在駕駛艙裡玩 Dune Race</b></a><br><sub><a href="https://x.com/DanSanchez">@DanSanchez</a> · <a href="prompts/zh-TW/dune-race-cockpit.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-339"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/roblox-violet-glow.gif?v=9641320d3053f80c" alt="Roblox 裡的發光特效" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Roblox 裡的發光特效</b></a><br><sub><a href="https://x.com/_iducanh">@_iducanh</a> · <a href="prompts/zh-TW/roblox-violet-glow.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-340"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/lizard-skin-game.gif?v=459534d5905ff54c" alt="幫蜥蜴剝去舊皮" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>幫蜥蜴剝去舊皮</b></a><br><sub><a href="https://x.com/greenhill_pharm">@greenhill_pharm</a> · <a href="prompts/zh-TW/lizard-skin-game.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-341"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/torka-rasante-track.gif?v=ba09811f39384f4e" alt="在 Torka Rasante 跑一圈" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Torka Rasante 跑一圈</b></a><br><sub><a href="https://x.com/nathanvsn12">@nathanvsn12</a> · <a href="prompts/zh-TW/torka-rasante-track.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-341"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/torka-rasante-track.gif?v=ba09811f39384f4e" alt="在 Torka Rasante 跑一圈" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Torka Rasante 跑一圈</b></a><br><sub><a href="https://x.com/nathanvsn12">@nathanvsn12</a> · <a href="prompts/zh-TW/torka-rasante-track.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-342"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/wickhollow-keepers.gif?v=f4b298cb9ac37092" alt="在 Wickhollow 選擇守護者" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Wickhollow 選擇守護者</b></a><br><sub><a href="https://x.com/_pingcheng">@_pingcheng</a> · <a href="prompts/zh-TW/wickhollow-keepers.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-343"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/oden-sumo.gif?v=5a563594f50d46ed" alt="關東煮鍋裡的相撲賽" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>關東煮鍋裡的相撲賽</b></a><br><sub><a href="https://x.com/frog_tadano">@frog_tadano</a> · <a href="prompts/zh-TW/oden-sumo.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-344"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/great-wave-surf-test.gif?v=c0f6ef32c99542f0" alt="兩次衝上北齋的巨浪" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>兩次衝上北齋的巨浪</b></a><br><sub><a href="https://x.com/theoscompute">@theoscompute</a> · <a href="prompts/zh-TW/great-wave-surf-test.md">查看案例 · 提示詞</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-344"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/great-wave-surf-test.gif?v=c0f6ef32c99542f0" alt="兩次衝上北齋的巨浪" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>兩次衝上北齋的巨浪</b></a><br><sub><a href="https://x.com/theoscompute">@theoscompute</a> · <a href="prompts/zh-TW/great-wave-surf-test.md">查看案例 · 提示詞</a></sub></td>
 <td width="33%" valign="top"><a id="case-345"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/custom-mech-builder.gif?v=20f65807645bd94a" alt="一件件組裝機器" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>一件件組裝機器</b></a><br><sub><a href="https://x.com/YoRuHub">@YoRuHub</a> · <a href="prompts/zh-TW/custom-mech-builder.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-346"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/pixel-harbour-social.gif?v=a7ecd36028cab45b" alt="像素港灣裡的聚會" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>像素港灣裡的聚會</b></a><br><sub><a href="https://x.com/Cayden970207">@Cayden970207</a> · <a href="prompts/zh-TW/pixel-harbour-social.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-347"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/forest-side-scroll.gif?v=0ee3e5e4c4f9943f" alt="穿越剪影森林" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>穿越剪影森林</b></a><br><sub><a href="https://x.com/gin1910410">@gin1910410</a> · <a href="prompts/zh-TW/forest-side-scroll.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-347"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/forest-side-scroll.gif?v=0ee3e5e4c4f9943f" alt="穿越剪影森林" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>穿越剪影森林</b></a><br><sub><a href="https://x.com/gin1910410">@gin1910410</a> · <a href="prompts/zh-TW/forest-side-scroll.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-348"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/raven-ball-companion.gif?v=492759ae0ca66a23" alt="和巨型渡鴉玩球" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>和巨型渡鴉玩球</b></a><br><sub><a href="https://x.com/NymkinGame">@NymkinGame</a> · <a href="prompts/zh-TW/raven-ball-companion.md">查看案例 · 提示詞</a></sub></td>
 <td width="33%" valign="top"><a id="case-349"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/cordoba-free-ride.gif?v=a354879b13c804f3" alt="騎車穿越科爾多瓦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>騎車穿越科爾多瓦</b></a><br><sub><a href="https://x.com/rafagandiab2b">@rafagandiab2b</a> · <a href="prompts/zh-TW/cordoba-free-ride.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-350"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/galsen-run.gif?v=7925f579c33b511c" alt="在 Galsen Run 沿海衝刺" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Galsen Run 沿海衝刺</b></a><br><sub><a href="https://x.com/sibyog13">@sibyog13</a> · <a href="prompts/zh-TW/galsen-run.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-350"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/galsen-run.gif?v=7925f579c33b511c" alt="在 Galsen Run 沿海衝刺" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Galsen Run 沿海衝刺</b></a><br><sub><a href="https://x.com/sibyog13">@sibyog13</a> · <a href="prompts/zh-TW/galsen-run.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-351"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dust-arena-spells.gif?v=ed3f5ebc425db574" alt="塵土飛揚的競技場魔法" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>塵土飛揚的競技場魔法</b></a><br><sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · <a href="prompts/zh-TW/dust-arena-spells.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-352"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/wiperdrive-swipe.gif?v=08bf5ddc7243a1da" alt="Wiperdrive 的雨刷一掃就換個世界" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Wiperdrive 的雨刷一掃就換個世界</b></a><br><sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · <a href="prompts/zh-TW/wiperdrive-swipe.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-353"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/laurea-combat.gif?v=dd00c39dfae34f37" alt="Laurea 的近身格鬥" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Laurea 的近身格鬥</b></a><br><sub><a href="https://x.com/albertoomagno">@albertoomagno</a> · <a href="prompts/zh-TW/laurea-combat.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-353"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/laurea-combat.gif?v=dd00c39dfae34f37" alt="Laurea 的近身格鬥" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Laurea 的近身格鬥</b></a><br><sub><a href="https://x.com/albertoomagno">@albertoomagno</a> · <a href="prompts/zh-TW/laurea-combat.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-354"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/initial-midnight-drive.gif?v=2476101f29cbc4a3" alt="在 Initial Midnight 跑山路" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Initial Midnight 跑山路</b></a><br><sub><a href="https://x.com/krishhgg">@krishhgg</a> · <a href="prompts/zh-TW/initial-midnight-drive.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-355"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/long-curve-king.gif?v=86f7a8577bd8da64" alt="在 Long Curve King 踢出弧線球" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Long Curve King 踢出弧線球</b></a><br><sub><a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · <a href="prompts/zh-TW/long-curve-king.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-356"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/kitchen-kings-pickleball.gif?v=4437e09c85c1e222" alt="和廚師打匹克球" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>和廚師打匹克球</b></a><br><sub><a href="https://x.com/jhello26">@jhello26</a> · <a href="prompts/zh-TW/kitchen-kings-pickleball.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-356"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/kitchen-kings-pickleball.gif?v=4437e09c85c1e222" alt="和廚師打匹克球" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>和廚師打匹克球</b></a><br><sub><a href="https://x.com/jhello26">@jhello26</a> · <a href="prompts/zh-TW/kitchen-kings-pickleball.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-357"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/guild-hall-character.gif?v=7588a7a64b4ec74c" alt="在公會大廳測試角色" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在公會大廳測試角色</b></a><br><sub><a href="https://x.com/Kujar3">@Kujar3</a> · <a href="prompts/zh-TW/guild-hall-character.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-358"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/roblox-moon-rover.gif?v=534d7d1764b258e0" alt="開著月球車碾過月塵" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>開著月球車碾過月塵</b></a><br><sub><a href="https://x.com/MangRBLX">@MangRBLX</a> · <a href="prompts/zh-TW/roblox-moon-rover.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-359"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/chess-opus-astra.gif?v=848ea45769e5e607" alt="和 Astra 下西洋棋" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>和 Astra 下西洋棋</b></a><br><sub><a href="https://x.com/aihelper_1">@aihelper_1</a> · <a href="prompts/zh-TW/chess-opus-astra.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-359"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/chess-opus-astra.gif?v=848ea45769e5e607" alt="和 Astra 下西洋棋" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>和 Astra 下西洋棋</b></a><br><sub><a href="https://x.com/aihelper_1">@aihelper_1</a> · <a href="prompts/zh-TW/chess-opus-astra.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-360"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/cat-photo-game.gif?v=8daa381d832e1eaf" alt="用幾張照片做貓咪遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用幾張照片做貓咪遊戲</b></a><br><sub><a href="https://x.com/manimaniDay">@manimaniDay</a> · <a href="prompts/zh-TW/cat-photo-game.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-361"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/pizza-battle-delivery.gif?v=7557d7466b40267b" alt="在戰場上送披薩" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在戰場上送披薩</b></a><br><sub><a href="https://x.com/monocotyan">@monocotyan</a> · <a href="prompts/zh-TW/pizza-battle-delivery.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-362"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quiz-monster-attack.gif?v=3aea23efde7bee31" alt="怪物逼近前，說出一種披薩配料" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>怪物逼近前，說出一種披薩配料</b></a><br><sub><a href="https://x.com/MoneyPlaneIdol">@MoneyPlaneIdol</a> · <a href="prompts/zh-TW/quiz-monster-attack.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-362"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quiz-monster-attack.gif?v=3aea23efde7bee31" alt="怪物逼近前，說出一種披薩配料" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>怪物逼近前，說出一種披薩配料</b></a><br><sub><a href="https://x.com/MoneyPlaneIdol">@MoneyPlaneIdol</a> · <a href="prompts/zh-TW/quiz-monster-attack.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-363"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/truck-company-sim.gif?v=4f9abf39b0a4c5f7" alt="公路上的貨運公司" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>公路上的貨運公司</b></a><br><sub><a href="https://x.com/Tekgu92">@Tekgu92</a> · <a href="prompts/zh-TW/truck-company-sim.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-364"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/drone-pillar-flight.gif?v=a6388fd5848ac582" alt="駕駛無人機繞飛混凝土柱" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>駕駛無人機繞飛混凝土柱</b></a><br><sub><a href="https://x.com/kitsutoma1345">@kitsutoma1345</a> · <a href="prompts/zh-TW/drone-pillar-flight.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-365"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/submerged-hotel-game.gif?v=2fd502d1a3e5f699" alt="從飯店望向水下" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從飯店望向水下</b></a><br><sub><a href="https://x.com/yzr_koba">@yzr_koba</a> · <a href="prompts/zh-TW/submerged-hotel-game.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-365"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/submerged-hotel-game.gif?v=2fd502d1a3e5f699" alt="從飯店望向水下" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從飯店望向水下</b></a><br><sub><a href="https://x.com/yzr_koba">@yzr_koba</a> · <a href="prompts/zh-TW/submerged-hotel-game.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-366"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/flying-car-rings.gif?v=05c3564739f23ce2" alt="飛車穿環競速" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>飛車穿環競速</b></a><br><sub><a href="https://x.com/vaidikkv">@vaidikkv</a> · <a href="prompts/zh-TW/flying-car-rings.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-367"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/space-game-systems.gif?v=2dee7f8ac5d4c909" alt="從大氣層飛向帶環行星" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從大氣層飛向帶環行星</b></a><br><sub><a href="https://x.com/n_wunderlich_">@n_wunderlich_</a> · <a href="prompts/zh-TW/space-game-systems.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-368"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/island-air-arcade.gif?v=3f0eae02136320c0" alt="群島上空的街機飛行" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>群島上空的街機飛行</b></a><br><sub><a href="https://x.com/FarzyGee">@FarzyGee</a> · <a href="prompts/zh-TW/island-air-arcade.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-368"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/island-air-arcade.gif?v=3f0eae02136320c0" alt="群島上空的街機飛行" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>群島上空的街機飛行</b></a><br><sub><a href="https://x.com/FarzyGee">@FarzyGee</a> · <a href="prompts/zh-TW/island-air-arcade.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-369"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/roblox-cart-chaos.gif?v=01c287a1e12ed4a3" alt="在 Cart Chaos 挑選小車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Cart Chaos 挑選小車</b></a><br><sub><a href="https://x.com/RealDistol">@RealDistol</a> · <a href="prompts/zh-TW/roblox-cart-chaos.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-370"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/weapon-finishers.gif?v=56218c2a5fb8a810" alt="慢動作重播終結技" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>慢動作重播終結技</b></a><br><sub><a href="https://x.com/szounft">@szounft</a> · <a href="prompts/zh-TW/weapon-finishers.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-371"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/desert-car-combat.gif?v=a7e9754512ffc6d0" alt="沙塵暴中的車輛對戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>沙塵暴中的車輛對戰</b></a><br><sub><a href="https://x.com/hewarsaber">@hewarsaber</a> · <a href="prompts/zh-TW/desert-car-combat.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-371"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/desert-car-combat.gif?v=a7e9754512ffc6d0" alt="沙塵暴中的車輛對戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>沙塵暴中的車輛對戰</b></a><br><sub><a href="https://x.com/hewarsaber">@hewarsaber</a> · <a href="prompts/zh-TW/desert-car-combat.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-372"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/tabletop-ar-game.gif?v=7e936309160c62d5" alt="在實物間穿行的桌面遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在實物間穿行的桌面遊戲</b></a><br><sub><a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · <a href="prompts/zh-TW/tabletop-ar-game.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-373"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/ride-manchester.gif?v=962fbfa151c38bb5" alt="騎車穿過曼徹斯特" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>騎車穿過曼徹斯特</b></a><br><sub><a href="https://x.com/defisensei7">@defisensei7</a> · <a href="prompts/zh-TW/ride-manchester.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-374"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/skybreak-racing.gif?v=e80021e522e22725" alt="全速衝刺的 Skybreak" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>全速衝刺的 Skybreak</b></a><br><sub><a href="https://x.com/terhechte">@terhechte</a> · <a href="prompts/zh-TW/skybreak-racing.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-374"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/skybreak-racing.gif?v=e80021e522e22725" alt="全速衝刺的 Skybreak" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>全速衝刺的 Skybreak</b></a><br><sub><a href="https://x.com/terhechte">@terhechte</a> · <a href="prompts/zh-TW/skybreak-racing.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-375"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/hyderabad-driving.gif?v=f0855f08b705a588" alt="駕車穿過海得拉巴" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>駕車穿過海得拉巴</b></a><br><sub><a href="https://x.com/dhaniyaluu">@dhaniyaluu</a> · <a href="prompts/zh-TW/hyderabad-driving.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-376"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/waterfall-motorbike.gif?v=2da65a99614af0d3" alt="瀑布旁的摩托車小徑" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>瀑布旁的摩托車小徑</b></a><br><sub><a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · <a href="prompts/zh-TW/waterfall-motorbike.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-377"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/arena-lightning.gif?v=cf3c586b9776a02e" alt="競技場裡擴散的閃電" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>競技場裡擴散的閃電</b></a><br><sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · <a href="prompts/zh-TW/arena-lightning.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-377"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/arena-lightning.gif?v=cf3c586b9776a02e" alt="競技場裡擴散的閃電" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>競技場裡擴散的閃電</b></a><br><sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · <a href="prompts/zh-TW/arena-lightning.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-378"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/perfume-factory-tycoon.gif?v=f29606b2f7550318" alt="從灌裝香水到開店" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從灌裝香水到開店</b></a><br><sub><a href="https://x.com/chafsnaceri">@chafsnaceri</a> · <a href="prompts/zh-TW/perfume-factory-tycoon.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-379"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/duke-campus-ride.gif?v=172cbe8090242d4a" alt="踩著輪子逛杜克大學校園" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>踩著輪子逛杜克大學校園</b></a><br><sub><a href="https://x.com/augiebarr">@augiebarr</a> · <a href="prompts/zh-TW/duke-campus-ride.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-380"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/lull-horror-puzzle.gif?v=2db13f77974d1e34" alt="在 LULL 的黑暗中搜尋" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 LULL 的黑暗中搜尋</b></a><br><sub><a href="https://x.com/insidethekumo">@insidethekumo</a> · <a href="prompts/zh-TW/lull-horror-puzzle.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-380"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/lull-horror-puzzle.gif?v=2db13f77974d1e34" alt="在 LULL 的黑暗中搜尋" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 LULL 的黑暗中搜尋</b></a><br><sub><a href="https://x.com/insidethekumo">@insidethekumo</a> · <a href="prompts/zh-TW/lull-horror-puzzle.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-381"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/neon-motorcycle.gif?v=3407ddc6ac1bee76" alt="摩托車駛過濕漉漉的街道" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>摩托車駛過濕漉漉的街道</b></a><br><sub><a href="https://x.com/holyliquidd">@holyliquidd</a> · <a href="prompts/zh-TW/neon-motorcycle.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-382"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/frost-brawl.gif?v=3ca5af51f758707e" alt="在 Frost Brawl 凍住對手" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Frost Brawl 凍住對手</b></a><br><sub><a href="https://x.com/psymike12">@psymike12</a> · <a href="prompts/zh-TW/frost-brawl.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-383"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dead-eire.gif?v=c42910a95f096647" alt="以第一人稱跑過都柏林" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>以第一人稱跑過都柏林</b></a><br><sub><a href="https://x.com/primalpaul">@primalpaul</a> · <a href="prompts/zh-TW/dead-eire.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-383"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dead-eire.gif?v=c42910a95f096647" alt="以第一人稱跑過都柏林" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>以第一人稱跑過都柏林</b></a><br><sub><a href="https://x.com/primalpaul">@primalpaul</a> · <a href="prompts/zh-TW/dead-eire.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-384"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/ossuary-of-veyr.gif?v=f9dd8d32b5e765ba" alt="Veyr 藏骨堂的混戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Veyr 藏骨堂的混戰</b></a><br><sub><a href="https://x.com/Tim_LB">@Tim_LB</a> · <a href="prompts/zh-TW/ossuary-of-veyr.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-385"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/nonrox-bike.gif?v=1862accfb8d6abc8" alt="懸崖邊的單車小徑" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>懸崖邊的單車小徑</b></a><br><sub><a href="https://x.com/HosamAPK">@HosamAPK</a> · <a href="prompts/zh-TW/nonrox-bike.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-386"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/mud-wheels.gif?v=1d70127c6ad619e0" alt="在 Mud Wheels 越野" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Mud Wheels 越野</b></a><br><sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · <a href="prompts/zh-TW/mud-wheels.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-386"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/mud-wheels.gif?v=1d70127c6ad619e0" alt="在 Mud Wheels 越野" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Mud Wheels 越野</b></a><br><sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · <a href="prompts/zh-TW/mud-wheels.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-387"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/arcade-four-fighters.gif?v=1d69bf51212da333" alt="夕陽下的街機對決" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>夕陽下的街機對決</b></a><br><sub><a href="https://x.com/mkrupinski">@mkrupinski</a> · <a href="prompts/zh-TW/arcade-four-fighters.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-388"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/rooftop-night-game.gif?v=9709f6e63aa47245" alt="在車流上方奔跑" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在車流上方奔跑</b></a><br><sub><a href="https://x.com/iamfounder_">@iamfounder_</a> · <a href="prompts/zh-TW/rooftop-night-game.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-389"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/floor-lava-browser.gif?v=fe5c445e231bba4c" alt="地板變成了熔岩" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>地板變成了熔岩</b></a><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · <a href="prompts/zh-TW/floor-lava-browser.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-389"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/floor-lava-browser.gif?v=fe5c445e231bba4c" alt="地板變成了熔岩" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>地板變成了熔岩</b></a><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · <a href="prompts/zh-TW/floor-lava-browser.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-390"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/india-free-drive.gif?v=f083c09b63d25513" alt="從 Marine Drive 到慕納爾" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從 Marine Drive 到慕納爾</b></a><br><sub><a href="https://x.com/_justanengineer">@_justanengineer</a> · <a href="prompts/zh-TW/india-free-drive.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-391"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/tiny-cart-quest.gif?v=dd02924d9e46a3bb" alt="花園小徑上的迷你車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>花園小徑上的迷你車</b></a><br><sub><a href="https://x.com/bigbroGPT">@bigbroGPT</a> · <a href="prompts/zh-TW/tiny-cart-quest.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-392"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quench-fighter.gif?v=d8bf7c8d96d229e1" alt="在瀏覽器裡玩 Quench 對決" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在瀏覽器裡玩 Quench 對決</b></a><br><sub><a href="https://x.com/Turner_exe">@Turner_exe</a> · <a href="prompts/zh-TW/quench-fighter.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-392"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quench-fighter.gif?v=d8bf7c8d96d229e1" alt="在瀏覽器裡玩 Quench 對決" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在瀏覽器裡玩 Quench 對決</b></a><br><sub><a href="https://x.com/Turner_exe">@Turner_exe</a> · <a href="prompts/zh-TW/quench-fighter.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-393"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/night-camera-game.gif?v=3856295c81162e05" alt="林間的手電筒" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>林間的手電筒</b></a><br><sub><a href="https://x.com/cristicrtu">@cristicrtu</a> · <a href="prompts/zh-TW/night-camera-game.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-394"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/neon-sky-course.gif?v=0dc3286fa9607508" alt="霓虹城市上空的競速賽" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>霓虹城市上空的競速賽</b></a><br><sub><a href="https://x.com/bladevsworld">@bladevsworld</a> · <a href="prompts/zh-TW/neon-sky-course.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-395"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/snowball-split-screen.gif?v=91344f122a6a1e22" alt="VR 裡的冬日雪仗" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>VR 裡的冬日雪仗</b></a><br><sub><a href="https://x.com/BeardyBrandon">@BeardyBrandon</a> · <a href="prompts/zh-TW/snowball-split-screen.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-395"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/snowball-split-screen.gif?v=91344f122a6a1e22" alt="VR 裡的冬日雪仗" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>VR 裡的冬日雪仗</b></a><br><sub><a href="https://x.com/BeardyBrandon">@BeardyBrandon</a> · <a href="prompts/zh-TW/snowball-split-screen.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-396"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/snow-ridge-patrol.gif?v=de58ce5a8a533f41" alt="在積雪的山脊上巡邏" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在積雪的山脊上巡邏</b></a><br><sub><a href="https://x.com/MrAndy">@MrAndy</a> · <a href="prompts/zh-TW/snow-ridge-patrol.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-225"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/holiday-market-activities.gif?v=12ed5e645271889d" alt="逛耶誕市集" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>逛耶誕市集</b></a><br><sub><a href="https://x.com/neco1751662">@neco1751662</a> · <a href="prompts/zh-TW/holiday-market-activities.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-226"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/mana-charge-combo.gif?v=56ff56e56dadf2f5" alt="四次衝刺接空中連擊" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>四次衝刺接空中連擊</b></a><br><sub><a href="https://x.com/NymkinGame">@NymkinGame</a> · <a href="prompts/zh-TW/mana-charge-combo.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-226"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/mana-charge-combo.gif?v=56ff56e56dadf2f5" alt="四次衝刺接空中連擊" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>四次衝刺接空中連擊</b></a><br><sub><a href="https://x.com/NymkinGame">@NymkinGame</a> · <a href="prompts/zh-TW/mana-charge-combo.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-227"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/feeding-the-aquarium.gif?v=7763904d937a52e3" alt="餵食魚群" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>餵食魚群</b></a><br><sub><a href="https://x.com/pokekuma2021256">@pokekuma2021256</a> · <a href="prompts/zh-TW/feeding-the-aquarium.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-228"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/stage-dialogue.gif?v=23061c9061d47cbb" alt="替遊戲對話搭座舞臺" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>替遊戲對話搭座舞臺</b></a><br><sub><a href="https://x.com/almimeister">@almimeister</a> · <a href="prompts/zh-TW/stage-dialogue.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-229"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/moon-to-harbor.gif?v=fe7ae9cadeb0f1bc" alt="從月球滑翔回港" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從月球滑翔回港</b></a><br><sub><a href="https://x.com/ericshayhoward">@ericshayhoward</a> · <a href="prompts/zh-TW/moon-to-harbor.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-229"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/moon-to-harbor.gif?v=fe7ae9cadeb0f1bc" alt="從月球滑翔回港" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從月球滑翔回港</b></a><br><sub><a href="https://x.com/ericshayhoward">@ericshayhoward</a> · <a href="prompts/zh-TW/moon-to-harbor.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-230"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/puzyoga-pond.gif?v=0c50abe85e56a479" alt="池塘上的五道謎題" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>池塘上的五道謎題</b></a><br><sub><a href="https://x.com/abderrahmen_g">@abderrahmen_g</a> · <a href="prompts/zh-TW/puzyoga-pond.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-231"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/living-scenery-jigsaw.gif?v=a6e644846215e7c6" alt="會動的拼圖" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>會動的拼圖</b></a><br><sub><a href="https://x.com/knbef_">@knbef_</a> · <a href="prompts/zh-TW/living-scenery-jigsaw.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-232"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/hush-bear.gif?v=31b6bc8f9c05826c" alt="Hush, Bear" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Hush, Bear</b></a><br><sub><a href="https://x.com/vaidikkv">@vaidikkv</a> · <a href="prompts/zh-TW/hush-bear.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-232"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/hush-bear.gif?v=31b6bc8f9c05826c" alt="Hush, Bear" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Hush, Bear</b></a><br><sub><a href="https://x.com/vaidikkv">@vaidikkv</a> · <a href="prompts/zh-TW/hush-bear.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-233"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/street-karting.gif?v=8dc2d347edc5c1f0" alt="開著卡丁車穿越市區" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>開著卡丁車穿越市區</b></a><br><sub><a href="https://x.com/RobertJBye">@RobertJBye</a> · <a href="prompts/zh-TW/street-karting.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-234"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/sword-duel-motion.gif?v=8877425a5545205d" alt="編排雙人劍鬥" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>編排雙人劍鬥</b></a><br><sub><a href="https://x.com/offsyntax">@offsyntax</a> · <a href="prompts/zh-TW/sword-duel-motion.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-235"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/lazaret-corridors.gif?v=7985ff430b67d720" alt="穿越 Lazaret 的走廊" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>穿越 Lazaret 的走廊</b></a><br><sub><a href="https://x.com/lanyihou">@lanyihou</a> · <a href="prompts/zh-TW/lazaret-corridors.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-235"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/lazaret-corridors.gif?v=7985ff430b67d720" alt="穿越 Lazaret 的走廊" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>穿越 Lazaret 的走廊</b></a><br><sub><a href="https://x.com/lanyihou">@lanyihou</a> · <a href="prompts/zh-TW/lazaret-corridors.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-236"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/santa-sleighs.gif?v=0b2093a18556bae7" alt="揚帆找禮物" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>揚帆找禮物</b></a><br><sub><a href="https://x.com/aniketjart">@aniketjart</a> · <a href="prompts/zh-TW/santa-sleighs.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-237"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/apple-tv-game.gif?v=ea7576e146897f3f" alt="在 Apple TV 上玩遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Apple TV 上玩遊戲</b></a><br><sub><a href="https://x.com/marceloeduardo">@marceloeduardo</a> · <a href="prompts/zh-TW/apple-tv-game.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-238"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/split-the-ocean.gif?v=6469299ed41e9c28" alt="徒手分開大海" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>徒手分開大海</b></a><br><sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · <a href="prompts/zh-TW/split-the-ocean.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-238"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/split-the-ocean.gif?v=6469299ed41e9c28" alt="徒手分開大海" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>徒手分開大海</b></a><br><sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · <a href="prompts/zh-TW/split-the-ocean.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-239"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/canyon-mountain-biking.gif?v=01fc243ca238b91b" alt="騎登山車穿越峽谷" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>騎登山車穿越峽谷</b></a><br><sub><a href="https://x.com/Octoberry">@Octoberry</a> · <a href="prompts/zh-TW/canyon-mountain-biking.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-240"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/maxrider-snowboarding.gif?v=33170b102cd3980d" alt="在 MaxRider 玩單板滑雪" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 MaxRider 玩單板滑雪</b></a><br><sub><a href="https://x.com/PSDWizzard">@PSDWizzard</a> · <a href="prompts/zh-TW/maxrider-snowboarding.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-241"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/railway-runner.gif?v=1dba0cfb2349fb04" alt="在火車車頂跑酷" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在火車車頂跑酷</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/railway-runner.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-241"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/railway-runner.gif?v=1dba0cfb2349fb04" alt="在火車車頂跑酷" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在火車車頂跑酷</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/railway-runner.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-242"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/tordam-team-shooter.gif?v=f44296aa163799e0" alt="Tordam 水壩三對三槍戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Tordam 水壩三對三槍戰</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-TW/tordam-team-shooter.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-243"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/country-road-cockpit.gif?v=24f8fcc2433762dc" alt="開著保時捷跑鄉間公路" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>開著保時捷跑鄉間公路</b></a><br><sub><a href="https://x.com/skunzu">@skunzu</a> · <a href="prompts/zh-TW/country-road-cockpit.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-244"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/snow-globe-racer.gif?v=4369ade310b06d3d" alt="雪花球裡的迷你卡車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雪花球裡的迷你卡車</b></a><br><sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · <a href="prompts/zh-TW/snow-globe-racer.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-244"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/snow-globe-racer.gif?v=4369ade310b06d3d" alt="雪花球裡的迷你卡車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雪花球裡的迷你卡車</b></a><br><sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · <a href="prompts/zh-TW/snow-globe-racer.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-245"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/planet-eating-snowball.gif?v=ca30949ec44030c3" alt="吞掉月亮的雪球" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>吞掉月亮的雪球</b></a><br><sub><a href="https://x.com/romulusxyz">@romulusxyz</a> · <a href="prompts/zh-TW/planet-eating-snowball.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-246"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/warlord-siege.gif?v=f9f47739a5caabdd" alt="在 AOD Warlord 部署攻城戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 AOD Warlord 部署攻城戰</b></a><br><sub><a href="https://x.com/M__Houser">@M__Houser</a> · <a href="prompts/zh-TW/warlord-siege.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-247"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/browser-sport-jet-ski.gif?v=89b02a64380c7054" alt="Browser Sport 的水上摩托車跳躍" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Browser Sport 的水上摩托車跳躍</b></a><br><sub><a href="https://x.com/builditiwill">@builditiwill</a> · <a href="prompts/zh-TW/browser-sport-jet-ski.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-247"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/browser-sport-jet-ski.gif?v=89b02a64380c7054" alt="Browser Sport 的水上摩托車跳躍" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Browser Sport 的水上摩托車跳躍</b></a><br><sub><a href="https://x.com/builditiwill">@builditiwill</a> · <a href="prompts/zh-TW/browser-sport-jet-ski.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-248"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/breakwater-flight.gif?v=1023d8814be2d162" alt="BREAKWATER 空戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>BREAKWATER 空戰</b></a><br><sub><a href="https://x.com/amaansyed27">@amaansyed27</a> · <a href="prompts/zh-TW/breakwater-flight.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-249"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/santa-air-defense.gif?v=22e69a696bd37a36" alt="耶誕老人閃避防空火力" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>耶誕老人閃避防空火力</b></a><br><sub><a href="https://x.com/Dain0x">@Dain0x</a> · <a href="prompts/zh-TW/santa-air-defense.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-250"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/giant-mech-boss.gif?v=c3c855bbe5faaf0d" alt="迎戰巨型機甲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>迎戰巨型機甲</b></a><br><sub><a href="https://x.com/KKM279147382814">@KKM279147382814</a> · <a href="prompts/zh-TW/giant-mech-boss.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-250"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/giant-mech-boss.gif?v=c3c855bbe5faaf0d" alt="迎戰巨型機甲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>迎戰巨型機甲</b></a><br><sub><a href="https://x.com/KKM279147382814">@KKM279147382814</a> · <a href="prompts/zh-TW/giant-mech-boss.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-251"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/fall-line-bike.gif?v=0522eec3dd3dcd6e" alt="騎車下坡飛越熔岩" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>騎車下坡飛越熔岩</b></a><br><sub><a href="https://x.com/burakeatsreal">@burakeatsreal</a> · <a href="prompts/zh-TW/fall-line-bike.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-252"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/thin-air-skiing.gif?v=5f2b6b9b0da49976" alt="在 Thin Air 體驗飛傘滑雪" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Thin Air 體驗飛傘滑雪</b></a><br><sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · <a href="prompts/zh-TW/thin-air-skiing.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-253"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/walk-and-think.gif?v=1300567e5716433a" alt="在 Let’s Walk and Think 漫步街頭" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Let’s Walk and Think 漫步街頭</b></a><br><sub><a href="https://x.com/demonegoo">@demonegoo</a> · <a href="prompts/zh-TW/walk-and-think.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-253"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/walk-and-think.gif?v=1300567e5716433a" alt="在 Let’s Walk and Think 漫步街頭" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Let’s Walk and Think 漫步街頭</b></a><br><sub><a href="https://x.com/demonegoo">@demonegoo</a> · <a href="prompts/zh-TW/walk-and-think.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-254"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/sandsink-flight.gif?v=bd6da5659b67fd50" alt="在 Sandsink 對抗引力" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Sandsink 對抗引力</b></a><br><sub><a href="https://x.com/offxaii">@offxaii</a> · <a href="prompts/zh-TW/sandsink-flight.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-255"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/thornbeak-battle.gif?v=25eb0badb622cd93" alt="迎戰 Thornbeak" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>迎戰 Thornbeak</b></a><br><sub><a href="https://x.com/tangelov_1989">@tangelov_1989</a> · <a href="prompts/zh-TW/thornbeak-battle.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-256"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/interactive-launch-film.gif?v=15ee14c279e78303" alt="把發表影片變成遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>把發表影片變成遊戲</b></a><br><sub><a href="https://x.com/krea_ai">@krea_ai</a> · <a href="prompts/zh-TW/interactive-launch-film.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-256"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/interactive-launch-film.gif?v=15ee14c279e78303" alt="把發表影片變成遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>把發表影片變成遊戲</b></a><br><sub><a href="https://x.com/krea_ai">@krea_ai</a> · <a href="prompts/zh-TW/interactive-launch-film.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-257"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/phone-snake.gif?v=7fafea540606e33e" alt="紅色手機上的貪食蛇" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>紅色手機上的貪食蛇</b></a><br><sub><a href="https://x.com/MeganTec">@MeganTec</a> · <a href="prompts/zh-TW/phone-snake.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-258"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/splash-gp.gif?v=d37e4200a7393b90" alt="Splash GP 水上競速" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Splash GP 水上競速</b></a><br><sub><a href="https://x.com/defisensei7">@defisensei7</a> · <a href="prompts/zh-TW/splash-gp.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-259"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/samurai-kitten.gif?v=2f2f997d1dcba95f" alt="Ashen Pass 的武士小貓" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Ashen Pass 的武士小貓</b></a><br><sub><a href="https://x.com/daniel_nguyenx">@daniel_nguyenx</a> · <a href="prompts/zh-TW/samurai-kitten.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-259"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/samurai-kitten.gif?v=2f2f997d1dcba95f" alt="Ashen Pass 的武士小貓" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Ashen Pass 的武士小貓</b></a><br><sub><a href="https://x.com/daniel_nguyenx">@daniel_nguyenx</a> · <a href="prompts/zh-TW/samurai-kitten.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-260"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/final-lap-racing.gif?v=8edfac7c5322f649" alt="Final Lap 進站實錄" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Final Lap 進站實錄</b></a><br><sub><a href="https://x.com/huyphamm85">@huyphamm85</a> · <a href="prompts/zh-TW/final-lap-racing.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-261"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/orbital-jump.gif?v=27426471a43f78fd" alt="躍入軌道" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>躍入軌道</b></a><br><sub><a href="https://x.com/edsviewz">@edsviewz</a> · <a href="prompts/zh-TW/orbital-jump.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-262"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/three-epic-worlds.gif?v=5c4b26f7902ac9b7" alt="三部史詩改編的網頁遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>三部史詩改編的網頁遊戲</b></a><br><sub><a href="https://x.com/0xDragoonLab">@0xDragoonLab</a> · <a href="prompts/zh-TW/three-epic-worlds.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-262"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/three-epic-worlds.gif?v=5c4b26f7902ac9b7" alt="三部史詩改編的網頁遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>三部史詩改編的網頁遊戲</b></a><br><sub><a href="https://x.com/0xDragoonLab">@0xDragoonLab</a> · <a href="prompts/zh-TW/three-epic-worlds.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-263"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/first-on-site.gif?v=819f5d8963c7974a" alt="First on Site" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>First on Site</b></a><br><sub><a href="https://x.com/pooyan_btc">@pooyan_btc</a> · <a href="prompts/zh-TW/first-on-site.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-264"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/fight-collision-errors.gif?v=002a36cd49ef4d35" alt="拳頭為什麼會穿過對手" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>拳頭為什麼會穿過對手</b></a><br><sub><a href="https://x.com/BrenBuilds">@BrenBuilds</a> · <a href="prompts/zh-TW/fight-collision-errors.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-265"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/medieval-cloaked-hero.gif?v=934960d54b5856a6" alt="披風英雄進城" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>披風英雄進城</b></a><br><sub><a href="https://x.com/boxobuilds">@boxobuilds</a> · <a href="prompts/zh-TW/medieval-cloaked-hero.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-265"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/medieval-cloaked-hero.gif?v=934960d54b5856a6" alt="披風英雄進城" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>披風英雄進城</b></a><br><sub><a href="https://x.com/boxobuilds">@boxobuilds</a> · <a href="prompts/zh-TW/medieval-cloaked-hero.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-266"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/meltemi-parkour.gif?v=20c85ba121b667c2" alt="在 Meltemi 的屋頂跑酷" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Meltemi 的屋頂跑酷</b></a><br><sub><a href="https://x.com/MikeVillari">@MikeVillari</a> · <a href="prompts/zh-TW/meltemi-parkour.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-267"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/rate-limiter-boss.gif?v=4aea52e8a8b3df40" alt="挑戰限制請求次數的頭目" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>挑戰限制請求次數的頭目</b></a><br><sub><a href="https://x.com/shawntenam">@shawntenam</a> · <a href="prompts/zh-TW/rate-limiter-boss.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-170"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/open-world-coastal-drive.gif?v=51dad7b0018f6c6a" alt="開車探索開放世界的海岸" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>開車探索開放世界的海岸</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/open-world-coastal-drive.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-170"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/open-world-coastal-drive.gif?v=51dad7b0018f6c6a" alt="開車探索開放世界的海岸" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>開車探索開放世界的海岸</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/open-world-coastal-drive.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-171"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/sandworm-ride.gif?v=ec1f370bb673db33" alt="騎著沙蟲穿越峽谷" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>騎著沙蟲穿越峽谷</b></a><br><sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · <a href="prompts/zh-TW/sandworm-ride.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-172"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/second-reef.gif?v=54d0666544c4b04a" alt="在捲起的浪管裡衝浪" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在捲起的浪管裡衝浪</b></a><br><sub><a href="https://x.com/sobedominik">@sobedominik</a> · <a href="prompts/zh-TW/second-reef.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-173"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/matchbox-scooter.gif?v=1bc764cfd611cd2a" alt="騎迷你速克達逛屋子" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>騎迷你速克達逛屋子</b></a><br><sub><a href="https://x.com/j_h_h_3">@j_h_h_3</a> · <a href="prompts/zh-TW/matchbox-scooter.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-173"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/matchbox-scooter.gif?v=1bc764cfd611cd2a" alt="騎迷你速克達逛屋子" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>騎迷你速克達逛屋子</b></a><br><sub><a href="https://x.com/j_h_h_3">@j_h_h_3</a> · <a href="prompts/zh-TW/matchbox-scooter.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-174"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/komorebi-forest-drive.gif?v=83d2a6d969f11323" alt="開車穿越 Komorebi 森林" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>開車穿越 Komorebi 森林</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="prompts/zh-TW/komorebi-forest-drive.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-175"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/idle-game-archery.gif?v=2711f01afa997f8f" alt="放置遊戲裡生硬的射箭動作" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>放置遊戲裡生硬的射箭動作</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="prompts/zh-TW/idle-game-archery.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-176"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/wingsuit-comparison.gif?v=0d99c5ae64296fa4" alt="兩版城市翼裝飛行比較" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>兩版城市翼裝飛行比較</b></a><br><sub><a href="https://x.com/Octoberry">@Octoberry</a> · <a href="prompts/zh-TW/wingsuit-comparison.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-176"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/wingsuit-comparison.gif?v=0d99c5ae64296fa4" alt="兩版城市翼裝飛行比較" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>兩版城市翼裝飛行比較</b></a><br><sub><a href="https://x.com/Octoberry">@Octoberry</a> · <a href="prompts/zh-TW/wingsuit-comparison.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-177"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/samurai-game-revision.gif?v=ae418a64a99349c8" alt="改寫武士遊戲的提示詞" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>改寫武士遊戲的提示詞</b></a><br><sub><a href="https://x.com/semichenkko">@semichenkko</a> · <a href="prompts/zh-TW/samurai-game-revision.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-178"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/claudecraft-arena.gif?v=802ead7d3f16fe83" alt="ClaudeCraft Arena 的法術對決" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ClaudeCraft Arena 的法術對決</b></a><br><sub><a href="https://x.com/MrAndy">@MrAndy</a> · <a href="prompts/zh-TW/claudecraft-arena.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-179"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/flying-carpet.gif?v=4ecbabe536421f5b" alt="乘飛毯掠過瀑布" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>乘飛毯掠過瀑布</b></a><br><sub><a href="https://x.com/premwomp">@premwomp</a> · <a href="prompts/zh-TW/flying-carpet.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-179"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/flying-carpet.gif?v=4ecbabe536421f5b" alt="乘飛毯掠過瀑布" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>乘飛毯掠過瀑布</b></a><br><sub><a href="https://x.com/premwomp">@premwomp</a> · <a href="prompts/zh-TW/flying-carpet.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-180"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/teapot-glaze-game.gif?v=c31370fd5f58a226" alt="瓷盤上的茶壺大戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>瓷盤上的茶壺大戰</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="prompts/zh-TW/teapot-glaze-game.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-181"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/earthquake-escape.gif?v=adb08bfdea711aa1" alt="兩版地震逃生遊戲比較" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>兩版地震逃生遊戲比較</b></a><br><sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · <a href="prompts/zh-TW/earthquake-escape.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-182"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/fantasy-boss-duel.gif?v=c3d91e1b6d23ec22" alt="黑暗奇幻競技場的頭目戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>黑暗奇幻競技場的頭目戰</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/fantasy-boss-duel.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-182"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/fantasy-boss-duel.gif?v=c3d91e1b6d23ec22" alt="黑暗奇幻競技場的頭目戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>黑暗奇幻競技場的頭目戰</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/fantasy-boss-duel.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-183"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/cozy-browser-break.gif?v=92115d2fbaea2e96" alt="午休時做的療癒小遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>午休時做的療癒小遊戲</b></a><br><sub><a href="https://x.com/Ltlisgood">@Ltlisgood</a> · <a href="prompts/zh-TW/cozy-browser-break.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-184"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/eight-world-boat-ride.gif?v=b90353776ef470a5" alt="搭船穿越八個世界" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>搭船穿越八個世界</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/zh-TW/eight-world-boat-ride.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-185"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/harrow-survival.gif?v=353aa0c9d681ab51" alt="在 HARROW 的走廊求生" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 HARROW 的走廊求生</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="prompts/zh-TW/harrow-survival.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-185"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/harrow-survival.gif?v=353aa0c9d681ab51" alt="在 HARROW 的走廊求生" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 HARROW 的走廊求生</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="prompts/zh-TW/harrow-survival.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-186"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/ice-hockey-browser.gif?v=543d3e9733e0f410" alt="瀏覽器裡的冰球賽" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>瀏覽器裡的冰球賽</b></a><br><sub><a href="https://x.com/Rubzem">@Rubzem</a> · <a href="prompts/zh-TW/ice-hockey-browser.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-187"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/tokyo-street-race.gif?v=f107b29baad1cfeb" alt="東京街頭競速" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>東京街頭競速</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/tokyo-street-race.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-188"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/last-drop-fuel.gif?v=3bbb638fa0d2930b" alt="油箱見底前的最後一道坡" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>油箱見底前的最後一道坡</b></a><br><sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · <a href="prompts/zh-TW/last-drop-fuel.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-188"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/last-drop-fuel.gif?v=3bbb638fa0d2930b" alt="油箱見底前的最後一道坡" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>油箱見底前的最後一道坡</b></a><br><sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · <a href="prompts/zh-TW/last-drop-fuel.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-189"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/mountain-king-boss.gif?v=a86a2e71a0cd3a01" alt="迎戰 Mountain King" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>迎戰 Mountain King</b></a><br><sub><a href="https://x.com/prasenx">@prasenx</a> · <a href="prompts/zh-TW/mountain-king-boss.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-190"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/cold-smoke.gif?v=04d14fbc207bafb3" alt="雪地機車計時賽" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雪地機車計時賽</b></a><br><sub><a href="https://x.com/exploraX_">@exploraX_</a> · <a href="prompts/zh-TW/cold-smoke.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-191"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/find-them-in-time.gif?v=e199e901801fb19a" alt="穿越時空找人" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>穿越時空找人</b></a><br><sub><a href="https://x.com/sankitdev">@sankitdev</a> · <a href="prompts/zh-TW/find-them-in-time.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-191"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/find-them-in-time.gif?v=e199e901801fb19a" alt="穿越時空找人" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>穿越時空找人</b></a><br><sub><a href="https://x.com/sankitdev">@sankitdev</a> · <a href="prompts/zh-TW/find-them-in-time.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-192"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/last-light.gif?v=2f7542b7b0c4b332" alt="在 Last Light 找回陽光" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Last Light 找回陽光</b></a><br><sub><a href="https://x.com/aniketjart">@aniketjart</a> · <a href="prompts/zh-TW/last-light.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-193"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/mega-ko.gif?v=88d828dc93506b08" alt="大型電玩風格的拳擊賽" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>大型電玩風格的拳擊賽</b></a><br><sub><a href="https://x.com/madeitallback">@madeitallback</a> · <a href="prompts/zh-TW/mega-ko.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-194"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/centre-court-motion.gif?v=0470a129ca3995f4" alt="用肢體動作打網球" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用肢體動作打網球</b></a><br><sub><a href="https://x.com/rohitgrowth">@rohitgrowth</a> · <a href="prompts/zh-TW/centre-court-motion.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-194"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/centre-court-motion.gif?v=0470a129ca3995f4" alt="用肢體動作打網球" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用肢體動作打網球</b></a><br><sub><a href="https://x.com/rohitgrowth">@rohitgrowth</a> · <a href="prompts/zh-TW/centre-court-motion.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-195"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/low-sun-skating.gif?v=74aac7a07e88e514" alt="在 Low Sun 滑下山路" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Low Sun 滑下山路</b></a><br><sub><a href="https://x.com/RoundtableSpace">@RoundtableSpace</a> · <a href="prompts/zh-TW/low-sun-skating.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-196"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/early-flight-prototype.gif?v=0946e3098551a741" alt="在 Unreal Engine 裡學飛行" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Unreal Engine 裡學飛行</b></a><br><sub><a href="https://x.com/arshi_mohib">@arshi_mohib</a> · <a href="prompts/zh-TW/early-flight-prototype.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-197"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/famicom-prototypes.gif?v=41fa50e027e969b3" alt="三款紅白機遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>三款紅白機遊戲</b></a><br><sub><a href="https://x.com/tonarino4chan">@tonarino4chan</a> · <a href="prompts/zh-TW/famicom-prototypes.md">查看案例 · 提示詞</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-197"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/famicom-prototypes.gif?v=41fa50e027e969b3" alt="三款紅白機遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>三款紅白機遊戲</b></a><br><sub><a href="https://x.com/tonarino4chan">@tonarino4chan</a> · <a href="prompts/zh-TW/famicom-prototypes.md">查看案例 · 提示詞</a></sub></td>
 <td width="33%" valign="top"><a id="case-138"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/eighties-scope.gif?v=e901fb8ce59b0780" alt="八十年代的神槍手遊戲原型" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>八十年代的神槍手遊戲原型</b></a><br><sub><a href="https://x.com/AllenSherrod">@AllenSherrod</a> · <a href="prompts/zh-TW/eighties-scope.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-139"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/steer-a-drone.gif?v=c75fecdb5c020a17" alt="讓無人機模型飛起來" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>讓無人機模型飛起來</b></a><br><sub><a href="https://x.com/VizRecap">@VizRecap</a> · <a href="prompts/zh-TW/steer-a-drone.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-140"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/down-wild.gif?v=07dce4169fc81b57" alt="在《DOWN WILD》裡騎車下坡競速" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在《DOWN WILD》裡騎車下坡競速</b></a><br><sub><a href="https://x.com/iqbalsurya_p">@iqbalsurya_p</a> · <a href="prompts/zh-TW/down-wild.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/down-wild.gif?v=07dce4169fc81b57" alt="在《DOWN WILD》裡騎車下坡競速" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在《DOWN WILD》裡騎車下坡競速</b></a><br><sub><a href="https://x.com/iqbalsurya_p">@iqbalsurya_p</a> · <a href="prompts/zh-TW/down-wild.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-141"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/samurai-kassen-comparison.gif?v=173c48c48d109192" alt="兩個版本的《Samurai Kassen》" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>兩個版本的《Samurai Kassen》</b></a><br><sub><a href="https://x.com/andreeliasdev">@andreeliasdev</a> · <a href="prompts/zh-TW/samurai-kassen-comparison.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-142"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/tenochtitlan-builder.gif?v=ca5cd47b3056efe3" alt="建造特諾奇蒂特蘭" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>建造特諾奇蒂特蘭</b></a><br><sub><a href="https://x.com/cesargdm">@cesargdm</a> · <a href="prompts/zh-TW/tenochtitlan-builder.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-143"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/glowmarch.gif?v=e4319ce24e664d44" alt="手機上的即時戰略對戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>手機上的即時戰略對戰</b></a><br><sub><a href="https://x.com/CipherJC">@CipherJC</a> · <a href="prompts/zh-TW/glowmarch.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-143"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/glowmarch.gif?v=e4319ce24e664d44" alt="手機上的即時戰略對戰" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>手機上的即時戰略對戰</b></a><br><sub><a href="https://x.com/CipherJC">@CipherJC</a> · <a href="prompts/zh-TW/glowmarch.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-144"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/times-table-countdown.gif?v=851ec4b588e32c06" alt="倒數計時練乘法" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>倒數計時練乘法</b></a><br><sub><a href="https://x.com/histaarmy">@histaarmy</a> · <a href="prompts/zh-TW/times-table-countdown.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-145"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/two-pinball-tables.gif?v=059b37cba5ff68b0" alt="一份提示詞，兩座彈珠台" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>一份提示詞，兩座彈珠台</b></a><br><sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · <a href="prompts/zh-TW/two-pinball-tables.md">查看案例 · 提示詞</a></sub></td>
-<td width="33%" valign="top"><a id="case-146"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/last-drop.gif?v=a75f51b4c428fff6" alt="《Last Drop》裡不斷上漲的血水" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>《Last Drop》裡不斷上漲的血水</b></a><br><sub><a href="https://x.com/rohit3a">@rohit3a</a> · <a href="prompts/zh-TW/last-drop.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-146"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/last-drop.gif?v=a75f51b4c428fff6" alt="《Last Drop》裡不斷上漲的血水" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>《Last Drop》裡不斷上漲的血水</b></a><br><sub><a href="https://x.com/rohit3a">@rohit3a</a> · <a href="prompts/zh-TW/last-drop.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-147"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/race-through-eras.gif?v=fd63d50ea5bdb067" alt="從 1977 年一路開到 2077 年" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>從 1977 年一路開到 2077 年</b></a><br><sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · <a href="prompts/zh-TW/race-through-eras.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-148"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/homestead-pair.gif?v=b6c84c23b8306198" alt="兩款田園生活遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>兩款田園生活遊戲</b></a><br><sub><a href="https://x.com/the_romaniuk">@the_romaniuk</a> · <a href="prompts/zh-TW/homestead-pair.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-149"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/gem-vocabulary.gif?v=fbf022ab7c0dc513" alt="挖寶石學英文" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>挖寶石學英文</b></a><br><sub><a href="https://x.com/rockpoppocom">@rockpoppocom</a> · <a href="prompts/zh-TW/gem-vocabulary.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-149"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/gem-vocabulary.gif?v=fbf022ab7c0dc513" alt="挖寶石學英文" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>挖寶石學英文</b></a><br><sub><a href="https://x.com/rockpoppocom">@rockpoppocom</a> · <a href="prompts/zh-TW/gem-vocabulary.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-150"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/lane-battle-revisions.gif?v=346d1f28b6b12e01" alt="重做分路對戰遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>重做分路對戰遊戲</b></a><br><sub><a href="https://x.com/MrV_777">@MrV_777</a> · <a href="prompts/zh-TW/lane-battle-revisions.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-151"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/dead-coast-express.gif?v=98cc5c3cd11b3ed4" alt="火車頂上的殭屍" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>火車頂上的殭屍</b></a><br><sub><a href="https://x.com/Sajin_Chandran2">@Sajin_Chandran2</a> · <a href="prompts/zh-TW/dead-coast-express.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-152"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/foot-tracking-race.gif?v=292263841fffe06f" alt="用身體動作開車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用身體動作開車</b></a><br><sub><a href="https://x.com/travelerkitty">@travelerkitty</a> · <a href="prompts/zh-TW/foot-tracking-race.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-152"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/foot-tracking-race.gif?v=292263841fffe06f" alt="用身體動作開車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用身體動作開車</b></a><br><sub><a href="https://x.com/travelerkitty">@travelerkitty</a> · <a href="prompts/zh-TW/foot-tracking-race.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-153"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/rhythm-port-physics.gif?v=9fd4d09f14c01094" alt="物理效果出錯的節奏跳躍遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>物理效果出錯的節奏跳躍遊戲</b></a><br><sub><a href="https://x.com/HomuHomu833">@HomuHomu833</a> · <a href="prompts/zh-TW/rhythm-port-physics.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-104"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/world-changing-race.gif?v=aef1c72e17fbe6cf" alt="每跑一圈就換場景的賽車遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>每跑一圈就換場景的賽車遊戲</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-TW/world-changing-race.md">查看案例 · 提示詞</a></sub></td>
-<td width="33%" valign="top"><a id="case-105"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/big-wave-surfing.gif?v=32708d482eead45d" alt="瀏覽器裡的大浪衝浪" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>瀏覽器裡的大浪衝浪</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/big-wave-surfing.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/big-wave-surfing.gif?v=32708d482eead45d" alt="瀏覽器裡的大浪衝浪" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>瀏覽器裡的大浪衝浪</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/zh-TW/big-wave-surfing.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/blender-python-fps.gif?v=5756648274463ea2" alt="用 Blender 和 Python 做第一人稱遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>用 Blender 和 Python 做第一人稱遊戲</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-TW/blender-python-fps.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/runner-token-cost.gif?v=718ac2ffc83ad66b" alt="跑酷遊戲用了多少 Token" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>跑酷遊戲用了多少 Token</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="prompts/zh-TW/runner-token-cost.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-108"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/powder-snowboarding.gif?v=686ebefb89ee39a6" alt="滑雪板掠過粉雪的軌跡" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>滑雪板掠過粉雪的軌跡</b></a><br><sub><a href="https://x.com/madmadhere">@madmadhere</a> · <a href="prompts/zh-TW/powder-snowboarding.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/powder-snowboarding.gif?v=686ebefb89ee39a6" alt="滑雪板掠過粉雪的軌跡" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>滑雪板掠過粉雪的軌跡</b></a><br><sub><a href="https://x.com/madmadhere">@madmadhere</a> · <a href="prompts/zh-TW/powder-snowboarding.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/stormy-naval-combat.gif?v=6e2c84a7eaa72ac3" alt="海上風暴與船體損傷" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>海上風暴與船體損傷</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-TW/stormy-naval-combat.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/copilot-pinball.gif?v=72c9613978e26e53" alt="在 Copilot 挑選彈珠台" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>在 Copilot 挑選彈珠台</b></a><br><sub><a href="https://x.com/github">@github</a> · <a href="prompts/zh-TW/copilot-pinball.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-111"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/wet-track-racing.gif?v=01b19b815cc2a231" alt="雨天賽車模擬" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雨天賽車模擬</b></a><br><sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · <a href="prompts/zh-TW/wet-track-racing.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/wet-track-racing.gif?v=01b19b815cc2a231" alt="雨天賽車模擬" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雨天賽車模擬</b></a><br><sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · <a href="prompts/zh-TW/wet-track-racing.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-8"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/voxel-sandbox.gif?v=76fd994352357fb2" alt="單檔 HTML 體素沙盒" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>單檔 HTML 體素沙盒</b></a><br><sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · <a href="prompts/zh-TW/voxel-sandbox.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-9"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/threejs-first-person-game.gif?v=d98cb5d061e60290" alt="Three.js 第一人稱遊戲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Three.js 第一人稱遊戲</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="prompts/zh-TW/threejs-first-person-game.md">查看案例</a></sub></td>
-<td width="33%" valign="top"><a id="case-10"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/tower-defense-trailer.gif?v=8c3480cdb537f405" alt="塔防遊戲預告片" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>塔防遊戲預告片</b></a><br><sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <a href="prompts/zh-TW/tower-defense-trailer.md">查看案例</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-10"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/tower-defense-trailer.gif?v=8c3480cdb537f405" alt="塔防遊戲預告片" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>塔防遊戲預告片</b></a><br><sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <a href="prompts/zh-TW/tower-defense-trailer.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-30"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/jensen-isometric-game.gif?v=74b25ef0c8c189f1" alt="Jensen 等角視角遊戲展示" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Jensen 等角視角遊戲展示</b></a><br><sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · <a href="prompts/zh-TW/jensen-isometric-game.md">查看案例</a></sub></td>
 <td width="33%" valign="top"><a id="case-78"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/threejs-anti-gravity-racing.gif?v=e2f316fdfb94fbca" alt="Three.js 反重力賽車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Three.js 反重力賽車</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="prompts/zh-TW/threejs-anti-gravity-racing.md">查看案例</a></sub></td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -987,7 +1717,7 @@
 
 感謝分享案例的帳號。
 
-[@chetaslua](https://x.com/chetaslua), [@marcthecreatorr](https://x.com/marcthecreatorr), [@LeeLinAI123](https://x.com/LeeLinAI123), [@lemomo_ai](https://x.com/lemomo_ai), [@lucian__03](https://x.com/lucian__03), [@intheworldofai](https://x.com/intheworldofai), [@RezAIT00](https://x.com/RezAIT00), [@Mr_Salio](https://x.com/Mr_Salio), [@ishuagra02](https://x.com/ishuagra02), [@anstapnever](https://x.com/anstapnever), [@notjazii](https://x.com/notjazii), [@SPAC89](https://x.com/SPAC89), [@vib3coded](https://x.com/vib3coded), [@pr0mptcat](https://x.com/pr0mptcat), [@RJasonHA](https://x.com/RJasonHA), [@j4kcdq](https://x.com/j4kcdq), [@GKev1n](https://x.com/GKev1n), [@RUTURAJ_ROCks](https://x.com/RUTURAJ_ROCks), [@shashin_bhaskar](https://x.com/shashin_bhaskar), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@0xRhinoX](https://x.com/0xRhinoX), [@0xOrionVega](https://x.com/0xOrionVega), [@AndrewOnXYZ](https://x.com/AndrewOnXYZ), [@N1njaCodex](https://x.com/N1njaCodex), [@masamunecode](https://x.com/masamunecode), [@0xCodder](https://x.com/0xCodder), [@semichenkko](https://x.com/semichenkko), [@zuvexxx](https://x.com/zuvexxx), [@exploraX_](https://x.com/exploraX_), [@Marlenuii](https://x.com/Marlenuii), [@Pulkit_Kudiwal](https://x.com/Pulkit_Kudiwal), [@leo114119](https://x.com/leo114119), [@shmopixbzn](https://x.com/shmopixbzn), [@0xbobaaa](https://x.com/0xbobaaa), [@JamesMalsawm](https://x.com/JamesMalsawm), [@realdrovex](https://x.com/realdrovex), [@AIMind_Ai](https://x.com/AIMind_Ai), [@andreysuperior](https://x.com/andreysuperior), [@nayuengin](https://x.com/nayuengin), [@AmirMushich](https://x.com/AmirMushich), [@jaimintf](https://x.com/jaimintf), [@snicklink](https://x.com/snicklink), [@EmperorYTA](https://x.com/EmperorYTA), [@DamianoNotes](https://x.com/DamianoNotes), [@Dupxyz](https://x.com/Dupxyz), [@cammakingminds](https://x.com/cammakingminds), [@claudeai](https://x.com/claudeai), [@CuiMao](https://x.com/CuiMao), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Leo_Elory](https://x.com/Leo_Elory), [@adilinthewild](https://x.com/adilinthewild), [@madmadhere](https://x.com/madmadhere), [@github](https://x.com/github), [@alexalbert__](https://x.com/alexalbert__), [@ezjones_here](https://news.ycombinator.com/user?id=ezjones_here), [@00_fff0](https://x.com/00_fff0), [@rotejin](https://x.com/rotejin), [@yeemio](https://x.com/yeemio), [@hakanorens](https://x.com/hakanorens), [@wilianzilv](https://x.com/wilianzilv), [@jl19831113](https://x.com/jl19831113), [@routeking_](https://x.com/routeking_), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@JoshKarasik](https://x.com/JoshKarasik), [@tanabe_fragm](https://x.com/tanabe_fragm), [@h_tambareni](https://x.com/h_tambareni), [@pa_pa_cat](https://x.com/pa_pa_cat), [@kimura_0314](https://x.com/kimura_0314), [@koyuri1900](https://x.com/koyuri1900), [@ftsyus](https://x.com/ftsyus), [@nonclerr](https://x.com/nonclerr), [@DanielZambrini](https://x.com/DanielZambrini), [@DaLucasGonzalez](https://x.com/DaLucasGonzalez), [@SudoGundem](https://x.com/SudoGundem), [@cosmoscharf](https://x.com/cosmoscharf), [@CoderRw11326](https://x.com/CoderRw11326), [@Solidlod](https://x.com/Solidlod), [@rutgermegahertz](https://x.com/rutgermegahertz), [@AllenSherrod](https://x.com/AllenSherrod), [@VizRecap](https://x.com/VizRecap), [@iqbalsurya_p](https://x.com/iqbalsurya_p), [@andreeliasdev](https://x.com/andreeliasdev), [@cesargdm](https://x.com/cesargdm), [@CipherJC](https://x.com/CipherJC), [@histaarmy](https://x.com/histaarmy), [@ZazaGDev](https://x.com/ZazaGDev), [@rohit3a](https://x.com/rohit3a), [@mkeremturhan](https://x.com/mkeremturhan), [@the_romaniuk](https://x.com/the_romaniuk), [@rockpoppocom](https://x.com/rockpoppocom), [@MrV_777](https://x.com/MrV_777), [@Sajin_Chandran2](https://x.com/Sajin_Chandran2), [@travelerkitty](https://x.com/travelerkitty), [@HomuHomu833](https://x.com/HomuHomu833), [@Jeremybtc](https://x.com/Jeremybtc), [@koneeek](https://x.com/koneeek), [@AravSrinivas](https://x.com/AravSrinivas), [@xcfg](https://x.com/xcfg), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@boilerplatedev](https://x.com/boilerplatedev), [@studio_yebisu](https://x.com/studio_yebisu), [@vfxproxima](https://x.com/vfxproxima), [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ), [@FilmJouno](https://x.com/FilmJouno), [@hasanimer](https://x.com/hasanimer), [@FahrettinAltay_](https://x.com/FahrettinAltay_), [@SujinBuilds](https://x.com/SujinBuilds), [@Haruk9an](https://x.com/Haruk9an), [@sobedominik](https://x.com/sobedominik), [@j_h_h_3](https://x.com/j_h_h_3), [@LexnLin](https://x.com/LexnLin), [@loktar00](https://x.com/loktar00), [@Octoberry](https://x.com/Octoberry), [@MrAndy](https://x.com/MrAndy), [@premwomp](https://x.com/premwomp), [@Ltlisgood](https://x.com/Ltlisgood), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@TokenGremlin](https://x.com/TokenGremlin), [@Rubzem](https://x.com/Rubzem), [@ItsMeTazzDev](https://x.com/ItsMeTazzDev), [@prasenx](https://x.com/prasenx), [@sankitdev](https://x.com/sankitdev), [@aniketjart](https://x.com/aniketjart), [@madeitallback](https://x.com/madeitallback), [@rohitgrowth](https://x.com/rohitgrowth), [@RoundtableSpace](https://x.com/RoundtableSpace), [@arshi_mohib](https://x.com/arshi_mohib), [@tonarino4chan](https://x.com/tonarino4chan), [@0xKapri](https://x.com/0xKapri), [@kurotoppo](https://x.com/kurotoppo), [@akiyoshisan](https://x.com/akiyoshisan), [@PUNPUNinuhime](https://x.com/PUNPUNinuhime), [@Flikore](https://x.com/Flikore), [@afonsoG77](https://x.com/afonsoG77), [@vibeeval](https://x.com/vibeeval), [@MemesVsMachine](https://x.com/MemesVsMachine), [@MaAyyoub](https://x.com/MaAyyoub), [@learningLaJapan](https://x.com/learningLaJapan), [@kiAI_stable](https://x.com/kiAI_stable), [@xIrissy](https://x.com/xIrissy), [@axultan](https://x.com/axultan), [@haskologlu](https://x.com/haskologlu), [@internetphysics](https://x.com/internetphysics), [@ozansihay](https://x.com/ozansihay), [@0xaditin](https://x.com/0xaditin), [@SzymonDziak](https://x.com/SzymonDziak), [@BillVikingPNW](https://x.com/BillVikingPNW), [@BttpTo90804](https://x.com/BttpTo90804), [@takataka322018](https://x.com/takataka322018), [@neco1751662](https://x.com/neco1751662), [@NymkinGame](https://x.com/NymkinGame), [@pokekuma2021256](https://x.com/pokekuma2021256), [@almimeister](https://x.com/almimeister), [@ericshayhoward](https://x.com/ericshayhoward), [@abderrahmen_g](https://x.com/abderrahmen_g), [@knbef_](https://x.com/knbef_), [@vaidikkv](https://x.com/vaidikkv), [@RobertJBye](https://x.com/RobertJBye), [@offsyntax](https://x.com/offsyntax), [@lanyihou](https://x.com/lanyihou), [@marceloeduardo](https://x.com/marceloeduardo), [@PSDWizzard](https://x.com/PSDWizzard), [@skunzu](https://x.com/skunzu), [@wilhelmsenchris](https://x.com/wilhelmsenchris), [@romulusxyz](https://x.com/romulusxyz), [@M__Houser](https://x.com/M__Houser), [@builditiwill](https://x.com/builditiwill), [@amaansyed27](https://x.com/amaansyed27), [@Dain0x](https://x.com/Dain0x), [@KKM279147382814](https://x.com/KKM279147382814), [@burakeatsreal](https://x.com/burakeatsreal), [@hridyaagrawal](https://x.com/hridyaagrawal), [@demonegoo](https://x.com/demonegoo), [@offxaii](https://x.com/offxaii), [@tangelov_1989](https://x.com/tangelov_1989), [@krea_ai](https://x.com/krea_ai), [@MeganTec](https://x.com/MeganTec), [@defisensei7](https://x.com/defisensei7), [@daniel_nguyenx](https://x.com/daniel_nguyenx), [@huyphamm85](https://x.com/huyphamm85), [@edsviewz](https://x.com/edsviewz), [@0xDragoonLab](https://x.com/0xDragoonLab), [@pooyan_btc](https://x.com/pooyan_btc), [@BrenBuilds](https://x.com/BrenBuilds), [@boxobuilds](https://x.com/boxobuilds), [@MikeVillari](https://x.com/MikeVillari), [@shawntenam](https://x.com/shawntenam), [@joeyrichxrds](https://x.com/joeyrichxrds), [@tuzuminami](https://x.com/tuzuminami), [@realmrolympian](https://x.com/realmrolympian), [@norah_ai406](https://x.com/norah_ai406), [@kaorika_orika](https://x.com/kaorika_orika), [@iliazolotukhin](https://x.com/iliazolotukhin), [@horimacher](https://x.com/horimacher), [@boo2ai](https://x.com/boo2ai), [@ai_fudosan_ai](https://x.com/ai_fudosan_ai), [@natsu_tech_mom](https://x.com/natsu_tech_mom), [@nonbiri_AI](https://x.com/nonbiri_AI), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@shota7180](https://x.com/shota7180), [@29meat_ai](https://x.com/29meat_ai), [@TheHolidayAi](https://x.com/TheHolidayAi), [@CuriousOne_01](https://x.com/CuriousOne_01), [@alexmichael](https://x.com/alexmichael), [@snJHYZ0N0STl823](https://x.com/snJHYZ0N0STl823), [@taiyop](https://x.com/taiyop), [@mirudakeai](https://x.com/mirudakeai), [@miniii_codes](https://x.com/miniii_codes), [@artistdaddy](https://x.com/artistdaddy), [@pradeepXkapoor](https://x.com/pradeepXkapoor), [@DRPC777](https://x.com/DRPC777), [@qavhel](https://x.com/qavhel), [@dawgoncoc](https://x.com/dawgoncoc), [@capitolinogames](https://x.com/capitolinogames), [@ARTiV3RSE](https://x.com/ARTiV3RSE), [@tr_shaimaa](https://x.com/tr_shaimaa), [@1024DevHub](https://x.com/1024DevHub), [@Keledan](https://x.com/Keledan), [@yu_hito_00](https://x.com/yu_hito_00), [@merryz_everyday](https://x.com/merryz_everyday), [@0xEronn](https://x.com/0xEronn), [@The_Guv](https://x.com/The_Guv), [@dhruvalgolakiya](https://x.com/dhruvalgolakiya), [@AyomipoOduntan](https://x.com/AyomipoOduntan), [@kazumarudrive](https://x.com/kazumarudrive), [@tcakroglu](https://x.com/tcakroglu), [@manxlab](https://x.com/manxlab), [@rewind02](https://x.com/rewind02), [@Dipper_pol](https://x.com/Dipper_pol), [@tessmoro](https://x.com/tessmoro), [@aytyen](https://x.com/aytyen), [@defimeron](https://x.com/defimeron), [@0X_Vetra](https://x.com/0X_Vetra), [@Runexbt](https://x.com/Runexbt), [@Zyphorrl](https://x.com/Zyphorrl), [@devaly3n](https://x.com/devaly3n), [@JustMicrock](https://x.com/JustMicrock), [@thehypedotnews](https://x.com/thehypedotnews), [@thewahkeen](https://x.com/thewahkeen), [@bozurik](https://x.com/bozurik), [@BuiltByMarKy](https://x.com/BuiltByMarKy), [@bossriceshark](https://x.com/bossriceshark), [@psnpotato](https://x.com/psnpotato), [@Jackson77li](https://x.com/Jackson77li), [@nobanashi2023](https://x.com/nobanashi2023), [@OrbitSpazzy](https://x.com/OrbitSpazzy), [@koher](https://x.com/koher), [@DanSanchez](https://x.com/DanSanchez), [@_iducanh](https://x.com/_iducanh), [@greenhill_pharm](https://x.com/greenhill_pharm), [@nathanvsn12](https://x.com/nathanvsn12), [@_pingcheng](https://x.com/_pingcheng), [@frog_tadano](https://x.com/frog_tadano), [@theoscompute](https://x.com/theoscompute), [@YoRuHub](https://x.com/YoRuHub), [@Cayden970207](https://x.com/Cayden970207), [@gin1910410](https://x.com/gin1910410), [@rafagandiab2b](https://x.com/rafagandiab2b), [@sibyog13](https://x.com/sibyog13), [@OmedVibeCodes](https://x.com/OmedVibeCodes), [@albertoomagno](https://x.com/albertoomagno), [@krishhgg](https://x.com/krishhgg), [@cuichunxue1984](https://x.com/cuichunxue1984), [@jhello26](https://x.com/jhello26), [@Kujar3](https://x.com/Kujar3), [@MangRBLX](https://x.com/MangRBLX), [@aihelper_1](https://x.com/aihelper_1), [@manimaniDay](https://x.com/manimaniDay), [@monocotyan](https://x.com/monocotyan), [@MoneyPlaneIdol](https://x.com/MoneyPlaneIdol), [@Tekgu92](https://x.com/Tekgu92), [@kitsutoma1345](https://x.com/kitsutoma1345), [@yzr_koba](https://x.com/yzr_koba), [@n_wunderlich_](https://x.com/n_wunderlich_), [@FarzyGee](https://x.com/FarzyGee), [@RealDistol](https://x.com/RealDistol), [@szounft](https://x.com/szounft), [@hewarsaber](https://x.com/hewarsaber), [@mr_igor_sanz](https://x.com/mr_igor_sanz), [@terhechte](https://x.com/terhechte), [@dhaniyaluu](https://x.com/dhaniyaluu), [@DhruvvSaroha](https://x.com/DhruvvSaroha), [@chafsnaceri](https://x.com/chafsnaceri), [@augiebarr](https://x.com/augiebarr), [@insidethekumo](https://x.com/insidethekumo), [@holyliquidd](https://x.com/holyliquidd), [@psymike12](https://x.com/psymike12), [@primalpaul](https://x.com/primalpaul), [@Tim_LB](https://x.com/Tim_LB), [@HosamAPK](https://x.com/HosamAPK), [@mindblown_ai](https://x.com/mindblown_ai), [@mkrupinski](https://x.com/mkrupinski), [@iamfounder_](https://x.com/iamfounder_), [@flxrnc](https://x.com/flxrnc), [@_justanengineer](https://x.com/_justanengineer), [@bigbroGPT](https://x.com/bigbroGPT), [@Turner_exe](https://x.com/Turner_exe), [@cristicrtu](https://x.com/cristicrtu), [@bladevsworld](https://x.com/bladevsworld), [@BeardyBrandon](https://x.com/BeardyBrandon)
+[@chetaslua](https://x.com/chetaslua), [@marcthecreatorr](https://x.com/marcthecreatorr), [@LeeLinAI123](https://x.com/LeeLinAI123), [@lemomo_ai](https://x.com/lemomo_ai), [@lucian__03](https://x.com/lucian__03), [@intheworldofai](https://x.com/intheworldofai), [@RezAIT00](https://x.com/RezAIT00), [@Mr_Salio](https://x.com/Mr_Salio), [@ishuagra02](https://x.com/ishuagra02), [@anstapnever](https://x.com/anstapnever), [@notjazii](https://x.com/notjazii), [@SPAC89](https://x.com/SPAC89), [@vib3coded](https://x.com/vib3coded), [@pr0mptcat](https://x.com/pr0mptcat), [@RJasonHA](https://x.com/RJasonHA), [@j4kcdq](https://x.com/j4kcdq), [@GKev1n](https://x.com/GKev1n), [@RUTURAJ_ROCks](https://x.com/RUTURAJ_ROCks), [@shashin_bhaskar](https://x.com/shashin_bhaskar), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@0xRhinoX](https://x.com/0xRhinoX), [@0xOrionVega](https://x.com/0xOrionVega), [@AndrewOnXYZ](https://x.com/AndrewOnXYZ), [@N1njaCodex](https://x.com/N1njaCodex), [@masamunecode](https://x.com/masamunecode), [@0xCodder](https://x.com/0xCodder), [@semichenkko](https://x.com/semichenkko), [@zuvexxx](https://x.com/zuvexxx), [@exploraX_](https://x.com/exploraX_), [@Marlenuii](https://x.com/Marlenuii), [@Pulkit_Kudiwal](https://x.com/Pulkit_Kudiwal), [@leo114119](https://x.com/leo114119), [@shmopixbzn](https://x.com/shmopixbzn), [@0xbobaaa](https://x.com/0xbobaaa), [@JamesMalsawm](https://x.com/JamesMalsawm), [@realdrovex](https://x.com/realdrovex), [@AIMind_Ai](https://x.com/AIMind_Ai), [@andreysuperior](https://x.com/andreysuperior), [@nayuengin](https://x.com/nayuengin), [@AmirMushich](https://x.com/AmirMushich), [@jaimintf](https://x.com/jaimintf), [@snicklink](https://x.com/snicklink), [@EmperorYTA](https://x.com/EmperorYTA), [@DamianoNotes](https://x.com/DamianoNotes), [@Dupxyz](https://x.com/Dupxyz), [@cammakingminds](https://x.com/cammakingminds), [@claudeai](https://x.com/claudeai), [@CuiMao](https://x.com/CuiMao), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Leo_Elory](https://x.com/Leo_Elory), [@adilinthewild](https://x.com/adilinthewild), [@madmadhere](https://x.com/madmadhere), [@github](https://x.com/github), [@alexalbert__](https://x.com/alexalbert__), [@ezjones_here](https://news.ycombinator.com/user?id=ezjones_here), [@00_fff0](https://x.com/00_fff0), [@rotejin](https://x.com/rotejin), [@yeemio](https://x.com/yeemio), [@hakanorens](https://x.com/hakanorens), [@wilianzilv](https://x.com/wilianzilv), [@jl19831113](https://x.com/jl19831113), [@routeking_](https://x.com/routeking_), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@JoshKarasik](https://x.com/JoshKarasik), [@tanabe_fragm](https://x.com/tanabe_fragm), [@h_tambareni](https://x.com/h_tambareni), [@pa_pa_cat](https://x.com/pa_pa_cat), [@kimura_0314](https://x.com/kimura_0314), [@koyuri1900](https://x.com/koyuri1900), [@ftsyus](https://x.com/ftsyus), [@nonclerr](https://x.com/nonclerr), [@DanielZambrini](https://x.com/DanielZambrini), [@DaLucasGonzalez](https://x.com/DaLucasGonzalez), [@SudoGundem](https://x.com/SudoGundem), [@cosmoscharf](https://x.com/cosmoscharf), [@CoderRw11326](https://x.com/CoderRw11326), [@Solidlod](https://x.com/Solidlod), [@rutgermegahertz](https://x.com/rutgermegahertz), [@AllenSherrod](https://x.com/AllenSherrod), [@VizRecap](https://x.com/VizRecap), [@iqbalsurya_p](https://x.com/iqbalsurya_p), [@andreeliasdev](https://x.com/andreeliasdev), [@cesargdm](https://x.com/cesargdm), [@CipherJC](https://x.com/CipherJC), [@histaarmy](https://x.com/histaarmy), [@ZazaGDev](https://x.com/ZazaGDev), [@rohit3a](https://x.com/rohit3a), [@mkeremturhan](https://x.com/mkeremturhan), [@the_romaniuk](https://x.com/the_romaniuk), [@rockpoppocom](https://x.com/rockpoppocom), [@MrV_777](https://x.com/MrV_777), [@Sajin_Chandran2](https://x.com/Sajin_Chandran2), [@travelerkitty](https://x.com/travelerkitty), [@HomuHomu833](https://x.com/HomuHomu833), [@Jeremybtc](https://x.com/Jeremybtc), [@koneeek](https://x.com/koneeek), [@AravSrinivas](https://x.com/AravSrinivas), [@xcfg](https://x.com/xcfg), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@boilerplatedev](https://x.com/boilerplatedev), [@studio_yebisu](https://x.com/studio_yebisu), [@vfxproxima](https://x.com/vfxproxima), [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ), [@FilmJouno](https://x.com/FilmJouno), [@hasanimer](https://x.com/hasanimer), [@FahrettinAltay_](https://x.com/FahrettinAltay_), [@SujinBuilds](https://x.com/SujinBuilds), [@Haruk9an](https://x.com/Haruk9an), [@sobedominik](https://x.com/sobedominik), [@j_h_h_3](https://x.com/j_h_h_3), [@LexnLin](https://x.com/LexnLin), [@loktar00](https://x.com/loktar00), [@Octoberry](https://x.com/Octoberry), [@MrAndy](https://x.com/MrAndy), [@premwomp](https://x.com/premwomp), [@Ltlisgood](https://x.com/Ltlisgood), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@TokenGremlin](https://x.com/TokenGremlin), [@Rubzem](https://x.com/Rubzem), [@ItsMeTazzDev](https://x.com/ItsMeTazzDev), [@prasenx](https://x.com/prasenx), [@sankitdev](https://x.com/sankitdev), [@aniketjart](https://x.com/aniketjart), [@madeitallback](https://x.com/madeitallback), [@rohitgrowth](https://x.com/rohitgrowth), [@RoundtableSpace](https://x.com/RoundtableSpace), [@arshi_mohib](https://x.com/arshi_mohib), [@tonarino4chan](https://x.com/tonarino4chan), [@0xKapri](https://x.com/0xKapri), [@kurotoppo](https://x.com/kurotoppo), [@akiyoshisan](https://x.com/akiyoshisan), [@PUNPUNinuhime](https://x.com/PUNPUNinuhime), [@Flikore](https://x.com/Flikore), [@afonsoG77](https://x.com/afonsoG77), [@vibeeval](https://x.com/vibeeval), [@MemesVsMachine](https://x.com/MemesVsMachine), [@MaAyyoub](https://x.com/MaAyyoub), [@learningLaJapan](https://x.com/learningLaJapan), [@kiAI_stable](https://x.com/kiAI_stable), [@xIrissy](https://x.com/xIrissy), [@axultan](https://x.com/axultan), [@haskologlu](https://x.com/haskologlu), [@internetphysics](https://x.com/internetphysics), [@ozansihay](https://x.com/ozansihay), [@0xaditin](https://x.com/0xaditin), [@SzymonDziak](https://x.com/SzymonDziak), [@BillVikingPNW](https://x.com/BillVikingPNW), [@BttpTo90804](https://x.com/BttpTo90804), [@takataka322018](https://x.com/takataka322018), [@neco1751662](https://x.com/neco1751662), [@NymkinGame](https://x.com/NymkinGame), [@pokekuma2021256](https://x.com/pokekuma2021256), [@almimeister](https://x.com/almimeister), [@ericshayhoward](https://x.com/ericshayhoward), [@abderrahmen_g](https://x.com/abderrahmen_g), [@knbef_](https://x.com/knbef_), [@vaidikkv](https://x.com/vaidikkv), [@RobertJBye](https://x.com/RobertJBye), [@offsyntax](https://x.com/offsyntax), [@lanyihou](https://x.com/lanyihou), [@marceloeduardo](https://x.com/marceloeduardo), [@PSDWizzard](https://x.com/PSDWizzard), [@skunzu](https://x.com/skunzu), [@wilhelmsenchris](https://x.com/wilhelmsenchris), [@romulusxyz](https://x.com/romulusxyz), [@M__Houser](https://x.com/M__Houser), [@builditiwill](https://x.com/builditiwill), [@amaansyed27](https://x.com/amaansyed27), [@Dain0x](https://x.com/Dain0x), [@KKM279147382814](https://x.com/KKM279147382814), [@burakeatsreal](https://x.com/burakeatsreal), [@hridyaagrawal](https://x.com/hridyaagrawal), [@demonegoo](https://x.com/demonegoo), [@offxaii](https://x.com/offxaii), [@tangelov_1989](https://x.com/tangelov_1989), [@krea_ai](https://x.com/krea_ai), [@MeganTec](https://x.com/MeganTec), [@defisensei7](https://x.com/defisensei7), [@daniel_nguyenx](https://x.com/daniel_nguyenx), [@huyphamm85](https://x.com/huyphamm85), [@edsviewz](https://x.com/edsviewz), [@0xDragoonLab](https://x.com/0xDragoonLab), [@pooyan_btc](https://x.com/pooyan_btc), [@BrenBuilds](https://x.com/BrenBuilds), [@boxobuilds](https://x.com/boxobuilds), [@MikeVillari](https://x.com/MikeVillari), [@shawntenam](https://x.com/shawntenam), [@joeyrichxrds](https://x.com/joeyrichxrds), [@tuzuminami](https://x.com/tuzuminami), [@realmrolympian](https://x.com/realmrolympian), [@norah_ai406](https://x.com/norah_ai406), [@kaorika_orika](https://x.com/kaorika_orika), [@iliazolotukhin](https://x.com/iliazolotukhin), [@horimacher](https://x.com/horimacher), [@boo2ai](https://x.com/boo2ai), [@ai_fudosan_ai](https://x.com/ai_fudosan_ai), [@natsu_tech_mom](https://x.com/natsu_tech_mom), [@nonbiri_AI](https://x.com/nonbiri_AI), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@shota7180](https://x.com/shota7180), [@29meat_ai](https://x.com/29meat_ai), [@TheHolidayAi](https://x.com/TheHolidayAi), [@CuriousOne_01](https://x.com/CuriousOne_01), [@alexmichael](https://x.com/alexmichael), [@snJHYZ0N0STl823](https://x.com/snJHYZ0N0STl823), [@taiyop](https://x.com/taiyop), [@mirudakeai](https://x.com/mirudakeai), [@miniii_codes](https://x.com/miniii_codes), [@artistdaddy](https://x.com/artistdaddy), [@pradeepXkapoor](https://x.com/pradeepXkapoor), [@DRPC777](https://x.com/DRPC777), [@qavhel](https://x.com/qavhel), [@dawgoncoc](https://x.com/dawgoncoc), [@capitolinogames](https://x.com/capitolinogames), [@ARTiV3RSE](https://x.com/ARTiV3RSE), [@tr_shaimaa](https://x.com/tr_shaimaa), [@1024DevHub](https://x.com/1024DevHub), [@Keledan](https://x.com/Keledan), [@yu_hito_00](https://x.com/yu_hito_00), [@merryz_everyday](https://x.com/merryz_everyday), [@0xEronn](https://x.com/0xEronn), [@The_Guv](https://x.com/The_Guv), [@dhruvalgolakiya](https://x.com/dhruvalgolakiya), [@AyomipoOduntan](https://x.com/AyomipoOduntan), [@kazumarudrive](https://x.com/kazumarudrive), [@tcakroglu](https://x.com/tcakroglu), [@manxlab](https://x.com/manxlab), [@rewind02](https://x.com/rewind02), [@Dipper_pol](https://x.com/Dipper_pol), [@tessmoro](https://x.com/tessmoro), [@aytyen](https://x.com/aytyen), [@defimeron](https://x.com/defimeron), [@0X_Vetra](https://x.com/0X_Vetra), [@Runexbt](https://x.com/Runexbt), [@Zyphorrl](https://x.com/Zyphorrl), [@devaly3n](https://x.com/devaly3n), [@JustMicrock](https://x.com/JustMicrock), [@thehypedotnews](https://x.com/thehypedotnews), [@thewahkeen](https://x.com/thewahkeen), [@bozurik](https://x.com/bozurik), [@BuiltByMarKy](https://x.com/BuiltByMarKy), [@bossriceshark](https://x.com/bossriceshark), [@psnpotato](https://x.com/psnpotato), [@Jackson77li](https://x.com/Jackson77li), [@nobanashi2023](https://x.com/nobanashi2023), [@OrbitSpazzy](https://x.com/OrbitSpazzy), [@koher](https://x.com/koher), [@DanSanchez](https://x.com/DanSanchez), [@_iducanh](https://x.com/_iducanh), [@greenhill_pharm](https://x.com/greenhill_pharm), [@nathanvsn12](https://x.com/nathanvsn12), [@_pingcheng](https://x.com/_pingcheng), [@frog_tadano](https://x.com/frog_tadano), [@theoscompute](https://x.com/theoscompute), [@YoRuHub](https://x.com/YoRuHub), [@Cayden970207](https://x.com/Cayden970207), [@gin1910410](https://x.com/gin1910410), [@rafagandiab2b](https://x.com/rafagandiab2b), [@sibyog13](https://x.com/sibyog13), [@OmedVibeCodes](https://x.com/OmedVibeCodes), [@albertoomagno](https://x.com/albertoomagno), [@krishhgg](https://x.com/krishhgg), [@cuichunxue1984](https://x.com/cuichunxue1984), [@jhello26](https://x.com/jhello26), [@Kujar3](https://x.com/Kujar3), [@MangRBLX](https://x.com/MangRBLX), [@aihelper_1](https://x.com/aihelper_1), [@manimaniDay](https://x.com/manimaniDay), [@monocotyan](https://x.com/monocotyan), [@MoneyPlaneIdol](https://x.com/MoneyPlaneIdol), [@Tekgu92](https://x.com/Tekgu92), [@kitsutoma1345](https://x.com/kitsutoma1345), [@yzr_koba](https://x.com/yzr_koba), [@n_wunderlich_](https://x.com/n_wunderlich_), [@FarzyGee](https://x.com/FarzyGee), [@RealDistol](https://x.com/RealDistol), [@szounft](https://x.com/szounft), [@hewarsaber](https://x.com/hewarsaber), [@mr_igor_sanz](https://x.com/mr_igor_sanz), [@terhechte](https://x.com/terhechte), [@dhaniyaluu](https://x.com/dhaniyaluu), [@DhruvvSaroha](https://x.com/DhruvvSaroha), [@chafsnaceri](https://x.com/chafsnaceri), [@augiebarr](https://x.com/augiebarr), [@insidethekumo](https://x.com/insidethekumo), [@holyliquidd](https://x.com/holyliquidd), [@psymike12](https://x.com/psymike12), [@primalpaul](https://x.com/primalpaul), [@Tim_LB](https://x.com/Tim_LB), [@HosamAPK](https://x.com/HosamAPK), [@mindblown_ai](https://x.com/mindblown_ai), [@mkrupinski](https://x.com/mkrupinski), [@iamfounder_](https://x.com/iamfounder_), [@flxrnc](https://x.com/flxrnc), [@_justanengineer](https://x.com/_justanengineer), [@bigbroGPT](https://x.com/bigbroGPT), [@Turner_exe](https://x.com/Turner_exe), [@cristicrtu](https://x.com/cristicrtu), [@bladevsworld](https://x.com/bladevsworld), [@BeardyBrandon](https://x.com/BeardyBrandon), [@iantic3d](https://x.com/iantic3d), [@NiphermeDave](https://x.com/NiphermeDave), [@KanaWorks_AI](https://x.com/KanaWorks_AI), [@JohnKlerAI](https://x.com/JohnKlerAI), [@livelaughgreg](https://x.com/livelaughgreg), [@AIPRE_GALLOP](https://x.com/AIPRE_GALLOP), [@AnAIRenaissance](https://x.com/AnAIRenaissance), [@niramayo2096](https://x.com/niramayo2096), [@christoph_roh](https://x.com/christoph_roh), [@azakhary](https://x.com/azakhary), [@Diesol](https://x.com/Diesol), [@thesekinah](https://x.com/thesekinah), [@EnvolDev](https://x.com/EnvolDev), [@aadrivv_](https://x.com/aadrivv_), [@ksy8624](https://x.com/ksy8624), [@Thorn_luxury](https://x.com/Thorn_luxury), [@tj3CaLeQ0IUxlhx](https://x.com/tj3CaLeQ0IUxlhx), [@futatabi_rojode](https://x.com/futatabi_rojode), [@barisgcynr](https://x.com/barisgcynr), [@ArenaSiegeGame](https://x.com/ArenaSiegeGame), [@MaxCasu](https://x.com/MaxCasu), [@miyayu_jp](https://x.com/miyayu_jp), [@imjustnewatai](https://x.com/imjustnewatai), [@loshmi](https://x.com/loshmi), [@Lionieio](https://x.com/Lionieio), [@learnbyIsmail](https://x.com/learnbyIsmail), [@ElevenCreative](https://x.com/ElevenCreative), [@lumpusai](https://x.com/lumpusai), [@AIPlayerDayu](https://x.com/AIPlayerDayu), [@AshizawaKamome](https://x.com/AshizawaKamome), [@synergyproduct5](https://x.com/synergyproduct5), [@Aventurinedre_m](https://x.com/Aventurinedre_m), [@Lourdy_PIERRE](https://x.com/Lourdy_PIERRE), [@_Tony_TT_](https://x.com/_Tony_TT_), [@Tito_Kiragu](https://x.com/Tito_Kiragu), [@michail_bul](https://x.com/michail_bul), [@lima9910](https://x.com/lima9910), [@Oasiszn](https://x.com/Oasiszn), [@agentgid](https://x.com/agentgid), [@capajj](https://x.com/capajj), [@nevesbdev](https://x.com/nevesbdev), [@Brandondoyle](https://x.com/Brandondoyle), [@SnooptyX](https://x.com/SnooptyX), [@charliejhills](https://x.com/charliejhills), [@9nty_official](https://x.com/9nty_official), [@buildwithmikee](https://x.com/buildwithmikee), [@kachersoft](https://x.com/kachersoft), [@theLazyLuigi](https://x.com/theLazyLuigi), [@babo_dark](https://x.com/babo_dark), [@BigAL1486](https://x.com/BigAL1486), [@adam_rosler](https://x.com/adam_rosler), [@0xKense1](https://x.com/0xKense1), [@ForkedPush](https://x.com/ForkedPush), [@DeepAI](https://x.com/DeepAI), [@42Ohms](https://x.com/42Ohms), [@BenjaminDEKR](https://x.com/BenjaminDEKR), [@titepommee](https://x.com/titepommee), [@jeffbruchado](https://x.com/jeffbruchado), [@ratelimited_](https://x.com/ratelimited_), [@DevoidSloth](https://x.com/DevoidSloth), [@BackshotsFGC](https://x.com/BackshotsFGC), [@maymunakli](https://x.com/maymunakli), [@NGBxShpend](https://x.com/NGBxShpend), [@bijanbowen](https://x.com/bijanbowen), [@UBTaylor](https://x.com/UBTaylor), [@0xVitalya](https://x.com/0xVitalya), [@10thusername](https://x.com/10thusername), [@jensmansfeld](https://x.com/jensmansfeld), [@blakthor0](https://x.com/blakthor0), [@AyontMe](https://x.com/AyontMe), [@dresnite](https://x.com/dresnite), [@hazem_ozmen](https://x.com/hazem_ozmen), [@Shuo_C](https://x.com/Shuo_C), [@suriadesign](https://x.com/suriadesign), [@acevail_](https://x.com/acevail_), [@wisefool](https://x.com/wisefool), [@hammertime_one](https://x.com/hammertime_one), [@C_Revul](https://x.com/C_Revul), [@constechDev](https://x.com/constechDev), [@cufaloza](https://x.com/cufaloza), [@HaloEsports](https://x.com/HaloEsports), [@MengTo](https://x.com/MengTo), [@minzutv](https://x.com/minzutv), [@dhinckley](https://x.com/dhinckley), [@freaktopusWho](https://x.com/freaktopusWho), [@dharmautomo](https://x.com/dharmautomo), [@robertocamber2](https://x.com/robertocamber2), [@Untethered_X](https://x.com/Untethered_X), [@Tattsu_0722](https://x.com/Tattsu_0722), [@Robin_QQQ](https://x.com/Robin_QQQ), [@EmrecanGulay](https://x.com/EmrecanGulay), [@bigironchris](https://x.com/bigironchris), [@numankarakas_](https://x.com/numankarakas_), [@uthgames](https://x.com/uthgames), [@Nightowl_Vt](https://x.com/Nightowl_Vt), [@volkopat2](https://news.ycombinator.com/user?id=volkopat2), [@tc_lnx](https://x.com/tc_lnx), [@saro_vivek](https://x.com/saro_vivek), [@0xvosss](https://x.com/0xvosss)
 
 若需更正出處或要求移除，請開啟 Issue。
 
