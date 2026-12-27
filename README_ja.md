@@ -28,7 +28,7 @@
 
 ## 🍌 はじめに
 
-Claude Opus 5.6 の作例を 396 件紹介。動画・アニメ 175 件、ゲームのデモ 164 件、以前に掲載した 3D シーン・シミュレーション 57 件を収録。
+Claude Opus 5.6 の作例 517 件を掲載。映像・アニメ 232 本、ゲームのデモ 228 本と、これまでに掲載した 3D シーン・シミュレーション 57 件を収録しています。
 
 [動画とアニメーション](#video-and-animation) · [ゲームと試作版](#3d-games) · [3Dシーンとシミュレーション](#3d-scenes-and-simulations)
 
@@ -38,145 +38,137 @@ Claude Opus 5.6 の作例を 396 件紹介。動画・アニメ 175 件、ゲー
 
 **新着**
 
-[ボールをよける10本のピン](prompts/ja/dodging-bowling-pins.md) · [自転車でマンチェスターを走る](prompts/ja/ride-manchester.md) · [巨大なワタリガラスとボール遊び](prompts/ja/raven-ball-companion.md)
+[NYC Overworld の地下鉄に乗る](prompts/ja/nyc-overworld.md) · [切り紙の神楽](prompts/ja/paper-kagura.md) · [バイキングとクラーケンの対決](prompts/ja/last-longship.md)
 
 <details>
-<summary>新着 129 件をすべて見る</summary>
+<summary>新着 121 件をすべて見る</summary>
 
 **🎮 ゲームと試作版** · 64
 
-- [ドラゴンブリッジを飛び抜ける](prompts/ja/dragon-bridge-drone.md)
-- [水辺の初ドライブ](prompts/ja/street-drive-first-pass.md)
-- [4日かけて調整した鎧の戦士](prompts/ja/armor-boss-iterations.md)
-- [Mineshop の街で魔法を放つ](prompts/ja/mineshop-godot.md)
-- [一人称シューティングの5ステージ](prompts/ja/five-stage-fps.md)
-- [運転席から見る Dune Race](prompts/ja/dune-race-cockpit.md)
-- [Roblox の発光エフェクト](prompts/ja/roblox-violet-glow.md)
-- [トカゲの古い皮をむく](prompts/ja/lizard-skin-game.md)
-- [Torka Rasante でサーキットを一周](prompts/ja/torka-rasante-track.md)
-- [Wickhollow で守り手を選ぶ](prompts/ja/wickhollow-keepers.md)
-- [おでん鍋で相撲](prompts/ja/oden-sumo.md)
-- [北斎の大波に二度乗る](prompts/ja/great-wave-surf-test.md)
-- [部品を一つずつ取り付けて機械を作る](prompts/ja/custom-mech-builder.md)
-- [ドット絵の港で待ち合わせ](prompts/ja/pixel-harbour-social.md)
-- [シルエットの森を抜けて](prompts/ja/forest-side-scroll.md)
-- [巨大なワタリガラスとボール遊び](prompts/ja/raven-ball-companion.md)
-- [コルドバを駆け抜ける](prompts/ja/cordoba-free-ride.md)
-- [Galsen Run で海沿いを疾走](prompts/ja/galsen-run.md)
-- [砂ぼこりの闘技場で放つ魔法](prompts/ja/dust-arena-spells.md)
-- [ワイパーひと振りで世界が変わる Wiperdrive](prompts/ja/wiperdrive-swipe.md)
-- [Laurea の接近戦](prompts/ja/laurea-combat.md)
-- [Initial Midnight で峠を走る](prompts/ja/initial-midnight-drive.md)
-- [Long Curve King のカーブシュート](prompts/ja/long-curve-king.md)
-- [シェフとピックルボール](prompts/ja/kitchen-kings-pickleball.md)
-- [ギルドホールでキャラクターをテスト](prompts/ja/guild-hall-character.md)
-- [月の砂を走る探査車](prompts/ja/roblox-moon-rover.md)
-- [Astra とチェスで対局](prompts/ja/chess-opus-astra.md)
-- [数枚の写真から生まれた猫ゲーム](prompts/ja/cat-photo-game.md)
-- [戦場にピザを届ける](prompts/ja/pizza-battle-delivery.md)
-- [怪物が来る前にピザの具を答えよう](prompts/ja/quiz-monster-attack.md)
-- [トラックを運転しながら運送会社を経営](prompts/ja/truck-company-sim.md)
-- [コンクリート柱の間を飛ぶドローン](prompts/ja/drone-pillar-flight.md)
-- [ホテルからのぞく水中](prompts/ja/submerged-hotel-game.md)
-- [空飛ぶ車でリングをくぐるレース](prompts/ja/flying-car-rings.md)
-- [大気圏から環のある惑星へ](prompts/ja/space-game-systems.md)
-- [島々の上を飛ぶアーケードゲーム](prompts/ja/island-air-arcade.md)
-- [Cart Chaos でカート選び](prompts/ja/roblox-cart-chaos.md)
-- [スローで見せるとどめの一撃](prompts/ja/weapon-finishers.md)
-- [砂嵐の中の車両戦](prompts/ja/desert-car-combat.md)
-- [本物の小物に囲まれた卓上ゲーム](prompts/ja/tabletop-ar-game.md)
-- [自転車でマンチェスターを走る](prompts/ja/ride-manchester.md)
-- [全速で駆ける Skybreak](prompts/ja/skybreak-racing.md)
-- [ハイデラバードをドライブ](prompts/ja/hyderabad-driving.md)
-- [滝のそばの山道をバイクで走る](prompts/ja/waterfall-motorbike.md)
-- [闘技場に広がる稲妻](prompts/ja/arena-lightning.md)
-- [香水の瓶詰めから開店まで](prompts/ja/perfume-factory-tycoon.md)
-- [車輪で巡るデューク大学](prompts/ja/duke-campus-ride.md)
-- [LULL の暗闇を探る](prompts/ja/lull-horror-puzzle.md)
-- [ぬれた街をバイクで走る](prompts/ja/neon-motorcycle.md)
-- [Frost Brawl で相手を凍らせる](prompts/ja/frost-brawl.md)
-- [一人称視点でダブリンを走る](prompts/ja/dead-eire.md)
-- [Veyr の納骨堂での乱戦](prompts/ja/ossuary-of-veyr.md)
-- [崖沿いを走る自転車](prompts/ja/nonrox-bike.md)
-- [Mud Wheels のオフロード走行](prompts/ja/mud-wheels.md)
-- [夕暮れのアーケード対戦](prompts/ja/arcade-four-fighters.md)
-- [車の流れを飛び越えて走る](prompts/ja/rooftop-night-game.md)
-- [床が溶岩に変わる](prompts/ja/floor-lava-browser.md)
-- [マリン・ドライブからムンナールへ](prompts/ja/india-free-drive.md)
-- [庭の小道を走る小さな車](prompts/ja/tiny-cart-quest.md)
-- [ブラウザで対決する Quench](prompts/ja/quench-fighter.md)
-- [森の中の懐中電灯](prompts/ja/night-camera-game.md)
-- [ネオン街の上空を走るレース](prompts/ja/neon-sky-course.md)
-- [VRで冬の雪合戦](prompts/ja/snowball-split-screen.md)
-- [雪の尾根を巡回する](prompts/ja/snow-ridge-patrol.md)
+- [暗証番号で次の部屋へ](prompts/ja/keypad-prototype.md)
+- [餃子と中華鍋の対決](prompts/ja/dumpling-versus-wok.md)
+- [闘技場に入る魔法使い](prompts/ja/wizard-arena-rpg.md)
+- [雲の上の空中戦](prompts/ja/cloud-dogfight.md)
+- [画面を埋め尽くす戦い](prompts/ja/crowded-battle-rpg.md)
+- [Timberline で野生動物を追う](prompts/ja/timberline-hunt.md)
+- [リマのミラフローレスをドライブ](prompts/ja/garua-lima.md)
+- [スコープ越しの砂漠の車列](prompts/ja/desert-convoy.md)
+- [マンハッタンの車の流れを眼下に](prompts/ja/above-manhattan.md)
+- [Gridiron Football League の攻撃](prompts/ja/gridiron-football-league.md)
+- [操縦席から見る空中戦](prompts/ja/brrrrt-dogfight.md)
+- [Last Fathom の銃撃戦](prompts/ja/last-fathom.md)
+- [Extronus のボクセル世界を冒険](prompts/ja/extronus.md)
+- [VR で挑む夜の任務](prompts/ja/quest-night-mission.md)
+- [最後のおもちゃを追う父親たち](prompts/ja/last-toy-standing.md)
+- [同じ光を追う 2 匹の猫](prompts/ja/sleeping-owner.md)
+- [バイクが過ぎると消える東京の灯](prompts/ja/blackout-tokyo.md)
+- [Calamity に進軍する兵士たち](prompts/ja/calamity-mode.md)
+- [格闘ゲームのタイミング調整](prompts/ja/fighting-game-timing.md)
+- [滑走路を離れるジェット機](prompts/ja/jet-runway.md)
+- [Swamp Dock のカートレース](prompts/ja/swamp-dock.md)
+- [Rivals Rise のチーム編成](prompts/ja/rivals-rise.md)
+- [車の波を縫う高速道路レース](prompts/ja/godot-highway-cruise.md)
+- [テルアビブの空を飛ぶロードスター](prompts/ja/tel-aviv-roadster.md)
+- [バイキングとクラーケンの対決](prompts/ja/last-longship.md)
+- [帰還するロケットを受け止める](prompts/ja/rocket-catch.md)
+- [下草に潜む恐竜](prompts/ja/dino-forest.md)
+- [わずかな燃料で月面へ](prompts/ja/lunar-dust.md)
+- [暗い屋敷の探索](prompts/ja/hollow-manor.md)
+- [ボクセル世界のミニゲーム](prompts/ja/voxel-minigames.md)
+- [順番に動物を逃がそう](prompts/ja/open-the-barn.md)
+- [庭のような髪を刈る](prompts/ja/head-gardener.md)
+- [Groundswell で波を切る](prompts/ja/groundswell.md)
+- [Descenso のダウンヒル](prompts/ja/descenso.md)
+- [Surprise Island で家づくり](prompts/ja/surprise-island.md)
+- [Arborcane の癒やし手の旅](prompts/ja/arborcane.md)
+- [ローソク足の生き物に乗る](prompts/ja/volatility-rider.md)
+- [押し寄せる小惑星をかわせ](prompts/ja/asteroid-orbit.md)
+- [街の地図に光の軌跡を描く](prompts/ja/traza.md)
+- [端末のコマンドが戦闘技に](prompts/ja/kurogane.md)
+- [世界の終わり方を試す](prompts/ja/pre-alpha-world.md)
+- [家族で作る協力型アーケードゲーム](prompts/ja/cooperative-arcade.md)
+- [Clanker Wars の戦術を競う艦隊戦](prompts/ja/clanker-wars.md)
+- [忍者が飛ぶ百ます計算](prompts/ja/ninja-arithmetic.md)
+- [遺跡でターン制の冒険](prompts/ja/turn-based-ruins.md)
+- [煙の筋の間をウイングスーツで飛ぶ](prompts/ja/wingsuit-smoke.md)
+- [ブロックに砕けるキャラクター](prompts/ja/blocks-in-motion.md)
+- [パンダが巡る Round Gardens](prompts/ja/panda-gardens.md)
+- [ポカラ上空をパラグライダーで](prompts/ja/pokhara.md)
+- [寺の中庭で決闘](prompts/ja/bara-versus-tirta.md)
+- [恐竜との遭遇を生き延びる](prompts/ja/laramidia.md)
+- [戦闘マシンになった筆](prompts/ja/four-treasures.md)
+- [小さな勇者と蛾の王](prompts/ja/wick-moth-king.md)
+- [リビングを横切るヘビ](prompts/ja/house-python.md)
+- [吹き飛ばされる小さな生き物](prompts/ja/thumpkin.md)
+- [動き出すダンジョン探索](prompts/ja/necromancer-roguelike.md)
+- [体の中がゲームのマップに](prompts/ja/microbe-map.md)
+- [マルチプレイ用ロビーの変更前と変更後](prompts/ja/casino-before-after.md)
+- [Starfall Woods の初期版を歩く](prompts/ja/starfall-woods.md)
+- [NYC Overworld の地下鉄に乗る](prompts/ja/nyc-overworld.md)
+- [Spellscape で太陽と戦う](prompts/ja/spellscape.md)
+- [灰色のモデルから戦闘へ](prompts/ja/metahuman-gameplay.md)
+- [サンフランシスコの坂をスケートボードで](prompts/ja/downhill-sf.md)
+- [眠れる竜の宝を盗む](prompts/ja/sleeping-dragon.md)
 
-**🎬 動画とアニメーション** · 65
+**🎬 動画とアニメーション** · 57
 
-- [新雪を滑る8秒間](prompts/ja/powder-skier-code.md)
-- [砕ける波の二つの表情](prompts/ja/clay-breakers.md)
-- [コードで描く恋物語](prompts/ja/coded-romance.md)
-- [真顔で踊るミュージックビデオ](prompts/ja/dance-mv-kling.md)
-- [スケッチをつないで作るミュージックビデオ](prompts/ja/line-art-music-cut.md)
-- [ジンジャーブレッドマンが Cookie の許可を求める](prompts/ja/gingerbread-choice.md)
-- [植物がテーマのステージ予告](prompts/ja/plant-stage-trailer.md)
-- [一滴の墨から生まれる山々](prompts/ja/ink-mountains-film.md)
-- [Blender でカメラの動きをリハーサル](prompts/ja/blender-camera-rehearsal.md)
-- [フォルダーの素材で作る屋内遊び場の紹介動画](prompts/ja/venue-reel-edit.md)
-- [特異点へ走る一本の線](prompts/ja/line-to-singularity.md)
-- [拍を刻む市松模様](prompts/ja/checkerboard-sync.md)
-- [商品写真1枚から作る10秒のCM](prompts/ja/can-commercial.md)
-- [街に明かりを取り戻す泥棒](prompts/ja/night-thief-film.md)
-- [開発中のゲームの初予告](prompts/ja/indie-demo-cut.md)
-- [手持ちの映像を予告編に再編集](prompts/ja/footage-to-trailer.md)
-- [10分のアニメに登場するペンギン](prompts/ja/penguin-anime.md)
-- [アニメで描くナポレオンの伝記](prompts/ja/napoleon-animated-biography.md)
-- [自転車に乗る2羽のペリカン](prompts/ja/pelican-cycle-test.md)
-- [50秒のSFホラー](prompts/ja/ice-horror-film.md)
-- [花の下で春のおやつ](prompts/ja/spring-sweets-animation.md)
-- [アップで見るあいさつ](prompts/ja/shrine-avatar-gestures.md)
-- [C1のトンネルを抜けて](prompts/ja/c1-tunnel-sequence.md)
-- [トゲとトゲの間を行く小動物](prompts/ja/spines-and-spikes.md)
-- [火花を浴びる香水瓶](prompts/ja/fragrance-particles.md)
-- [甲板から深海へ](prompts/ja/storm-at-sea.md)
-- [Python で描いた2分間のアニメ](prompts/ja/python-animated-short.md)
-- [サンタがけんかを売る相手](prompts/ja/santa-showdown.md)
-- [千の墓の騎士](prompts/ja/knight-of-graves.md)
-- [枝先の明かり](prompts/ja/tree-lights-film.md)
-- [身をかがめて繰り出す一太刀](prompts/ja/sword-pose-study.md)
-- [1年分のアニメを1本に](prompts/ja/year-in-clips.md)
-- [駆け込みの買い物](prompts/ja/last-minute-shopping.md)
-- [同じモーショングラフィックスを二通りに演出](prompts/ja/arabic-motion-comparison.md)
-- [ペリカンと爆竹](prompts/ja/pelican-firecracker.md)
-- [夜の海岸道路](prompts/ja/coast-to-neon.md)
-- [ボールをよける10本のピン](prompts/ja/dodging-bowling-pins.md)
-- [閃光の先に見える木星](prompts/ja/code-cosmos-film.md)
-- [肘と小指](prompts/ja/elbow-nerve-animation.md)
-- [最後のたいまつ](prompts/ja/last-torch-short.md)
-- [翼を持つ生き物の歩き方を試す](prompts/ja/winged-creature-motion.md)
-- [雪煙の中の2台](prompts/ja/snow-track-sequence.md)
-- [縦型ショートの最終チェック](prompts/ja/short-video-finishing.md)
-- [鉛筆画から空を飛ぶジェット機へ](prompts/ja/kaan-animation.md)
-- [光の回廊を抜けて](prompts/ja/halls-of-light.md)
-- [雪の中を走る蒸気機関車](prompts/ja/steam-train-night.md)
-- [七つの世界を落ち続ける](prompts/ja/seven-world-fall.md)
-- [雨の夜更けの電話](prompts/ja/anime-neighbour.md)
-- [満月を背にした人影](prompts/ja/moonlit-anime.md)
-- [かえったばかりの恐竜の目線](prompts/ja/hatchling-pov.md)
-- [槍の描く弧を追う](prompts/ja/spear-combination.md)
-- [一つの投げ受け動作を3人のキャラクターに](prompts/ja/trick-motion-rig.md)
-- [おもちゃの車に宿る幼い日の記憶](prompts/ja/childhood-memory-film.md)
-- [飛び石の傷から車がさびる仕組み](prompts/ja/stone-chip-rust.md)
-- [エレベーターの前で立ち往生するロボット](prompts/ja/robots-at-lift.md)
-- [タイムラインでひもとくワンカット](prompts/ja/effects-edit-timeline.md)
-- [四つのバージョンで見るクリスマスの追走劇](prompts/ja/four-holiday-renders.md)
-- [カット割りからアニメ編集まで](prompts/ja/anime-shot-planning.md)
-- [操縦席から見る低空飛行](prompts/ja/cockpit-valley-flight.md)
-- [タルトに重なるクリーム](prompts/ja/dessert-ad.md)
-- [世界が変わっても画面に残る手](prompts/ja/handheld-scene-test.md)
-- [バリ島のサングラス](prompts/ja/monkey-camera-bali.md)
-- [Roblox で弾けるネオン](prompts/ja/neon-roblox-effects.md)
-- [入れ子の世界を引きで見せる](prompts/ja/nested-zoom-film.md)
-- [『モンゴルの人々の秘話』予告編](prompts/ja/mongol-story-trailer.md)
+- [1793 年のトゥーロン攻囲戦](prompts/ja/toulon-under-fire.md)
+- [吹雪の中の呪われた浪人](prompts/ja/cursed-ronin.md)
+- [切り紙の神楽](prompts/ja/paper-kagura.md)
+- [燃える橋の上の決闘](prompts/ja/bridge-of-flames.md)
+- [アニメでたどるニュートンの生涯](prompts/ja/newton-in-animation.md)
+- [宇宙的恐怖への航海](prompts/ja/sea-of-cthulhu.md)
+- [虚空を切り裂く刃](prompts/ja/crimson-slash.md)
+- [暗い広間の人影](prompts/ja/hall-of-shadows.md)
+- [絵画の中の手をたどる](prompts/ja/paintings-in-motion.md)
+- [有馬記念のコーナー](prompts/ja/arima-running-test.md)
+- [膝が逆に曲がる泥棒](prompts/ja/burglar-knee-bug.md)
+- [100 年後の東京の断面](prompts/ja/future-tokyo-tower.md)
+- [ロケットエンジンの断面](prompts/ja/rocket-engine-cutaway.md)
+- [馬の歩き方が変わるとき](prompts/ja/horse-gait-study.md)
+- [Asylum Zero の廊下](prompts/ja/asylum-zero.md)
+- [Monica の短い紹介映像](prompts/ja/monica-product-spot.md)
+- [3 モデルで比べる馬の歩き方](prompts/ja/horse-animation-three-models.md)
+- [燃える空の下のふたり](prompts/ja/fire-and-silhouettes.md)
+- [夜の列車脱線事故](prompts/ja/derailment-at-night.md)
+- [巨大なチェスの駒に囲まれる夢](prompts/ja/chessboard-dream.md)
+- [暗い通りを走る赤い光](prompts/ja/red-streak-anime.md)
+- [暗闇で動き出す写真](prompts/ja/photo-in-the-dark.md)
+- [画面を飛び回る文字](prompts/ja/doom-lettering.md)
+- [照明に浮かぶレース](prompts/ja/formula-one-rain.md)
+- [青い舞台のダンス](prompts/ja/dance-over-water.md)
+- [戦時下の欧州を動く地図で](prompts/ja/great-war-map.md)
+- [光の粒でできたダンサー](prompts/ja/figure-of-light.md)
+- [車輪が花に変わる](prompts/ja/la-ronde-match-cuts.md)
+- [金属の鳥が目を開く](prompts/ja/simurg-flight.md)
+- [逆に曲がる腕](prompts/ja/bent-arm-render.md)
+- [闇に消えるカートゥーン](prompts/ja/stoppino.md)
+- [平成初期の CG をたどる](prompts/ja/early-heisei-cg.md)
+- [ポンペイ最後の日](prompts/ja/last-day-of-pompeii.md)
+- [カウンターが刻む一生](prompts/ja/sixty-five-years.md)
+- [サンタの工房へ](prompts/ja/north-pole-logistics.md)
+- [アニメで見るクラウザーの生涯](prompts/ja/rescued-at-sea.md)
+- [戦闘アニメをつなぐ編集](prompts/ja/anime-fight-edit.md)
+- [表情をコマごとに演出](prompts/ja/facial-expression-rig.md)
+- [吹雪の中のペンギン](prompts/ja/penguin-storm.md)
+- [コードでつづる願い](prompts/ja/code-only-wish.md)
+- [カメラに気づく少女](prompts/ja/reading-break.md)
+- [氷の下へ潜る](prompts/ja/below-the-ice.md)
+- [クラリネットの口げんか](prompts/ja/clarinet-argument.md)
+- [問いかけから生まれた映像](prompts/ja/depths-of-thought.md)
+- [岸に上がる黄色い小人](prompts/ja/gnormies-booty.md)
+- [操縦席の宇宙飛行士](prompts/ja/astronaut-console.md)
+- [質感が変わる文字](prompts/ja/living-materials.md)
+- [Blender で決める中庭の構図](prompts/ja/planning-animated-locations.md)
+- [ハンブルク港から鉄道模型の世界へ](prompts/ja/hamburg-in-miniature.md)
+- [瞳から月へ](prompts/ja/eye-to-moon.md)
+- [ミツバチの飛行](prompts/ja/honeybee-flight.md)
+- [文字たちの新年会](prompts/ja/letters-after-dark.md)
+- [ボクセルゲームの予告編](prompts/ja/voxel-launch-film.md)
+- [踊りながら衣装替え](prompts/ja/parametric-stage-dancer.md)
+- [時間と重力を映像で読み解く](prompts/ja/time-and-gravity.md)
+- [四季を走る一本道](prompts/ja/four-seasons-drive.md)
+- [一輪車で近づく道化師](prompts/ja/jester-unicycle.md)
 
 </details>
 
@@ -194,7 +186,7 @@ Claude Opus 5.6 の作例を 396 件紹介。動画・アニメ 175 件、ゲー
 
 [Vesperwing](https://agentbattle.dev/data/matches/pinball-52b667/demo-b/index.html) · [@ZazaGDev](https://x.com/ZazaGDev/status/2135526745977627020) · [#145](#case-145)
 
-[Times Table](https://play-times-table.netlify.app/) · [@emollick](https://x.com/emollick/status/2135627936141115717) · プレイ中に年代やジャンルを切り替えると、ルールとグラフィックが変わります。このゲームは収録映像 396 本とは別枠です。
+[Times Table](https://play-times-table.netlify.app/) · [@emollick](https://x.com/emollick/status/2135627936141115717) · プレイ中に年代やジャンルを切り替えると、ルールとグラフィックが変わります。このゲームは収録映像 517 本とは別枠です。
 
 [Second Reef](https://secondreef.surf) · [@sobedominik](https://x.com/sobedominik/status/2135809222478909569) · [#172](#case-172)
 
@@ -260,10 +252,65 @@ Claude Opus 5.6 の作例を 396 件紹介。動画・アニメ 175 件、ゲー
 
 [The Floor Is Lava](https://flxrnc.github.io/the-floor-is-lava/) · [@flxrnc](https://x.com/flxrnc/status/2136537555688464584) · [#389](#case-389)
 
+[Super Bao](https://baobash.com/games/super-bao?from=x-superbao) · [@buildwithmikee](https://x.com/buildwithmikee/status/2136996919990002029) · [#455](#case-455)
+
+[Sandur](https://lazyluigi.github.io/sandur/) · [@theLazyLuigi](https://x.com/theLazyLuigi/status/2136993190041546880) · [#457](#case-457)
+
+[GFL: Gridiron Football League](https://tesana.com/game/gfl-gridiron-football-league) · [@M__Houser](https://x.com/M__Houser/status/2136977003224211540) · [#463](#case-463)
+
+[Brrrrt Dogfight](https://forkedpush.itch.io/brrrrt-dogfight) · [@ForkedPush](https://x.com/ForkedPush/status/2136947670908563850) · [#464](#case-464)
+
+[Extronus](https://extronus.com/) · [@42Ohms](https://x.com/42Ohms/status/2136993557454221615) · [#466](#case-466)
+
+[Last Toy Standing](https://madebysourasith-sudo.github.io/last-toy-standing-game/) · [@titepommee](https://x.com/titepommee/status/2136982415771902222) · [#468](#case-468)
+
+[Calamity](https://vrep.org/) · [@DevoidSloth](https://x.com/DevoidSloth/status/2136971837712240820) · [#471](#case-471)
+
+[The Last Longship](https://claude.ai/artifact/1PFDxfcQBM1WaTufMzkSdH) · [@0xVitalya](https://x.com/0xVitalya/status/2136940320801648714) · [#478](#case-478)
+
+[Open the Barn](https://barn-prototype.pages.dev/?lang=en) · [@hazem_ozmen](https://x.com/hazem_ozmen/status/2136895525115122070) · [#484](#case-484)
+
+[Head Gardener](https://claude.ai/artifact/M9JeWw197wXjLeLxGgTv1T) · [@pradeepXkapoor](https://x.com/pradeepXkapoor/status/2136890886953042149) · [#485](#case-485)
+
+[Groundswell](https://groundswell.tinycode.ai/) · [@Shuo_C](https://x.com/Shuo_C/status/2136889288747037171) · [#486](#case-486)
+
+[Surprise Island](https://island.greimel.me/) · [@acevail_](https://x.com/acevail_/status/2136881061242318966) · [#488](#case-488)
+
+[Arborcane](https://www.trae.com/arborcane) · [@wisefool](https://x.com/wisefool/status/2136879919850287607) · [#489](#case-489)
+
+[Ride the Volatility](https://claude.ai/artifact/HmbrPSD7HwGNbhUMurKttV) · [@hammertime_one](https://x.com/hammertime_one/status/2136876195174072377) · [#490](#case-490)
+
+[Traza](https://revul.es/traza/) · [@C_Revul](https://x.com/C_Revul/status/2136870410922930212) · [#492](#case-492)
+
+[Kurogane](https://kurogane.constech.dev/play/start/) · [@constechDev](https://x.com/constechDev/status/2136985925544751492) · [#493](#case-493)
+
+[百忍組手](https://apps.junno.dev/x/hyakunin/) · [@frog_tadano](https://x.com/frog_tadano/status/2136960452840268223) · [#497](#case-497)
+
+[Panda and the Round Gardens](https://panda.worldphysics101.com/) · [@dhinckley](https://x.com/dhinckley/status/2136864345867042918) · [#501](#case-501)
+
+[Pokhara](https://play-pokhara.vercel.app/) · [@freaktopusWho](https://x.com/freaktopusWho/status/2136863230647763273) · [#502](#case-502)
+
+[Bara vs Tirta](https://bara-vs-tirta.vercel.app/) · [@dharmautomo](https://x.com/dharmautomo/status/2136849966509506892) · [#503](#case-503)
+
+[Laramidia](https://claude.ai/artifact/PANqaHbeQcaCQg4SJkSMSo) · [@robertocamber2](https://x.com/robertocamber2/status/2136849258229928244) · [#504](#case-504)
+
+[Four Treasures](https://degeninbtc.github.io/four-treasures/) · [@Untethered_X](https://x.com/Untethered_X/status/2136848189550694643) · [#505](#case-505)
+
+[Wick and the Moth King](https://wick-trial.tatsunoritojo.com/?lang=en) · [@Tattsu_0722](https://x.com/Tattsu_0722/status/2136846496226316377) · [#506](#case-506)
+
+[NYC Overworld](https://nycoverworld.volkopat.me/) · [@volkopat2](https://news.ycombinator.com/item?id=51065080) · [#513](#case-513)
+
+[Downhill SF](https://downhill-sf.pages.dev/) · [@higgsfield_ai](https://x.com/higgsfield_ai/status/2136478641848463818) · [#516](#case-516)
+
+[Escape-V](https://escape-v.com/play/claude-opus-5-6-claude-code-xhigh/) · [@cjonas](https://news.ycombinator.com/item?id=51067362) · モデル比較の Opus 5.6 版で、衛星の間を飛び回る配送船を操縦します。
+
+[Salt & Putter](https://claude.ai/artifact/ARjjdphuH2BdctmGFpJoSZ) · [@ariwilson](https://news.ycombinator.com/item?id=51063389) · Opus 5.6 版で、島を舞台にしたミニゴルフを 3 ホール楽しめます。
+
 <a id="news"></a>
 
 ## 📰 更新情報
 
+- **2026-12-27** · 映像・アニメを 57 本、ゲームのプレイ映像を 64 本追加。マンハッタンの地下鉄に乗ったり、切り紙を重ねた舞台で神楽の舞を眺めたりできます。
 - **2026-12-26** · 動画・アニメ 65 件とプレイ映像 64 件を追加。ボールをよける 10 本のピンを眺めたり、自転車でマンチェスターを走ったりできます。
 - **2026-12-25** · 動画・アニメ27本とゲームのプレイ映像43本を追加しました。ハチドリと一緒に熱帯雨林を飛んだり、格闘ゲームでパンチが当たらない理由を探ったりできます。
 - **2026-12-24** · 動画・アニメーション 16 本、ゲームのプレイ映像 28 本、作者が公開したプロンプト 5 件を追加しました。Times Table で遊んだり、Second Reef で波に乗ったりできます。
@@ -281,19 +328,341 @@ Claude Opus 5.6 の作例を 396 件紹介。動画・アニメ 175 件、ゲー
 - [クイックスタート](#quick-start)
 - [ブラウザで遊ぶ](#play)
 - [更新情報](#news)
-- [🎬 動画とアニメーション](#video-and-animation) (175)
-- [🎮 ゲームと試作版](#3d-games) (164)
+- [🎬 動画とアニメーション](#video-and-animation) (232)
+- [🎮 ゲームと試作版](#3d-games) (228)
 - [🧊 3Dシーンとシミュレーション](#3d-scenes-and-simulations) (57)
 - [関連資料](#related-repositories)
 - [謝辞](#acknowledge)
 
 タイトルと GIF からは EvoLink のモデルページが開きます。元の投稿と動画の全編は、各カードの詳細リンクからご覧ください。
 
+[mv-preview]: https://evolink.ai/claude-opus-5-6?utm_source=github&utm_medium=gallery&utm_campaign=awesome-opus-5-6-video-and-3d-games&utm_content=gallery_preview
+[mv-title]: https://evolink.ai/claude-opus-5-6?utm_source=github&utm_medium=gallery&utm_campaign=awesome-opus-5-6-video-and-3d-games&utm_content=gallery_title
+
 <a id="video-and-animation"></a>
 
 ## 🎬 動画とアニメーション
 
 <table>
+<tr>
+<td width="33%" valign="top"><a id="case-397"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/toulon-under-fire.gif?v=4301b65d0fa96d46" alt="1793 年のトゥーロン攻囲戦" width="100%">][mv-preview]<br>[<b>1793 年のトゥーロン攻囲戦</b>][mv-title]<br><sub><a href="https://x.com/iantic3d">@iantic3d</a> · <a href="prompts/ja/toulon-under-fire.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-398"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/cursed-ronin.gif?v=419dfa1713f018ae" alt="吹雪の中の呪われた浪人" width="100%">][mv-preview]<br>[<b>吹雪の中の呪われた浪人</b>][mv-title]<br><sub><a href="https://x.com/NiphermeDave">@NiphermeDave</a> · <a href="prompts/ja/cursed-ronin.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-399"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/paper-kagura.gif?v=865addececfa3d36" alt="切り紙の神楽" width="100%">][mv-preview]<br>[<b>切り紙の神楽</b>][mv-title]<br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/ja/paper-kagura.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-400"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/bridge-of-flames.gif?v=d016891120c2f603" alt="燃える橋の上の決闘" width="100%">][mv-preview]<br>[<b>燃える橋の上の決闘</b>][mv-title]<br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="prompts/ja/bridge-of-flames.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-401"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/newton-in-animation.gif?v=ab567b8c57e62ae3" alt="アニメでたどるニュートンの生涯" width="100%">][mv-preview]<br>[<b>アニメでたどるニュートンの生涯</b>][mv-title]<br><sub><a href="https://x.com/madmadhere">@madmadhere</a> · <a href="prompts/ja/newton-in-animation.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-402"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sea-of-cthulhu.gif?v=6b985aa542c836a4" alt="宇宙的恐怖への航海" width="100%">][mv-preview]<br>[<b>宇宙的恐怖への航海</b>][mv-title]<br><sub><a href="https://x.com/bozurik">@bozurik</a> · <a href="prompts/ja/sea-of-cthulhu.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-403"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/crimson-slash.gif?v=31b178b3e56f9106" alt="虚空を切り裂く刃" width="100%">][mv-preview]<br>[<b>虚空を切り裂く刃</b>][mv-title]<br><sub><a href="https://x.com/JohnKlerAI">@JohnKlerAI</a> · <a href="prompts/ja/crimson-slash.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-404"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/hall-of-shadows.gif?v=447b354b336eddea" alt="暗い広間の人影" width="100%">][mv-preview]<br>[<b>暗い広間の人影</b>][mv-title]<br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="prompts/ja/hall-of-shadows.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-405"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/paintings-in-motion.gif?v=0e020b598559d071" alt="絵画の中の手をたどる" width="100%">][mv-preview]<br>[<b>絵画の中の手をたどる</b>][mv-title]<br><sub><a href="https://x.com/livelaughgreg">@livelaughgreg</a> · <a href="prompts/ja/paintings-in-motion.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-406"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/arima-running-test.gif?v=1a8ca1111c8965a8" alt="有馬記念のコーナー" width="100%">][mv-preview]<br>[<b>有馬記念のコーナー</b>][mv-title]<br><sub><a href="https://x.com/AIPRE_GALLOP">@AIPRE_GALLOP</a> · <a href="prompts/ja/arima-running-test.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-407"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/burglar-knee-bug.gif?v=25ba2db403150121" alt="膝が逆に曲がる泥棒" width="100%">][mv-preview]<br>[<b>膝が逆に曲がる泥棒</b>][mv-title]<br><sub><a href="https://x.com/AnAIRenaissance">@AnAIRenaissance</a> · <a href="prompts/ja/burglar-knee-bug.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-408"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/future-tokyo-tower.gif?v=944c49028e6dadc8" alt="100 年後の東京の断面" width="100%">][mv-preview]<br>[<b>100 年後の東京の断面</b>][mv-title]<br><sub><a href="https://x.com/niramayo2096">@niramayo2096</a> · <a href="prompts/ja/future-tokyo-tower.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-409"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rocket-engine-cutaway.gif?v=f0fc6dbe9e212c36" alt="ロケットエンジンの断面" width="100%">][mv-preview]<br>[<b>ロケットエンジンの断面</b>][mv-title]<br><sub><a href="https://x.com/christoph_roh">@christoph_roh</a> · <a href="prompts/ja/rocket-engine-cutaway.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-410"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/horse-gait-study.gif?v=46f779cea4be8ad8" alt="馬の歩き方が変わるとき" width="100%">][mv-preview]<br>[<b>馬の歩き方が変わるとき</b>][mv-title]<br><sub><a href="https://x.com/azakhary">@azakhary</a> · <a href="prompts/ja/horse-gait-study.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-411"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/asylum-zero.gif?v=77c66d5758ceccdb" alt="Asylum Zero の廊下" width="100%">][mv-preview]<br>[<b>Asylum Zero の廊下</b>][mv-title]<br><sub><a href="https://x.com/Diesol">@Diesol</a> · <a href="prompts/ja/asylum-zero.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-412"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/monica-product-spot.gif?v=2bf103aae709dba4" alt="Monica の短い紹介映像" width="100%">][mv-preview]<br>[<b>Monica の短い紹介映像</b>][mv-title]<br><sub><a href="https://x.com/thesekinah">@thesekinah</a> · <a href="prompts/ja/monica-product-spot.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-413"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/horse-animation-three-models.gif?v=e0f6e26ab39d1dac" alt="3 モデルで比べる馬の歩き方" width="100%">][mv-preview]<br>[<b>3 モデルで比べる馬の歩き方</b>][mv-title]<br><sub><a href="https://x.com/EnvolDev">@EnvolDev</a> · <a href="prompts/ja/horse-animation-three-models.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-414"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/fire-and-silhouettes.gif?v=4e80af2ccf118088" alt="燃える空の下のふたり" width="100%">][mv-preview]<br>[<b>燃える空の下のふたり</b>][mv-title]<br><sub><a href="https://x.com/aytyen">@aytyen</a> · <a href="prompts/ja/fire-and-silhouettes.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-415"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/derailment-at-night.gif?v=adf1f1fad83a3fa6" alt="夜の列車脱線事故" width="100%">][mv-preview]<br>[<b>夜の列車脱線事故</b>][mv-title]<br><sub><a href="https://x.com/ARTiV3RSE">@ARTiV3RSE</a> · <a href="prompts/ja/derailment-at-night.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-416"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/chessboard-dream.gif?v=0a7d4f0efdddde52" alt="巨大なチェスの駒に囲まれる夢" width="100%">][mv-preview]<br>[<b>巨大なチェスの駒に囲まれる夢</b>][mv-title]<br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="prompts/ja/chessboard-dream.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-417"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/red-streak-anime.gif?v=e17df16cdd4ee76d" alt="暗い通りを走る赤い光" width="100%">][mv-preview]<br>[<b>暗い通りを走る赤い光</b>][mv-title]<br><sub><a href="https://x.com/szounft">@szounft</a> · <a href="prompts/ja/red-streak-anime.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-418"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/photo-in-the-dark.gif?v=87b450c5d55d3a16" alt="暗闇で動き出す写真" width="100%">][mv-preview]<br>[<b>暗闇で動き出す写真</b>][mv-title]<br><sub><a href="https://x.com/qavhel">@qavhel</a> · <a href="prompts/ja/photo-in-the-dark.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-419"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/doom-lettering.gif?v=286fd44cca5029f6" alt="画面を飛び回る文字" width="100%">][mv-preview]<br>[<b>画面を飛び回る文字</b>][mv-title]<br><sub><a href="https://x.com/aadrivv_">@aadrivv_</a> · <a href="prompts/ja/doom-lettering.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-420"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/formula-one-rain.gif?v=d1ef446dd2dfa797" alt="照明に浮かぶレース" width="100%">][mv-preview]<br>[<b>照明に浮かぶレース</b>][mv-title]<br><sub><a href="https://x.com/ksy8624">@ksy8624</a> · <a href="prompts/ja/formula-one-rain.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-421"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/dance-over-water.gif?v=5bc4b40230da1609" alt="青い舞台のダンス" width="100%">][mv-preview]<br>[<b>青い舞台のダンス</b>][mv-title]<br><sub><a href="https://x.com/Thorn_luxury">@Thorn_luxury</a> · <a href="prompts/ja/dance-over-water.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-422"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/great-war-map.gif?v=33acabaae77f6b57" alt="戦時下の欧州を動く地図で" width="100%">][mv-preview]<br>[<b>戦時下の欧州を動く地図で</b>][mv-title]<br><sub><a href="https://x.com/tj3CaLeQ0IUxlhx">@tj3CaLeQ0IUxlhx</a> · <a href="prompts/ja/great-war-map.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-423"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/figure-of-light.gif?v=1777db042a867a7e" alt="光の粒でできたダンサー" width="100%">][mv-preview]<br>[<b>光の粒でできたダンサー</b>][mv-title]<br><sub><a href="https://x.com/futatabi_rojode">@futatabi_rojode</a> · <a href="prompts/ja/figure-of-light.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-424"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/la-ronde-match-cuts.gif?v=aa890325f2de08d0" alt="車輪が花に変わる" width="100%">][mv-preview]<br>[<b>車輪が花に変わる</b>][mv-title]<br><sub><a href="https://x.com/yu_hito_00">@yu_hito_00</a> · <a href="prompts/ja/la-ronde-match-cuts.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-425"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/simurg-flight.gif?v=1c7c415c90d8a8b0" alt="金属の鳥が目を開く" width="100%">][mv-preview]<br>[<b>金属の鳥が目を開く</b>][mv-title]<br><sub><a href="https://x.com/barisgcynr">@barisgcynr</a> · <a href="prompts/ja/simurg-flight.md">事例を読む · プロンプト</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-426"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/bent-arm-render.gif?v=5e4ca0c62f0ff11c" alt="逆に曲がる腕" width="100%">][mv-preview]<br>[<b>逆に曲がる腕</b>][mv-title]<br><sub><a href="https://x.com/ArenaSiegeGame">@ArenaSiegeGame</a> · <a href="prompts/ja/bent-arm-render.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-427"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/stoppino.gif?v=79d1cfb756836e7a" alt="闇に消えるカートゥーン" width="100%">][mv-preview]<br>[<b>闇に消えるカートゥーン</b>][mv-title]<br><sub><a href="https://x.com/MaxCasu">@MaxCasu</a> · <a href="prompts/ja/stoppino.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-428"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/early-heisei-cg.gif?v=5c6c89d832a5ea54" alt="平成初期の CG をたどる" width="100%">][mv-preview]<br>[<b>平成初期の CG をたどる</b>][mv-title]<br><sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · <a href="prompts/ja/early-heisei-cg.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-429"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-day-of-pompeii.gif?v=56d36b0605c566aa" alt="ポンペイ最後の日" width="100%">][mv-preview]<br>[<b>ポンペイ最後の日</b>][mv-title]<br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/ja/last-day-of-pompeii.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-430"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sixty-five-years.gif?v=796c48b53128f5a9" alt="カウンターが刻む一生" width="100%">][mv-preview]<br>[<b>カウンターが刻む一生</b>][mv-title]<br><sub><a href="https://x.com/loshmi">@loshmi</a> · <a href="prompts/ja/sixty-five-years.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-431"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/north-pole-logistics.gif?v=2827543c51c4e4a9" alt="サンタの工房へ" width="100%">][mv-preview]<br>[<b>サンタの工房へ</b>][mv-title]<br><sub><a href="https://x.com/internetphysics">@internetphysics</a> · <a href="prompts/ja/north-pole-logistics.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-432"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rescued-at-sea.gif?v=4b0235c95282f66e" alt="アニメで見るクラウザーの生涯" width="100%">][mv-preview]<br>[<b>アニメで見るクラウザーの生涯</b>][mv-title]<br><sub><a href="https://x.com/Lionieio">@Lionieio</a> · <a href="prompts/ja/rescued-at-sea.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-433"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/anime-fight-edit.gif?v=8facd7e0cddb88c8" alt="戦闘アニメをつなぐ編集" width="100%">][mv-preview]<br>[<b>戦闘アニメをつなぐ編集</b>][mv-title]<br><sub><a href="https://x.com/learnbyIsmail">@learnbyIsmail</a> · <a href="prompts/ja/anime-fight-edit.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-434"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/facial-expression-rig.gif?v=610ea6eabe0e7e40" alt="表情をコマごとに演出" width="100%">][mv-preview]<br>[<b>表情をコマごとに演出</b>][mv-title]<br><sub><a href="https://x.com/ElevenCreative">@ElevenCreative</a> · <a href="prompts/ja/facial-expression-rig.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-435"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/penguin-storm.gif?v=e7d164c26b72fb3c" alt="吹雪の中のペンギン" width="100%">][mv-preview]<br>[<b>吹雪の中のペンギン</b>][mv-title]<br><sub><a href="https://x.com/lumpusai">@lumpusai</a> · <a href="prompts/ja/penguin-storm.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-436"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/code-only-wish.gif?v=c445a9bff94b9b19" alt="コードでつづる願い" width="100%">][mv-preview]<br>[<b>コードでつづる願い</b>][mv-title]<br><sub><a href="https://x.com/AIPlayerDayu">@AIPlayerDayu</a> · <a href="prompts/ja/code-only-wish.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-437"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/reading-break.gif?v=f1b2214752cf9c0f" alt="カメラに気づく少女" width="100%">][mv-preview]<br>[<b>カメラに気づく少女</b>][mv-title]<br><sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · <a href="prompts/ja/reading-break.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-438"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/below-the-ice.gif?v=a0fd789327381e81" alt="氷の下へ潜る" width="100%">][mv-preview]<br>[<b>氷の下へ潜る</b>][mv-title]<br><sub><a href="https://x.com/synergyproduct5">@synergyproduct5</a> · <a href="prompts/ja/below-the-ice.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-439"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/clarinet-argument.gif?v=5d5305b6238d03df" alt="クラリネットの口げんか" width="100%">][mv-preview]<br>[<b>クラリネットの口げんか</b>][mv-title]<br><sub><a href="https://x.com/Aventurinedre_m">@Aventurinedre_m</a> · <a href="prompts/ja/clarinet-argument.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-440"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/depths-of-thought.gif?v=d042ae8505e8777c" alt="問いかけから生まれた映像" width="100%">][mv-preview]<br>[<b>問いかけから生まれた映像</b>][mv-title]<br><sub><a href="https://x.com/Lourdy_PIERRE">@Lourdy_PIERRE</a> · <a href="prompts/ja/depths-of-thought.md">事例を読む · プロンプト</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-441"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/gnormies-booty.gif?v=67b75dc7a93ef5c4" alt="岸に上がる黄色い小人" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>岸に上がる黄色い小人</b></a><br><sub><a href="https://x.com/_Tony_TT_">@_Tony_TT_</a> · <a href="prompts/ja/gnormies-booty.md">事例を読む</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-442"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/astronaut-console.gif?v=ff5806ea8e8f203d" alt="操縦席の宇宙飛行士" width="100%">][mv-preview]<br>[<b>操縦席の宇宙飛行士</b>][mv-title]<br><sub><a href="https://x.com/Tito_Kiragu">@Tito_Kiragu</a> · <a href="prompts/ja/astronaut-console.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-443"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/living-materials.gif?v=fa929ba2802856b9" alt="質感が変わる文字" width="100%">][mv-preview]<br>[<b>質感が変わる文字</b>][mv-title]<br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · <a href="prompts/ja/living-materials.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-444"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/planning-animated-locations.gif?v=6e7b8f030d5f4fa9" alt="Blender で決める中庭の構図" width="100%">][mv-preview]<br>[<b>Blender で決める中庭の構図</b>][mv-title]<br><sub><a href="https://x.com/michail_bul">@michail_bul</a> · <a href="prompts/ja/planning-animated-locations.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-445"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/hamburg-in-miniature.gif?v=e186d246c7da2fb8" alt="ハンブルク港から鉄道模型の世界へ" width="100%">][mv-preview]<br>[<b>ハンブルク港から鉄道模型の世界へ</b>][mv-title]<br><sub><a href="https://x.com/lima9910">@lima9910</a> · <a href="prompts/ja/hamburg-in-miniature.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-446"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/eye-to-moon.gif?v=c912b6dfb44f5120" alt="瞳から月へ" width="100%">][mv-preview]<br>[<b>瞳から月へ</b>][mv-title]<br><sub><a href="https://x.com/Oasiszn">@Oasiszn</a> · <a href="prompts/ja/eye-to-moon.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-447"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/honeybee-flight.gif?v=73479edf2ea99e78" alt="ミツバチの飛行" width="100%">][mv-preview]<br>[<b>ミツバチの飛行</b>][mv-title]<br><sub><a href="https://x.com/AravSrinivas">@AravSrinivas</a> · <a href="prompts/ja/honeybee-flight.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-448"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/letters-after-dark.gif?v=7c119dee5681f4c8" alt="文字たちの新年会" width="100%">][mv-preview]<br>[<b>文字たちの新年会</b>][mv-title]<br><sub><a href="https://x.com/agentgid">@agentgid</a> · <a href="prompts/ja/letters-after-dark.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-449"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/voxel-launch-film.gif?v=530b284b88958a8f" alt="ボクセルゲームの予告編" width="100%">][mv-preview]<br>[<b>ボクセルゲームの予告編</b>][mv-title]<br><sub><a href="https://x.com/capajj">@capajj</a> · <a href="prompts/ja/voxel-launch-film.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-450"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/parametric-stage-dancer.gif?v=e29a1b390a06ee08" alt="踊りながら衣装替え" width="100%">][mv-preview]<br>[<b>踊りながら衣装替え</b>][mv-title]<br><sub><a href="https://x.com/nevesbdev">@nevesbdev</a> · <a href="prompts/ja/parametric-stage-dancer.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-451"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/time-and-gravity.gif?v=bd64504065da4bd8" alt="時間と重力を映像で読み解く" width="100%">][mv-preview]<br>[<b>時間と重力を映像で読み解く</b>][mv-title]<br><sub><a href="https://x.com/Brandondoyle">@Brandondoyle</a> · <a href="prompts/ja/time-and-gravity.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-452"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/four-seasons-drive.gif?v=921ad384fd2ea93c" alt="四季を走る一本道" width="100%">][mv-preview]<br>[<b>四季を走る一本道</b>][mv-title]<br><sub><a href="https://x.com/SnooptyX">@SnooptyX</a> · <a href="prompts/ja/four-seasons-drive.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-453"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/jester-unicycle.gif?v=d3a1cd59893c12db" alt="一輪車で近づく道化師" width="100%">][mv-preview]<br>[<b>一輪車で近づく道化師</b>][mv-title]<br><sub><a href="https://x.com/charliejhills">@charliejhills</a> · <a href="prompts/ja/jester-unicycle.md">事例を読む</a></sub>
+
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top"><a id="case-268"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/powder-skier-code.gif?v=a5318070472a93df" alt="新雪を滑る8秒間" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>新雪を滑る8秒間</b></a><br><sub><a href="https://x.com/joeyrichxrds">@joeyrichxrds</a> · <a href="prompts/ja/powder-skier-code.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-269"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/clay-breakers.gif?v=e68f8295f4acb499" alt="砕ける波の二つの表情" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>砕ける波の二つの表情</b></a><br><sub><a href="https://x.com/tuzuminami">@tuzuminami</a> · <a href="prompts/ja/clay-breakers.md">事例を読む</a></sub></td>
@@ -597,279 +966,640 @@ Claude Opus 5.6 の作例を 396 件紹介。動画・アニメ 175 件、ゲー
 
 <table>
 <tr>
+<td width="33%" valign="top"><a id="case-454"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/keypad-prototype.gif?v=800a5189fb27f902" alt="暗証番号で次の部屋へ" width="100%">][mv-preview]<br>[<b>暗証番号で次の部屋へ</b>][mv-title]<br><sub><a href="https://x.com/9nty_official">@9nty_official</a> · <a href="prompts/ja/keypad-prototype.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-455"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/dumpling-versus-wok.gif?v=15163de6116fed34" alt="餃子と中華鍋の対決" width="100%">][mv-preview]<br>[<b>餃子と中華鍋の対決</b>][mv-title]<br><sub><a href="https://x.com/buildwithmikee">@buildwithmikee</a> · <a href="prompts/ja/dumpling-versus-wok.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-456"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/wizard-arena-rpg.gif?v=5e7d97ca01d5f9fa" alt="闘技場に入る魔法使い" width="100%">][mv-preview]<br>[<b>闘技場に入る魔法使い</b>][mv-title]<br><sub><a href="https://x.com/kachersoft">@kachersoft</a> · <a href="prompts/ja/wizard-arena-rpg.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-457"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/cloud-dogfight.gif?v=659d0dce9826f23f" alt="雲の上の空中戦" width="100%">][mv-preview]<br>[<b>雲の上の空中戦</b>][mv-title]<br><sub><a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · <a href="prompts/ja/cloud-dogfight.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-458"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/crowded-battle-rpg.gif?v=47c67459af9a59af" alt="画面を埋め尽くす戦い" width="100%">][mv-preview]<br>[<b>画面を埋め尽くす戦い</b>][mv-title]<br><sub><a href="https://x.com/babo_dark">@babo_dark</a> · <a href="prompts/ja/crowded-battle-rpg.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-459"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/timberline-hunt.gif?v=eeda7c92d4fce141" alt="Timberline で野生動物を追う" width="100%">][mv-preview]<br>[<b>Timberline で野生動物を追う</b>][mv-title]<br><sub><a href="https://x.com/BigAL1486">@BigAL1486</a> · <a href="prompts/ja/timberline-hunt.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-460"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/garua-lima.gif?v=d4443e9067590a7a" alt="リマのミラフローレスをドライブ" width="100%">][mv-preview]<br>[<b>リマのミラフローレスをドライブ</b>][mv-title]<br><sub><a href="https://x.com/adam_rosler">@adam_rosler</a> · <a href="prompts/ja/garua-lima.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-461"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/desert-convoy.gif?v=c28ec06bcfae28e6" alt="スコープ越しの砂漠の車列" width="100%">][mv-preview]<br>[<b>スコープ越しの砂漠の車列</b>][mv-title]<br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/desert-convoy.md">事例を読む · プロンプト</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-462"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/above-manhattan.gif?v=c5e847ee8f4550df" alt="マンハッタンの車の流れを眼下に" width="100%">][mv-preview]<br>[<b>マンハッタンの車の流れを眼下に</b>][mv-title]<br><sub><a href="https://x.com/0xKense1">@0xKense1</a> · <a href="prompts/ja/above-manhattan.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-463"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/gridiron-football-league.gif?v=5024ece6f57e0e8c" alt="Gridiron Football League の攻撃" width="100%">][mv-preview]<br>[<b>Gridiron Football League の攻撃</b>][mv-title]<br><sub><a href="https://x.com/M__Houser">@M__Houser</a> · <a href="prompts/ja/gridiron-football-league.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-464"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/brrrrt-dogfight.gif?v=fd7525c3a3215428" alt="操縦席から見る空中戦" width="100%">][mv-preview]<br>[<b>操縦席から見る空中戦</b>][mv-title]<br><sub><a href="https://x.com/ForkedPush">@ForkedPush</a> · <a href="prompts/ja/brrrrt-dogfight.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-465"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-fathom.gif?v=aefd6c694ff7bb6b" alt="Last Fathom の銃撃戦" width="100%">][mv-preview]<br>[<b>Last Fathom の銃撃戦</b>][mv-title]<br><sub><a href="https://x.com/DeepAI">@DeepAI</a> · <a href="prompts/ja/last-fathom.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-466"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/extronus.gif?v=f6bc3f93b01be5cf" alt="Extronus のボクセル世界を冒険" width="100%">][mv-preview]<br>[<b>Extronus のボクセル世界を冒険</b>][mv-title]<br><sub><a href="https://x.com/42Ohms">@42Ohms</a> · <a href="prompts/ja/extronus.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-467"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/quest-night-mission.gif?v=3b9a7ae426ff9874" alt="VR で挑む夜の任務" width="100%">][mv-preview]<br>[<b>VR で挑む夜の任務</b>][mv-title]<br><sub><a href="https://x.com/BenjaminDEKR">@BenjaminDEKR</a> · <a href="prompts/ja/quest-night-mission.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-468"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-toy-standing.gif?v=11d925d0b8602825" alt="最後のおもちゃを追う父親たち" width="100%">][mv-preview]<br>[<b>最後のおもちゃを追う父親たち</b>][mv-title]<br><sub><a href="https://x.com/titepommee">@titepommee</a> · <a href="prompts/ja/last-toy-standing.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-469"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sleeping-owner.gif?v=d3120161fc99c7f9" alt="同じ光を追う 2 匹の猫" width="100%">][mv-preview]<br>[<b>同じ光を追う 2 匹の猫</b>][mv-title]<br><sub><a href="https://x.com/jeffbruchado">@jeffbruchado</a> · <a href="prompts/ja/sleeping-owner.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-470"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/blackout-tokyo.gif?v=1a4d25ea94746bcb" alt="バイクが過ぎると消える東京の灯" width="100%">][mv-preview]<br>[<b>バイクが過ぎると消える東京の灯</b>][mv-title]<br><sub><a href="https://x.com/ratelimited_">@ratelimited_</a> · <a href="prompts/ja/blackout-tokyo.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-471"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/calamity-mode.gif?v=0c1ea09ec2adeed6" alt="Calamity に進軍する兵士たち" width="100%">][mv-preview]<br>[<b>Calamity に進軍する兵士たち</b>][mv-title]<br><sub><a href="https://x.com/DevoidSloth">@DevoidSloth</a> · <a href="prompts/ja/calamity-mode.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-472"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/fighting-game-timing.gif?v=e004d0255a0e552a" alt="格闘ゲームのタイミング調整" width="100%">][mv-preview]<br>[<b>格闘ゲームのタイミング調整</b>][mv-title]<br><sub><a href="https://x.com/BackshotsFGC">@BackshotsFGC</a> · <a href="prompts/ja/fighting-game-timing.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-473"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/jet-runway.gif?v=391ee56dc60403bb" alt="滑走路を離れるジェット機" width="100%">][mv-preview]<br>[<b>滑走路を離れるジェット機</b>][mv-title]<br><sub><a href="https://x.com/maymunakli">@maymunakli</a> · <a href="prompts/ja/jet-runway.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-474"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/swamp-dock.gif?v=08e11b499a4e1206" alt="Swamp Dock のカートレース" width="100%">][mv-preview]<br>[<b>Swamp Dock のカートレース</b>][mv-title]<br><sub><a href="https://x.com/NGBxShpend">@NGBxShpend</a> · <a href="prompts/ja/swamp-dock.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-475"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rivals-rise.gif?v=8694bd0e1d040370" alt="Rivals Rise のチーム編成" width="100%">][mv-preview]<br>[<b>Rivals Rise のチーム編成</b>][mv-title]<br><sub><a href="https://x.com/albertoomagno">@albertoomagno</a> · <a href="prompts/ja/rivals-rise.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-476"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/godot-highway-cruise.gif?v=a68ce324015148fd" alt="車の波を縫う高速道路レース" width="100%">][mv-preview]<br>[<b>車の波を縫う高速道路レース</b>][mv-title]<br><sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · <a href="prompts/ja/godot-highway-cruise.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-477"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/tel-aviv-roadster.gif?v=270a2d6c04244f91" alt="テルアビブの空を飛ぶロードスター" width="100%">][mv-preview]<br>[<b>テルアビブの空を飛ぶロードスター</b>][mv-title]<br><sub><a href="https://x.com/UBTaylor">@UBTaylor</a> · <a href="prompts/ja/tel-aviv-roadster.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-478"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/last-longship.gif?v=58111dba92464118" alt="バイキングとクラーケンの対決" width="100%">][mv-preview]<br>[<b>バイキングとクラーケンの対決</b>][mv-title]<br><sub><a href="https://x.com/0xVitalya">@0xVitalya</a> · <a href="prompts/ja/last-longship.md">事例を読む · プロンプト</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-479"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/rocket-catch.gif?v=32cec57f4801241c" alt="帰還するロケットを受け止める" width="100%">][mv-preview]<br>[<b>帰還するロケットを受け止める</b>][mv-title]<br><sub><a href="https://x.com/10thusername">@10thusername</a> · <a href="prompts/ja/rocket-catch.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-480"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/dino-forest.gif?v=eb8806bd93ba6eca" alt="下草に潜む恐竜" width="100%">][mv-preview]<br>[<b>下草に潜む恐竜</b>][mv-title]<br><sub><a href="https://x.com/jensmansfeld">@jensmansfeld</a> · <a href="prompts/ja/dino-forest.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-481"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/lunar-dust.gif?v=a9f5f4a60a1df433" alt="わずかな燃料で月面へ" width="100%">][mv-preview]<br>[<b>わずかな燃料で月面へ</b>][mv-title]<br><sub><a href="https://x.com/blakthor0">@blakthor0</a> · <a href="prompts/ja/lunar-dust.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-482"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/hollow-manor.gif?v=e590795f692cf979" alt="暗い屋敷の探索" width="100%">][mv-preview]<br>[<b>暗い屋敷の探索</b>][mv-title]<br><sub><a href="https://x.com/AyontMe">@AyontMe</a> · <a href="prompts/ja/hollow-manor.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-483"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/voxel-minigames.gif?v=70f6c8f5e3e3fc45" alt="ボクセル世界のミニゲーム" width="100%">][mv-preview]<br>[<b>ボクセル世界のミニゲーム</b>][mv-title]<br><sub><a href="https://x.com/dresnite">@dresnite</a> · <a href="prompts/ja/voxel-minigames.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-484"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/open-the-barn.gif?v=b7327ab6d6daeec2" alt="順番に動物を逃がそう" width="100%">][mv-preview]<br>[<b>順番に動物を逃がそう</b>][mv-title]<br><sub><a href="https://x.com/hazem_ozmen">@hazem_ozmen</a> · <a href="prompts/ja/open-the-barn.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-485"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/head-gardener.gif?v=7560559646399a1c" alt="庭のような髪を刈る" width="100%">][mv-preview]<br>[<b>庭のような髪を刈る</b>][mv-title]<br><sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · <a href="prompts/ja/head-gardener.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-486"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/groundswell.gif?v=1e1e70054f322a50" alt="Groundswell で波を切る" width="100%">][mv-preview]<br>[<b>Groundswell で波を切る</b>][mv-title]<br><sub><a href="https://x.com/Shuo_C">@Shuo_C</a> · <a href="prompts/ja/groundswell.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-487"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/descenso.gif?v=730d1807ee1f2e32" alt="Descenso のダウンヒル" width="100%">][mv-preview]<br>[<b>Descenso のダウンヒル</b>][mv-title]<br><sub><a href="https://x.com/suriadesign">@suriadesign</a> · <a href="prompts/ja/descenso.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-488"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/surprise-island.gif?v=903e615983a82cdb" alt="Surprise Island で家づくり" width="100%">][mv-preview]<br>[<b>Surprise Island で家づくり</b>][mv-title]<br><sub><a href="https://x.com/acevail_">@acevail_</a> · <a href="prompts/ja/surprise-island.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-489"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/arborcane.gif?v=399216972e5f71a9" alt="Arborcane の癒やし手の旅" width="100%">][mv-preview]<br>[<b>Arborcane の癒やし手の旅</b>][mv-title]<br><sub><a href="https://x.com/wisefool">@wisefool</a> · <a href="prompts/ja/arborcane.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-490"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/volatility-rider.gif?v=aa962a0e7b7fb42a" alt="ローソク足の生き物に乗る" width="100%">][mv-preview]<br>[<b>ローソク足の生き物に乗る</b>][mv-title]<br><sub><a href="https://x.com/hammertime_one">@hammertime_one</a> · <a href="prompts/ja/volatility-rider.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-491"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/asteroid-orbit.gif?v=89156d8a6341af5f" alt="押し寄せる小惑星をかわせ" width="100%">][mv-preview]<br>[<b>押し寄せる小惑星をかわせ</b>][mv-title]<br><sub><a href="https://x.com/bladevsworld">@bladevsworld</a> · <a href="prompts/ja/asteroid-orbit.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-492"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/traza.gif?v=700ec5461ee08ee6" alt="街の地図に光の軌跡を描く" width="100%">][mv-preview]<br>[<b>街の地図に光の軌跡を描く</b>][mv-title]<br><sub><a href="https://x.com/C_Revul">@C_Revul</a> · <a href="prompts/ja/traza.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-493"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/kurogane.gif?v=c74fc0b0b1a9550b" alt="端末のコマンドが戦闘技に" width="100%">][mv-preview]<br>[<b>端末のコマンドが戦闘技に</b>][mv-title]<br><sub><a href="https://x.com/constechDev">@constechDev</a> · <a href="prompts/ja/kurogane.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-494"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/pre-alpha-world.gif?v=513857661660efd1" alt="世界の終わり方を試す" width="100%">][mv-preview]<br>[<b>世界の終わり方を試す</b>][mv-title]<br><sub><a href="https://x.com/cufaloza">@cufaloza</a> · <a href="prompts/ja/pre-alpha-world.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-495"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/cooperative-arcade.gif?v=79cabc7fe05fcce5" alt="家族で作る協力型アーケードゲーム" width="100%">][mv-preview]<br>[<b>家族で作る協力型アーケードゲーム</b>][mv-title]<br><sub><a href="https://x.com/Ltlisgood">@Ltlisgood</a> · <a href="prompts/ja/cooperative-arcade.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-496"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/clanker-wars.gif?v=63110994d75f887e" alt="Clanker Wars の戦術を競う艦隊戦" width="100%">][mv-preview]<br>[<b>Clanker Wars の戦術を競う艦隊戦</b>][mv-title]<br><sub><a href="https://x.com/HaloEsports">@HaloEsports</a> · <a href="prompts/ja/clanker-wars.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-497"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/ninja-arithmetic.gif?v=643d96a078ca4083" alt="忍者が飛ぶ百ます計算" width="100%">][mv-preview]<br>[<b>忍者が飛ぶ百ます計算</b>][mv-title]<br><sub><a href="https://x.com/frog_tadano">@frog_tadano</a> · <a href="prompts/ja/ninja-arithmetic.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-498"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/turn-based-ruins.gif?v=dce85aa5e1567bcf" alt="遺跡でターン制の冒険" width="100%">][mv-preview]<br>[<b>遺跡でターン制の冒険</b>][mv-title]<br><sub><a href="https://x.com/MengTo">@MengTo</a> · <a href="prompts/ja/turn-based-ruins.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-499"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/wingsuit-smoke.gif?v=c6eb902af0d9b91b" alt="煙の筋の間をウイングスーツで飛ぶ" width="100%">][mv-preview]<br>[<b>煙の筋の間をウイングスーツで飛ぶ</b>][mv-title]<br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/ja/wingsuit-smoke.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-500"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/blocks-in-motion.gif?v=42b7353a712865dd" alt="ブロックに砕けるキャラクター" width="100%">][mv-preview]<br>[<b>ブロックに砕けるキャラクター</b>][mv-title]<br><sub><a href="https://x.com/minzutv">@minzutv</a> · <a href="prompts/ja/blocks-in-motion.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-501"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/panda-gardens.gif?v=42f63744507aec22" alt="パンダが巡る Round Gardens" width="100%">][mv-preview]<br>[<b>パンダが巡る Round Gardens</b>][mv-title]<br><sub><a href="https://x.com/dhinckley">@dhinckley</a> · <a href="prompts/ja/panda-gardens.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-502"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/pokhara.gif?v=98557d42ab906f1b" alt="ポカラ上空をパラグライダーで" width="100%">][mv-preview]<br>[<b>ポカラ上空をパラグライダーで</b>][mv-title]<br><sub><a href="https://x.com/freaktopusWho">@freaktopusWho</a> · <a href="prompts/ja/pokhara.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-503"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/bara-versus-tirta.gif?v=d2c94ade722fd2da" alt="寺の中庭で決闘" width="100%">][mv-preview]<br>[<b>寺の中庭で決闘</b>][mv-title]<br><sub><a href="https://x.com/dharmautomo">@dharmautomo</a> · <a href="prompts/ja/bara-versus-tirta.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-504"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/laramidia.gif?v=f533928051a756eb" alt="恐竜との遭遇を生き延びる" width="100%">][mv-preview]<br>[<b>恐竜との遭遇を生き延びる</b>][mv-title]<br><sub><a href="https://x.com/robertocamber2">@robertocamber2</a> · <a href="prompts/ja/laramidia.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-505"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/four-treasures.gif?v=aa06bcbed3663029" alt="戦闘マシンになった筆" width="100%">][mv-preview]<br>[<b>戦闘マシンになった筆</b>][mv-title]<br><sub><a href="https://x.com/Untethered_X">@Untethered_X</a> · <a href="prompts/ja/four-treasures.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-506"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/wick-moth-king.gif?v=5afe599779f0d3e0" alt="小さな勇者と蛾の王" width="100%">][mv-preview]<br>[<b>小さな勇者と蛾の王</b>][mv-title]<br><sub><a href="https://x.com/Tattsu_0722">@Tattsu_0722</a> · <a href="prompts/ja/wick-moth-king.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-507"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/house-python.gif?v=1632cabf1151c260" alt="リビングを横切るヘビ" width="100%">][mv-preview]<br>[<b>リビングを横切るヘビ</b>][mv-title]<br><sub><a href="https://x.com/Robin_QQQ">@Robin_QQQ</a> · <a href="prompts/ja/house-python.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-508"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/thumpkin.gif?v=212c91afcbbb8810" alt="吹き飛ばされる小さな生き物" width="100%">][mv-preview]<br>[<b>吹き飛ばされる小さな生き物</b>][mv-title]<br><sub><a href="https://x.com/EmrecanGulay">@EmrecanGulay</a> · <a href="prompts/ja/thumpkin.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-509"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/necromancer-roguelike.gif?v=44b7adec071c7cb6" alt="動き出すダンジョン探索" width="100%">][mv-preview]<br>[<b>動き出すダンジョン探索</b>][mv-title]<br><sub><a href="https://x.com/bigironchris">@bigironchris</a> · <a href="prompts/ja/necromancer-roguelike.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-510"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/microbe-map.gif?v=43ba9f068cfc7ec5" alt="体の中がゲームのマップに" width="100%">][mv-preview]<br>[<b>体の中がゲームのマップに</b>][mv-title]<br><sub><a href="https://x.com/numankarakas_">@numankarakas_</a> · <a href="prompts/ja/microbe-map.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-511"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/casino-before-after.gif?v=a4a40ad57a414c47" alt="マルチプレイ用ロビーの変更前と変更後" width="100%">][mv-preview]<br>[<b>マルチプレイ用ロビーの変更前と変更後</b>][mv-title]<br><sub><a href="https://x.com/uthgames">@uthgames</a> · <a href="prompts/ja/casino-before-after.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-512"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/starfall-woods.gif?v=7994f669aeec6a92" alt="Starfall Woods の初期版を歩く" width="100%">][mv-preview]<br>[<b>Starfall Woods の初期版を歩く</b>][mv-title]<br><sub><a href="https://x.com/Nightowl_Vt">@Nightowl_Vt</a> · <a href="prompts/ja/starfall-woods.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-513"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/nyc-overworld.gif?v=7fb0a577e2a0e61f" alt="NYC Overworld の地下鉄に乗る" width="100%">][mv-preview]<br>[<b>NYC Overworld の地下鉄に乗る</b>][mv-title]<br><sub><a href="https://news.ycombinator.com/user?id=volkopat2">@volkopat2</a> · <a href="prompts/ja/nyc-overworld.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-514"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/spellscape.gif?v=98b30ccc741cd2d0" alt="Spellscape で太陽と戦う" width="100%">][mv-preview]<br>[<b>Spellscape で太陽と戦う</b>][mv-title]<br><sub><a href="https://x.com/tc_lnx">@tc_lnx</a> · <a href="prompts/ja/spellscape.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-515"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/metahuman-gameplay.gif?v=097b041899d11839" alt="灰色のモデルから戦闘へ" width="100%">][mv-preview]<br>[<b>灰色のモデルから戦闘へ</b>][mv-title]<br><sub><a href="https://x.com/saro_vivek">@saro_vivek</a> · <a href="prompts/ja/metahuman-gameplay.md">事例を読む</a></sub>
+
+</td>
+<td width="33%" valign="top"><a id="case-516"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/downhill-sf.gif?v=cf13bc2d88a8c5bd" alt="サンフランシスコの坂をスケートボードで" width="100%">][mv-preview]<br>[<b>サンフランシスコの坂をスケートボードで</b>][mv-title]<br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ja/downhill-sf.md">事例を読む</a></sub>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-517"></a>
+
+[<img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/bcc15cc904cd043710c91bcf556276061b1710dd/images/previews/sleeping-dragon.gif?v=dd0b6c8af9bf4543" alt="眠れる竜の宝を盗む" width="100%">][mv-preview]<br>[<b>眠れる竜の宝を盗む</b>][mv-title]<br><sub><a href="https://x.com/0xvosss">@0xvosss</a> · <a href="prompts/ja/sleeping-dragon.md">事例を読む</a></sub>
+
+</td>
 <td width="33%" valign="top"><a id="case-333"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dragon-bridge-drone.gif?v=1a6c2500eb3629db" alt="ドラゴンブリッジを飛び抜ける" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ドラゴンブリッジを飛び抜ける</b></a><br><sub><a href="https://x.com/psnpotato">@psnpotato</a> · <a href="prompts/ja/dragon-bridge-drone.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-334"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/street-drive-first-pass.gif?v=7b61e3b8234db976" alt="水辺の初ドライブ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>水辺の初ドライブ</b></a><br><sub><a href="https://x.com/Jackson77li">@Jackson77li</a> · <a href="prompts/ja/street-drive-first-pass.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-335"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/armor-boss-iterations.gif?v=9dfe2b3454191368" alt="4日かけて調整した鎧の戦士" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>4日かけて調整した鎧の戦士</b></a><br><sub><a href="https://x.com/nobanashi2023">@nobanashi2023</a> · <a href="prompts/ja/armor-boss-iterations.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-335"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/armor-boss-iterations.gif?v=9dfe2b3454191368" alt="4日かけて調整した鎧の戦士" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>4日かけて調整した鎧の戦士</b></a><br><sub><a href="https://x.com/nobanashi2023">@nobanashi2023</a> · <a href="prompts/ja/armor-boss-iterations.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-336"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/mineshop-godot.gif?v=38e0666a6f41b811" alt="Mineshop の街で魔法を放つ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Mineshop の街で魔法を放つ</b></a><br><sub><a href="https://x.com/OrbitSpazzy">@OrbitSpazzy</a> · <a href="prompts/ja/mineshop-godot.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-337"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/five-stage-fps.gif?v=f1193b2a09ad563c" alt="一人称シューティングの5ステージ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>一人称シューティングの5ステージ</b></a><br><sub><a href="https://x.com/koher">@koher</a> · <a href="prompts/ja/five-stage-fps.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-338"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dune-race-cockpit.gif?v=8da74182b28707ca" alt="運転席から見る Dune Race" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>運転席から見る Dune Race</b></a><br><sub><a href="https://x.com/DanSanchez">@DanSanchez</a> · <a href="prompts/ja/dune-race-cockpit.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-338"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dune-race-cockpit.gif?v=8da74182b28707ca" alt="運転席から見る Dune Race" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>運転席から見る Dune Race</b></a><br><sub><a href="https://x.com/DanSanchez">@DanSanchez</a> · <a href="prompts/ja/dune-race-cockpit.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-339"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/roblox-violet-glow.gif?v=9641320d3053f80c" alt="Roblox の発光エフェクト" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Roblox の発光エフェクト</b></a><br><sub><a href="https://x.com/_iducanh">@_iducanh</a> · <a href="prompts/ja/roblox-violet-glow.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-340"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/lizard-skin-game.gif?v=459534d5905ff54c" alt="トカゲの古い皮をむく" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>トカゲの古い皮をむく</b></a><br><sub><a href="https://x.com/greenhill_pharm">@greenhill_pharm</a> · <a href="prompts/ja/lizard-skin-game.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-341"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/torka-rasante-track.gif?v=ba09811f39384f4e" alt="Torka Rasante でサーキットを一周" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Torka Rasante でサーキットを一周</b></a><br><sub><a href="https://x.com/nathanvsn12">@nathanvsn12</a> · <a href="prompts/ja/torka-rasante-track.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-341"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/torka-rasante-track.gif?v=ba09811f39384f4e" alt="Torka Rasante でサーキットを一周" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Torka Rasante でサーキットを一周</b></a><br><sub><a href="https://x.com/nathanvsn12">@nathanvsn12</a> · <a href="prompts/ja/torka-rasante-track.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-342"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/wickhollow-keepers.gif?v=f4b298cb9ac37092" alt="Wickhollow で守り手を選ぶ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Wickhollow で守り手を選ぶ</b></a><br><sub><a href="https://x.com/_pingcheng">@_pingcheng</a> · <a href="prompts/ja/wickhollow-keepers.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-343"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/oden-sumo.gif?v=5a563594f50d46ed" alt="おでん鍋で相撲" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>おでん鍋で相撲</b></a><br><sub><a href="https://x.com/frog_tadano">@frog_tadano</a> · <a href="prompts/ja/oden-sumo.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-344"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/great-wave-surf-test.gif?v=c0f6ef32c99542f0" alt="北斎の大波に二度乗る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>北斎の大波に二度乗る</b></a><br><sub><a href="https://x.com/theoscompute">@theoscompute</a> · <a href="prompts/ja/great-wave-surf-test.md">事例を読む · プロンプト</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-344"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/great-wave-surf-test.gif?v=c0f6ef32c99542f0" alt="北斎の大波に二度乗る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>北斎の大波に二度乗る</b></a><br><sub><a href="https://x.com/theoscompute">@theoscompute</a> · <a href="prompts/ja/great-wave-surf-test.md">事例を読む · プロンプト</a></sub></td>
 <td width="33%" valign="top"><a id="case-345"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/custom-mech-builder.gif?v=20f65807645bd94a" alt="部品を一つずつ取り付けて機械を作る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>部品を一つずつ取り付けて機械を作る</b></a><br><sub><a href="https://x.com/YoRuHub">@YoRuHub</a> · <a href="prompts/ja/custom-mech-builder.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-346"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/pixel-harbour-social.gif?v=a7ecd36028cab45b" alt="ドット絵の港で待ち合わせ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ドット絵の港で待ち合わせ</b></a><br><sub><a href="https://x.com/Cayden970207">@Cayden970207</a> · <a href="prompts/ja/pixel-harbour-social.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-347"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/forest-side-scroll.gif?v=0ee3e5e4c4f9943f" alt="シルエットの森を抜けて" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>シルエットの森を抜けて</b></a><br><sub><a href="https://x.com/gin1910410">@gin1910410</a> · <a href="prompts/ja/forest-side-scroll.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-347"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/forest-side-scroll.gif?v=0ee3e5e4c4f9943f" alt="シルエットの森を抜けて" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>シルエットの森を抜けて</b></a><br><sub><a href="https://x.com/gin1910410">@gin1910410</a> · <a href="prompts/ja/forest-side-scroll.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-348"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/raven-ball-companion.gif?v=492759ae0ca66a23" alt="巨大なワタリガラスとボール遊び" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>巨大なワタリガラスとボール遊び</b></a><br><sub><a href="https://x.com/NymkinGame">@NymkinGame</a> · <a href="prompts/ja/raven-ball-companion.md">事例を読む · プロンプト</a></sub></td>
 <td width="33%" valign="top"><a id="case-349"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/cordoba-free-ride.gif?v=a354879b13c804f3" alt="コルドバを駆け抜ける" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>コルドバを駆け抜ける</b></a><br><sub><a href="https://x.com/rafagandiab2b">@rafagandiab2b</a> · <a href="prompts/ja/cordoba-free-ride.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-350"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/galsen-run.gif?v=7925f579c33b511c" alt="Galsen Run で海沿いを疾走" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Galsen Run で海沿いを疾走</b></a><br><sub><a href="https://x.com/sibyog13">@sibyog13</a> · <a href="prompts/ja/galsen-run.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-350"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/galsen-run.gif?v=7925f579c33b511c" alt="Galsen Run で海沿いを疾走" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Galsen Run で海沿いを疾走</b></a><br><sub><a href="https://x.com/sibyog13">@sibyog13</a> · <a href="prompts/ja/galsen-run.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-351"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dust-arena-spells.gif?v=ed3f5ebc425db574" alt="砂ぼこりの闘技場で放つ魔法" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>砂ぼこりの闘技場で放つ魔法</b></a><br><sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · <a href="prompts/ja/dust-arena-spells.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-352"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/wiperdrive-swipe.gif?v=08bf5ddc7243a1da" alt="ワイパーひと振りで世界が変わる Wiperdrive" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ワイパーひと振りで世界が変わる Wiperdrive</b></a><br><sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · <a href="prompts/ja/wiperdrive-swipe.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-353"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/laurea-combat.gif?v=dd00c39dfae34f37" alt="Laurea の接近戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Laurea の接近戦</b></a><br><sub><a href="https://x.com/albertoomagno">@albertoomagno</a> · <a href="prompts/ja/laurea-combat.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-353"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/laurea-combat.gif?v=dd00c39dfae34f37" alt="Laurea の接近戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Laurea の接近戦</b></a><br><sub><a href="https://x.com/albertoomagno">@albertoomagno</a> · <a href="prompts/ja/laurea-combat.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-354"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/initial-midnight-drive.gif?v=2476101f29cbc4a3" alt="Initial Midnight で峠を走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Initial Midnight で峠を走る</b></a><br><sub><a href="https://x.com/krishhgg">@krishhgg</a> · <a href="prompts/ja/initial-midnight-drive.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-355"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/long-curve-king.gif?v=86f7a8577bd8da64" alt="Long Curve King のカーブシュート" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Long Curve King のカーブシュート</b></a><br><sub><a href="https://x.com/cuichunxue1984">@cuichunxue1984</a> · <a href="prompts/ja/long-curve-king.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-356"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/kitchen-kings-pickleball.gif?v=4437e09c85c1e222" alt="シェフとピックルボール" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>シェフとピックルボール</b></a><br><sub><a href="https://x.com/jhello26">@jhello26</a> · <a href="prompts/ja/kitchen-kings-pickleball.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-356"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/kitchen-kings-pickleball.gif?v=4437e09c85c1e222" alt="シェフとピックルボール" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>シェフとピックルボール</b></a><br><sub><a href="https://x.com/jhello26">@jhello26</a> · <a href="prompts/ja/kitchen-kings-pickleball.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-357"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/guild-hall-character.gif?v=7588a7a64b4ec74c" alt="ギルドホールでキャラクターをテスト" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ギルドホールでキャラクターをテスト</b></a><br><sub><a href="https://x.com/Kujar3">@Kujar3</a> · <a href="prompts/ja/guild-hall-character.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-358"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/roblox-moon-rover.gif?v=534d7d1764b258e0" alt="月の砂を走る探査車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>月の砂を走る探査車</b></a><br><sub><a href="https://x.com/MangRBLX">@MangRBLX</a> · <a href="prompts/ja/roblox-moon-rover.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-359"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/chess-opus-astra.gif?v=848ea45769e5e607" alt="Astra とチェスで対局" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Astra とチェスで対局</b></a><br><sub><a href="https://x.com/aihelper_1">@aihelper_1</a> · <a href="prompts/ja/chess-opus-astra.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-359"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/chess-opus-astra.gif?v=848ea45769e5e607" alt="Astra とチェスで対局" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Astra とチェスで対局</b></a><br><sub><a href="https://x.com/aihelper_1">@aihelper_1</a> · <a href="prompts/ja/chess-opus-astra.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-360"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/cat-photo-game.gif?v=8daa381d832e1eaf" alt="数枚の写真から生まれた猫ゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>数枚の写真から生まれた猫ゲーム</b></a><br><sub><a href="https://x.com/manimaniDay">@manimaniDay</a> · <a href="prompts/ja/cat-photo-game.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-361"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/pizza-battle-delivery.gif?v=7557d7466b40267b" alt="戦場にピザを届ける" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>戦場にピザを届ける</b></a><br><sub><a href="https://x.com/monocotyan">@monocotyan</a> · <a href="prompts/ja/pizza-battle-delivery.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-362"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quiz-monster-attack.gif?v=3aea23efde7bee31" alt="怪物が来る前にピザの具を答えよう" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>怪物が来る前にピザの具を答えよう</b></a><br><sub><a href="https://x.com/MoneyPlaneIdol">@MoneyPlaneIdol</a> · <a href="prompts/ja/quiz-monster-attack.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-362"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quiz-monster-attack.gif?v=3aea23efde7bee31" alt="怪物が来る前にピザの具を答えよう" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>怪物が来る前にピザの具を答えよう</b></a><br><sub><a href="https://x.com/MoneyPlaneIdol">@MoneyPlaneIdol</a> · <a href="prompts/ja/quiz-monster-attack.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-363"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/truck-company-sim.gif?v=4f9abf39b0a4c5f7" alt="トラックを運転しながら運送会社を経営" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>トラックを運転しながら運送会社を経営</b></a><br><sub><a href="https://x.com/Tekgu92">@Tekgu92</a> · <a href="prompts/ja/truck-company-sim.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-364"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/drone-pillar-flight.gif?v=a6388fd5848ac582" alt="コンクリート柱の間を飛ぶドローン" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>コンクリート柱の間を飛ぶドローン</b></a><br><sub><a href="https://x.com/kitsutoma1345">@kitsutoma1345</a> · <a href="prompts/ja/drone-pillar-flight.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-365"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/submerged-hotel-game.gif?v=2fd502d1a3e5f699" alt="ホテルからのぞく水中" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ホテルからのぞく水中</b></a><br><sub><a href="https://x.com/yzr_koba">@yzr_koba</a> · <a href="prompts/ja/submerged-hotel-game.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-365"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/submerged-hotel-game.gif?v=2fd502d1a3e5f699" alt="ホテルからのぞく水中" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ホテルからのぞく水中</b></a><br><sub><a href="https://x.com/yzr_koba">@yzr_koba</a> · <a href="prompts/ja/submerged-hotel-game.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-366"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/flying-car-rings.gif?v=05c3564739f23ce2" alt="空飛ぶ車でリングをくぐるレース" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>空飛ぶ車でリングをくぐるレース</b></a><br><sub><a href="https://x.com/vaidikkv">@vaidikkv</a> · <a href="prompts/ja/flying-car-rings.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-367"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/space-game-systems.gif?v=2dee7f8ac5d4c909" alt="大気圏から環のある惑星へ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>大気圏から環のある惑星へ</b></a><br><sub><a href="https://x.com/n_wunderlich_">@n_wunderlich_</a> · <a href="prompts/ja/space-game-systems.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-368"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/island-air-arcade.gif?v=3f0eae02136320c0" alt="島々の上を飛ぶアーケードゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>島々の上を飛ぶアーケードゲーム</b></a><br><sub><a href="https://x.com/FarzyGee">@FarzyGee</a> · <a href="prompts/ja/island-air-arcade.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-368"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/island-air-arcade.gif?v=3f0eae02136320c0" alt="島々の上を飛ぶアーケードゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>島々の上を飛ぶアーケードゲーム</b></a><br><sub><a href="https://x.com/FarzyGee">@FarzyGee</a> · <a href="prompts/ja/island-air-arcade.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-369"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/roblox-cart-chaos.gif?v=01c287a1e12ed4a3" alt="Cart Chaos でカート選び" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Cart Chaos でカート選び</b></a><br><sub><a href="https://x.com/RealDistol">@RealDistol</a> · <a href="prompts/ja/roblox-cart-chaos.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-370"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/weapon-finishers.gif?v=56218c2a5fb8a810" alt="スローで見せるとどめの一撃" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>スローで見せるとどめの一撃</b></a><br><sub><a href="https://x.com/szounft">@szounft</a> · <a href="prompts/ja/weapon-finishers.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-371"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/desert-car-combat.gif?v=a7e9754512ffc6d0" alt="砂嵐の中の車両戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>砂嵐の中の車両戦</b></a><br><sub><a href="https://x.com/hewarsaber">@hewarsaber</a> · <a href="prompts/ja/desert-car-combat.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-371"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/desert-car-combat.gif?v=a7e9754512ffc6d0" alt="砂嵐の中の車両戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>砂嵐の中の車両戦</b></a><br><sub><a href="https://x.com/hewarsaber">@hewarsaber</a> · <a href="prompts/ja/desert-car-combat.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-372"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/tabletop-ar-game.gif?v=7e936309160c62d5" alt="本物の小物に囲まれた卓上ゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>本物の小物に囲まれた卓上ゲーム</b></a><br><sub><a href="https://x.com/mr_igor_sanz">@mr_igor_sanz</a> · <a href="prompts/ja/tabletop-ar-game.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-373"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/ride-manchester.gif?v=962fbfa151c38bb5" alt="自転車でマンチェスターを走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>自転車でマンチェスターを走る</b></a><br><sub><a href="https://x.com/defisensei7">@defisensei7</a> · <a href="prompts/ja/ride-manchester.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-374"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/skybreak-racing.gif?v=e80021e522e22725" alt="全速で駆ける Skybreak" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>全速で駆ける Skybreak</b></a><br><sub><a href="https://x.com/terhechte">@terhechte</a> · <a href="prompts/ja/skybreak-racing.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-374"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/skybreak-racing.gif?v=e80021e522e22725" alt="全速で駆ける Skybreak" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>全速で駆ける Skybreak</b></a><br><sub><a href="https://x.com/terhechte">@terhechte</a> · <a href="prompts/ja/skybreak-racing.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-375"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/hyderabad-driving.gif?v=f0855f08b705a588" alt="ハイデラバードをドライブ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ハイデラバードをドライブ</b></a><br><sub><a href="https://x.com/dhaniyaluu">@dhaniyaluu</a> · <a href="prompts/ja/hyderabad-driving.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-376"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/waterfall-motorbike.gif?v=2da65a99614af0d3" alt="滝のそばの山道をバイクで走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>滝のそばの山道をバイクで走る</b></a><br><sub><a href="https://x.com/DhruvvSaroha">@DhruvvSaroha</a> · <a href="prompts/ja/waterfall-motorbike.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-377"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/arena-lightning.gif?v=cf3c586b9776a02e" alt="闘技場に広がる稲妻" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>闘技場に広がる稲妻</b></a><br><sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · <a href="prompts/ja/arena-lightning.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-377"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/arena-lightning.gif?v=cf3c586b9776a02e" alt="闘技場に広がる稲妻" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>闘技場に広がる稲妻</b></a><br><sub><a href="https://x.com/OmedVibeCodes">@OmedVibeCodes</a> · <a href="prompts/ja/arena-lightning.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-378"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/perfume-factory-tycoon.gif?v=f29606b2f7550318" alt="香水の瓶詰めから開店まで" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>香水の瓶詰めから開店まで</b></a><br><sub><a href="https://x.com/chafsnaceri">@chafsnaceri</a> · <a href="prompts/ja/perfume-factory-tycoon.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-379"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/duke-campus-ride.gif?v=172cbe8090242d4a" alt="車輪で巡るデューク大学" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>車輪で巡るデューク大学</b></a><br><sub><a href="https://x.com/augiebarr">@augiebarr</a> · <a href="prompts/ja/duke-campus-ride.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-380"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/lull-horror-puzzle.gif?v=2db13f77974d1e34" alt="LULL の暗闇を探る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>LULL の暗闇を探る</b></a><br><sub><a href="https://x.com/insidethekumo">@insidethekumo</a> · <a href="prompts/ja/lull-horror-puzzle.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-380"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/lull-horror-puzzle.gif?v=2db13f77974d1e34" alt="LULL の暗闇を探る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>LULL の暗闇を探る</b></a><br><sub><a href="https://x.com/insidethekumo">@insidethekumo</a> · <a href="prompts/ja/lull-horror-puzzle.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-381"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/neon-motorcycle.gif?v=3407ddc6ac1bee76" alt="ぬれた街をバイクで走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ぬれた街をバイクで走る</b></a><br><sub><a href="https://x.com/holyliquidd">@holyliquidd</a> · <a href="prompts/ja/neon-motorcycle.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-382"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/frost-brawl.gif?v=3ca5af51f758707e" alt="Frost Brawl で相手を凍らせる" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Frost Brawl で相手を凍らせる</b></a><br><sub><a href="https://x.com/psymike12">@psymike12</a> · <a href="prompts/ja/frost-brawl.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-383"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dead-eire.gif?v=c42910a95f096647" alt="一人称視点でダブリンを走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>一人称視点でダブリンを走る</b></a><br><sub><a href="https://x.com/primalpaul">@primalpaul</a> · <a href="prompts/ja/dead-eire.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-383"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/dead-eire.gif?v=c42910a95f096647" alt="一人称視点でダブリンを走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>一人称視点でダブリンを走る</b></a><br><sub><a href="https://x.com/primalpaul">@primalpaul</a> · <a href="prompts/ja/dead-eire.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-384"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/ossuary-of-veyr.gif?v=f9dd8d32b5e765ba" alt="Veyr の納骨堂での乱戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Veyr の納骨堂での乱戦</b></a><br><sub><a href="https://x.com/Tim_LB">@Tim_LB</a> · <a href="prompts/ja/ossuary-of-veyr.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-385"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/nonrox-bike.gif?v=1862accfb8d6abc8" alt="崖沿いを走る自転車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>崖沿いを走る自転車</b></a><br><sub><a href="https://x.com/HosamAPK">@HosamAPK</a> · <a href="prompts/ja/nonrox-bike.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-386"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/mud-wheels.gif?v=1d70127c6ad619e0" alt="Mud Wheels のオフロード走行" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Mud Wheels のオフロード走行</b></a><br><sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · <a href="prompts/ja/mud-wheels.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-386"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/mud-wheels.gif?v=1d70127c6ad619e0" alt="Mud Wheels のオフロード走行" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Mud Wheels のオフロード走行</b></a><br><sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · <a href="prompts/ja/mud-wheels.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-387"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/arcade-four-fighters.gif?v=1d69bf51212da333" alt="夕暮れのアーケード対戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>夕暮れのアーケード対戦</b></a><br><sub><a href="https://x.com/mkrupinski">@mkrupinski</a> · <a href="prompts/ja/arcade-four-fighters.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-388"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/rooftop-night-game.gif?v=9709f6e63aa47245" alt="車の流れを飛び越えて走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>車の流れを飛び越えて走る</b></a><br><sub><a href="https://x.com/iamfounder_">@iamfounder_</a> · <a href="prompts/ja/rooftop-night-game.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-389"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/floor-lava-browser.gif?v=fe5c445e231bba4c" alt="床が溶岩に変わる" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>床が溶岩に変わる</b></a><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · <a href="prompts/ja/floor-lava-browser.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-389"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/floor-lava-browser.gif?v=fe5c445e231bba4c" alt="床が溶岩に変わる" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>床が溶岩に変わる</b></a><br><sub><a href="https://x.com/flxrnc">@flxrnc</a> · <a href="prompts/ja/floor-lava-browser.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-390"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/india-free-drive.gif?v=f083c09b63d25513" alt="マリン・ドライブからムンナールへ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>マリン・ドライブからムンナールへ</b></a><br><sub><a href="https://x.com/_justanengineer">@_justanengineer</a> · <a href="prompts/ja/india-free-drive.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-391"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/tiny-cart-quest.gif?v=dd02924d9e46a3bb" alt="庭の小道を走る小さな車" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>庭の小道を走る小さな車</b></a><br><sub><a href="https://x.com/bigbroGPT">@bigbroGPT</a> · <a href="prompts/ja/tiny-cart-quest.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-392"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quench-fighter.gif?v=d8bf7c8d96d229e1" alt="ブラウザで対決する Quench" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ブラウザで対決する Quench</b></a><br><sub><a href="https://x.com/Turner_exe">@Turner_exe</a> · <a href="prompts/ja/quench-fighter.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-392"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/quench-fighter.gif?v=d8bf7c8d96d229e1" alt="ブラウザで対決する Quench" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ブラウザで対決する Quench</b></a><br><sub><a href="https://x.com/Turner_exe">@Turner_exe</a> · <a href="prompts/ja/quench-fighter.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-393"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/night-camera-game.gif?v=3856295c81162e05" alt="森の中の懐中電灯" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>森の中の懐中電灯</b></a><br><sub><a href="https://x.com/cristicrtu">@cristicrtu</a> · <a href="prompts/ja/night-camera-game.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-394"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/neon-sky-course.gif?v=0dc3286fa9607508" alt="ネオン街の上空を走るレース" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ネオン街の上空を走るレース</b></a><br><sub><a href="https://x.com/bladevsworld">@bladevsworld</a> · <a href="prompts/ja/neon-sky-course.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-395"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/snowball-split-screen.gif?v=91344f122a6a1e22" alt="VRで冬の雪合戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>VRで冬の雪合戦</b></a><br><sub><a href="https://x.com/BeardyBrandon">@BeardyBrandon</a> · <a href="prompts/ja/snowball-split-screen.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-395"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/snowball-split-screen.gif?v=91344f122a6a1e22" alt="VRで冬の雪合戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>VRで冬の雪合戦</b></a><br><sub><a href="https://x.com/BeardyBrandon">@BeardyBrandon</a> · <a href="prompts/ja/snowball-split-screen.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-396"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/cb503bf35cb5e39ba96eb18c69aefb69ec8888d5/images/previews/snow-ridge-patrol.gif?v=de58ce5a8a533f41" alt="雪の尾根を巡回する" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雪の尾根を巡回する</b></a><br><sub><a href="https://x.com/MrAndy">@MrAndy</a> · <a href="prompts/ja/snow-ridge-patrol.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-225"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/holiday-market-activities.gif?v=12ed5e645271889d" alt="クリスマスマーケットを巡る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>クリスマスマーケットを巡る</b></a><br><sub><a href="https://x.com/neco1751662">@neco1751662</a> · <a href="prompts/ja/holiday-market-activities.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-226"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/mana-charge-combo.gif?v=56ff56e56dadf2f5" alt="4回の突進から空中コンボへ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>4回の突進から空中コンボへ</b></a><br><sub><a href="https://x.com/NymkinGame">@NymkinGame</a> · <a href="prompts/ja/mana-charge-combo.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-226"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/mana-charge-combo.gif?v=56ff56e56dadf2f5" alt="4回の突進から空中コンボへ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>4回の突進から空中コンボへ</b></a><br><sub><a href="https://x.com/NymkinGame">@NymkinGame</a> · <a href="prompts/ja/mana-charge-combo.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-227"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/feeding-the-aquarium.gif?v=7763904d937a52e3" alt="魚の群れに餌やり" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>魚の群れに餌やり</b></a><br><sub><a href="https://x.com/pokekuma2021256">@pokekuma2021256</a> · <a href="prompts/ja/feeding-the-aquarium.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-228"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/stage-dialogue.gif?v=23061c9061d47cbb" alt="ゲームの会話に小さな舞台を" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ゲームの会話に小さな舞台を</b></a><br><sub><a href="https://x.com/almimeister">@almimeister</a> · <a href="prompts/ja/stage-dialogue.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-229"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/moon-to-harbor.gif?v=fe7ae9cadeb0f1bc" alt="月から帆で滑空" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>月から帆で滑空</b></a><br><sub><a href="https://x.com/ericshayhoward">@ericshayhoward</a> · <a href="prompts/ja/moon-to-harbor.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-229"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/moon-to-harbor.gif?v=fe7ae9cadeb0f1bc" alt="月から帆で滑空" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>月から帆で滑空</b></a><br><sub><a href="https://x.com/ericshayhoward">@ericshayhoward</a> · <a href="prompts/ja/moon-to-harbor.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-230"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/puzyoga-pond.gif?v=0c50abe85e56a479" alt="池の上の5つのパズル" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>池の上の5つのパズル</b></a><br><sub><a href="https://x.com/abderrahmen_g">@abderrahmen_g</a> · <a href="prompts/ja/puzyoga-pond.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-231"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/living-scenery-jigsaw.gif?v=a6e644846215e7c6" alt="動き続けるジグソーパズル" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>動き続けるジグソーパズル</b></a><br><sub><a href="https://x.com/knbef_">@knbef_</a> · <a href="prompts/ja/living-scenery-jigsaw.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-232"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/hush-bear.gif?v=31b6bc8f9c05826c" alt="Hush, Bear" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Hush, Bear</b></a><br><sub><a href="https://x.com/vaidikkv">@vaidikkv</a> · <a href="prompts/ja/hush-bear.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-232"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/hush-bear.gif?v=31b6bc8f9c05826c" alt="Hush, Bear" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Hush, Bear</b></a><br><sub><a href="https://x.com/vaidikkv">@vaidikkv</a> · <a href="prompts/ja/hush-bear.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-233"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/street-karting.gif?v=8dc2d347edc5c1f0" alt="カートで走る市街地" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>カートで走る市街地</b></a><br><sub><a href="https://x.com/RobertJBye">@RobertJBye</a> · <a href="prompts/ja/street-karting.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-234"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/sword-duel-motion.gif?v=8877425a5545205d" alt="剣士ふたりの立ち回り" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>剣士ふたりの立ち回り</b></a><br><sub><a href="https://x.com/offsyntax">@offsyntax</a> · <a href="prompts/ja/sword-duel-motion.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-235"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/lazaret-corridors.gif?v=7985ff430b67d720" alt="Lazaret の廊下を進む" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Lazaret の廊下を進む</b></a><br><sub><a href="https://x.com/lanyihou">@lanyihou</a> · <a href="prompts/ja/lazaret-corridors.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-235"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/lazaret-corridors.gif?v=7985ff430b67d720" alt="Lazaret の廊下を進む" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Lazaret の廊下を進む</b></a><br><sub><a href="https://x.com/lanyihou">@lanyihou</a> · <a href="prompts/ja/lazaret-corridors.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-236"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/santa-sleighs.gif?v=0b2093a18556bae7" alt="帆を張ってプレゼント探し" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>帆を張ってプレゼント探し</b></a><br><sub><a href="https://x.com/aniketjart">@aniketjart</a> · <a href="prompts/ja/santa-sleighs.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-237"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/apple-tv-game.gif?v=ea7576e146897f3f" alt="Apple TV で遊ぶゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Apple TV で遊ぶゲーム</b></a><br><sub><a href="https://x.com/marceloeduardo">@marceloeduardo</a> · <a href="prompts/ja/apple-tv-game.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-238"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/split-the-ocean.gif?v=6469299ed41e9c28" alt="両手で海を割る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>両手で海を割る</b></a><br><sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · <a href="prompts/ja/split-the-ocean.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-238"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/split-the-ocean.gif?v=6469299ed41e9c28" alt="両手で海を割る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>両手で海を割る</b></a><br><sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · <a href="prompts/ja/split-the-ocean.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-239"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/canyon-mountain-biking.gif?v=01fc243ca238b91b" alt="マウンテンバイクで峡谷を疾走" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>マウンテンバイクで峡谷を疾走</b></a><br><sub><a href="https://x.com/Octoberry">@Octoberry</a> · <a href="prompts/ja/canyon-mountain-biking.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-240"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/maxrider-snowboarding.gif?v=33170b102cd3980d" alt="MaxRider でスノーボード" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>MaxRider でスノーボード</b></a><br><sub><a href="https://x.com/PSDWizzard">@PSDWizzard</a> · <a href="prompts/ja/maxrider-snowboarding.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-241"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/railway-runner.gif?v=1dba0cfb2349fb04" alt="列車の屋根を駆け抜ける" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>列車の屋根を駆け抜ける</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/railway-runner.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-241"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/railway-runner.gif?v=1dba0cfb2349fb04" alt="列車の屋根を駆け抜ける" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>列車の屋根を駆け抜ける</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/railway-runner.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-242"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/tordam-team-shooter.gif?v=f44296aa163799e0" alt="Tordam の3対3の銃撃戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Tordam の3対3の銃撃戦</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ja/tordam-team-shooter.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-243"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/country-road-cockpit.gif?v=24f8fcc2433762dc" alt="ポルシェで走る田舎道" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ポルシェで走る田舎道</b></a><br><sub><a href="https://x.com/skunzu">@skunzu</a> · <a href="prompts/ja/country-road-cockpit.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-244"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/snow-globe-racer.gif?v=4369ade310b06d3d" alt="スノードームの小さなトラック" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>スノードームの小さなトラック</b></a><br><sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · <a href="prompts/ja/snow-globe-racer.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-244"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/snow-globe-racer.gif?v=4369ade310b06d3d" alt="スノードームの小さなトラック" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>スノードームの小さなトラック</b></a><br><sub><a href="https://x.com/wilhelmsenchris">@wilhelmsenchris</a> · <a href="prompts/ja/snow-globe-racer.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-245"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/planet-eating-snowball.gif?v=ca30949ec44030c3" alt="月をのみ込んだ雪玉" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>月をのみ込んだ雪玉</b></a><br><sub><a href="https://x.com/romulusxyz">@romulusxyz</a> · <a href="prompts/ja/planet-eating-snowball.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-246"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/warlord-siege.gif?v=f9f47739a5caabdd" alt="AOD Warlord の攻城戦を指揮" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>AOD Warlord の攻城戦を指揮</b></a><br><sub><a href="https://x.com/M__Houser">@M__Houser</a> · <a href="prompts/ja/warlord-siege.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-247"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/browser-sport-jet-ski.gif?v=89b02a64380c7054" alt="Browser Sport の水上バイクジャンプ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Browser Sport の水上バイクジャンプ</b></a><br><sub><a href="https://x.com/builditiwill">@builditiwill</a> · <a href="prompts/ja/browser-sport-jet-ski.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-247"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/browser-sport-jet-ski.gif?v=89b02a64380c7054" alt="Browser Sport の水上バイクジャンプ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Browser Sport の水上バイクジャンプ</b></a><br><sub><a href="https://x.com/builditiwill">@builditiwill</a> · <a href="prompts/ja/browser-sport-jet-ski.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-248"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/breakwater-flight.gif?v=1023d8814be2d162" alt="BREAKWATER の空中戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>BREAKWATER の空中戦</b></a><br><sub><a href="https://x.com/amaansyed27">@amaansyed27</a> · <a href="prompts/ja/breakwater-flight.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-249"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/santa-air-defense.gif?v=22e69a696bd37a36" alt="防空網をかいくぐるサンタ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>防空網をかいくぐるサンタ</b></a><br><sub><a href="https://x.com/Dain0x">@Dain0x</a> · <a href="prompts/ja/santa-air-defense.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-250"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/giant-mech-boss.gif?v=c3c855bbe5faaf0d" alt="巨大メカに挑む" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>巨大メカに挑む</b></a><br><sub><a href="https://x.com/KKM279147382814">@KKM279147382814</a> · <a href="prompts/ja/giant-mech-boss.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-250"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/giant-mech-boss.gif?v=c3c855bbe5faaf0d" alt="巨大メカに挑む" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>巨大メカに挑む</b></a><br><sub><a href="https://x.com/KKM279147382814">@KKM279147382814</a> · <a href="prompts/ja/giant-mech-boss.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-251"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/fall-line-bike.gif?v=0522eec3dd3dcd6e" alt="自転車で溶岩を飛び越える" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>自転車で溶岩を飛び越える</b></a><br><sub><a href="https://x.com/burakeatsreal">@burakeatsreal</a> · <a href="prompts/ja/fall-line-bike.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-252"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/thin-air-skiing.gif?v=5f2b6b9b0da49976" alt="Thin Air で楽しむスピードライディング" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Thin Air で楽しむスピードライディング</b></a><br><sub><a href="https://x.com/hridyaagrawal">@hridyaagrawal</a> · <a href="prompts/ja/thin-air-skiing.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-253"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/walk-and-think.gif?v=1300567e5716433a" alt="Let’s Walk and Think の街歩き" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Let’s Walk and Think の街歩き</b></a><br><sub><a href="https://x.com/demonegoo">@demonegoo</a> · <a href="prompts/ja/walk-and-think.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-253"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/walk-and-think.gif?v=1300567e5716433a" alt="Let’s Walk and Think の街歩き" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Let’s Walk and Think の街歩き</b></a><br><sub><a href="https://x.com/demonegoo">@demonegoo</a> · <a href="prompts/ja/walk-and-think.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-254"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/sandsink-flight.gif?v=bd6da5659b67fd50" alt="Sandsink で重力に逆らって飛ぶ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Sandsink で重力に逆らって飛ぶ</b></a><br><sub><a href="https://x.com/offxaii">@offxaii</a> · <a href="prompts/ja/sandsink-flight.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-255"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/thornbeak-battle.gif?v=25eb0badb622cd93" alt="Thornbeak との対決" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Thornbeak との対決</b></a><br><sub><a href="https://x.com/tangelov_1989">@tangelov_1989</a> · <a href="prompts/ja/thornbeak-battle.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-256"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/interactive-launch-film.gif?v=15ee14c279e78303" alt="発表動画の中で遊ぶ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>発表動画の中で遊ぶ</b></a><br><sub><a href="https://x.com/krea_ai">@krea_ai</a> · <a href="prompts/ja/interactive-launch-film.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-256"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/interactive-launch-film.gif?v=15ee14c279e78303" alt="発表動画の中で遊ぶ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>発表動画の中で遊ぶ</b></a><br><sub><a href="https://x.com/krea_ai">@krea_ai</a> · <a href="prompts/ja/interactive-launch-film.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-257"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/phone-snake.gif?v=7fafea540606e33e" alt="赤い携帯電話のヘビゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>赤い携帯電話のヘビゲーム</b></a><br><sub><a href="https://x.com/MeganTec">@MeganTec</a> · <a href="prompts/ja/phone-snake.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-258"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/splash-gp.gif?v=d37e4200a7393b90" alt="Splash GP の水上レース" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Splash GP の水上レース</b></a><br><sub><a href="https://x.com/defisensei7">@defisensei7</a> · <a href="prompts/ja/splash-gp.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-259"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/samurai-kitten.gif?v=2f2f997d1dcba95f" alt="Ashen Pass の侍子猫" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Ashen Pass の侍子猫</b></a><br><sub><a href="https://x.com/daniel_nguyenx">@daniel_nguyenx</a> · <a href="prompts/ja/samurai-kitten.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-259"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/samurai-kitten.gif?v=2f2f997d1dcba95f" alt="Ashen Pass の侍子猫" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Ashen Pass の侍子猫</b></a><br><sub><a href="https://x.com/daniel_nguyenx">@daniel_nguyenx</a> · <a href="prompts/ja/samurai-kitten.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-260"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/final-lap-racing.gif?v=8edfac7c5322f649" alt="Final Lap のピットストップ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Final Lap のピットストップ</b></a><br><sub><a href="https://x.com/huyphamm85">@huyphamm85</a> · <a href="prompts/ja/final-lap-racing.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-261"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/orbital-jump.gif?v=27426471a43f78fd" alt="軌道へのジャンプ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>軌道へのジャンプ</b></a><br><sub><a href="https://x.com/edsviewz">@edsviewz</a> · <a href="prompts/ja/orbital-jump.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-262"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/three-epic-worlds.gif?v=5c4b26f7902ac9b7" alt="3つの叙事詩がブラウザゲームに" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>3つの叙事詩がブラウザゲームに</b></a><br><sub><a href="https://x.com/0xDragoonLab">@0xDragoonLab</a> · <a href="prompts/ja/three-epic-worlds.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-262"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/three-epic-worlds.gif?v=5c4b26f7902ac9b7" alt="3つの叙事詩がブラウザゲームに" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>3つの叙事詩がブラウザゲームに</b></a><br><sub><a href="https://x.com/0xDragoonLab">@0xDragoonLab</a> · <a href="prompts/ja/three-epic-worlds.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-263"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/first-on-site.gif?v=819f5d8963c7974a" alt="First on Site" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>First on Site</b></a><br><sub><a href="https://x.com/pooyan_btc">@pooyan_btc</a> · <a href="prompts/ja/first-on-site.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-264"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/fight-collision-errors.gif?v=002a36cd49ef4d35" alt="パンチが相手をすり抜けるとき" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>パンチが相手をすり抜けるとき</b></a><br><sub><a href="https://x.com/BrenBuilds">@BrenBuilds</a> · <a href="prompts/ja/fight-collision-errors.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-265"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/medieval-cloaked-hero.gif?v=934960d54b5856a6" alt="マントの主人公が街に入る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>マントの主人公が街に入る</b></a><br><sub><a href="https://x.com/boxobuilds">@boxobuilds</a> · <a href="prompts/ja/medieval-cloaked-hero.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-265"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/medieval-cloaked-hero.gif?v=934960d54b5856a6" alt="マントの主人公が街に入る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>マントの主人公が街に入る</b></a><br><sub><a href="https://x.com/boxobuilds">@boxobuilds</a> · <a href="prompts/ja/medieval-cloaked-hero.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-266"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/meltemi-parkour.gif?v=20c85ba121b667c2" alt="Meltemi の屋根を走るパルクール" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Meltemi の屋根を走るパルクール</b></a><br><sub><a href="https://x.com/MikeVillari">@MikeVillari</a> · <a href="prompts/ja/meltemi-parkour.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-267"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fa25b36e47ca67584d57d22169659a4ed98444cd/images/previews/rate-limiter-boss.gif?v=4aea52e8a8b3df40" alt="レート制限のボスに挑む" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>レート制限のボスに挑む</b></a><br><sub><a href="https://x.com/shawntenam">@shawntenam</a> · <a href="prompts/ja/rate-limiter-boss.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-170"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/open-world-coastal-drive.gif?v=51dad7b0018f6c6a" alt="オープンワールドで海辺をドライブ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>オープンワールドで海辺をドライブ</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/open-world-coastal-drive.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-170"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/open-world-coastal-drive.gif?v=51dad7b0018f6c6a" alt="オープンワールドで海辺をドライブ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>オープンワールドで海辺をドライブ</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/open-world-coastal-drive.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-171"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/sandworm-ride.gif?v=ec1f370bb673db33" alt="巨大なサンドワームで峡谷を進む" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>巨大なサンドワームで峡谷を進む</b></a><br><sub><a href="https://x.com/Haruk9an">@Haruk9an</a> · <a href="prompts/ja/sandworm-ride.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-172"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/second-reef.gif?v=54d0666544c4b04a" alt="巻き上がる波の中を滑る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>巻き上がる波の中を滑る</b></a><br><sub><a href="https://x.com/sobedominik">@sobedominik</a> · <a href="prompts/ja/second-reef.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-173"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/matchbox-scooter.gif?v=1bc764cfd611cd2a" alt="小さなスクーターで家の中を探検" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>小さなスクーターで家の中を探検</b></a><br><sub><a href="https://x.com/j_h_h_3">@j_h_h_3</a> · <a href="prompts/ja/matchbox-scooter.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-173"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/matchbox-scooter.gif?v=1bc764cfd611cd2a" alt="小さなスクーターで家の中を探検" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>小さなスクーターで家の中を探検</b></a><br><sub><a href="https://x.com/j_h_h_3">@j_h_h_3</a> · <a href="prompts/ja/matchbox-scooter.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-174"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/komorebi-forest-drive.gif?v=83d2a6d969f11323" alt="Komorebi Forest を走り抜ける" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Komorebi Forest を走り抜ける</b></a><br><sub><a href="https://x.com/LexnLin">@LexnLin</a> · <a href="prompts/ja/komorebi-forest-drive.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-175"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/idle-game-archery.gif?v=2711f01afa997f8f" alt="放置ゲームに残るぎこちない弓の動き" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>放置ゲームに残るぎこちない弓の動き</b></a><br><sub><a href="https://x.com/loktar00">@loktar00</a> · <a href="prompts/ja/idle-game-archery.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-176"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/wingsuit-comparison.gif?v=0d99c5ae64296fa4" alt="街を飛ぶウイングスーツの 2 つの映像" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>街を飛ぶウイングスーツの 2 つの映像</b></a><br><sub><a href="https://x.com/Octoberry">@Octoberry</a> · <a href="prompts/ja/wingsuit-comparison.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-176"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/wingsuit-comparison.gif?v=0d99c5ae64296fa4" alt="街を飛ぶウイングスーツの 2 つの映像" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>街を飛ぶウイングスーツの 2 つの映像</b></a><br><sub><a href="https://x.com/Octoberry">@Octoberry</a> · <a href="prompts/ja/wingsuit-comparison.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-177"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/samurai-game-revision.gif?v=ae418a64a99349c8" alt="侍ゲームのプロンプトを書き換える" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>侍ゲームのプロンプトを書き換える</b></a><br><sub><a href="https://x.com/semichenkko">@semichenkko</a> · <a href="prompts/ja/samurai-game-revision.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-178"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/claudecraft-arena.gif?v=802ead7d3f16fe83" alt="ClaudeCraft Arena で魔法対決" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ClaudeCraft Arena で魔法対決</b></a><br><sub><a href="https://x.com/MrAndy">@MrAndy</a> · <a href="prompts/ja/claudecraft-arena.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-179"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/flying-carpet.gif?v=4ecbabe536421f5b" alt="空飛ぶじゅうたんで滝を越える" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>空飛ぶじゅうたんで滝を越える</b></a><br><sub><a href="https://x.com/premwomp">@premwomp</a> · <a href="prompts/ja/flying-carpet.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-179"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/flying-carpet.gif?v=4ecbabe536421f5b" alt="空飛ぶじゅうたんで滝を越える" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>空飛ぶじゅうたんで滝を越える</b></a><br><sub><a href="https://x.com/premwomp">@premwomp</a> · <a href="prompts/ja/flying-carpet.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-180"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/teapot-glaze-game.gif?v=c31370fd5f58a226" alt="大皿をめぐる急須の塗り合い" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>大皿をめぐる急須の塗り合い</b></a><br><sub><a href="https://x.com/nayuengin">@nayuengin</a> · <a href="prompts/ja/teapot-glaze-game.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-181"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/earthquake-escape.gif?v=adb08bfdea711aa1" alt="地震からの脱出を 2 画面で比較" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>地震からの脱出を 2 画面で比較</b></a><br><sub><a href="https://x.com/pr0mptcat">@pr0mptcat</a> · <a href="prompts/ja/earthquake-escape.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-182"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/fantasy-boss-duel.gif?v=c3d91e1b6d23ec22" alt="ダークファンタジーのボスと一騎打ち" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ダークファンタジーのボスと一騎打ち</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/fantasy-boss-duel.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-182"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/fantasy-boss-duel.gif?v=c3d91e1b6d23ec22" alt="ダークファンタジーのボスと一騎打ち" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ダークファンタジーのボスと一騎打ち</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/fantasy-boss-duel.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-183"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/cozy-browser-break.gif?v=92115d2fbaea2e96" alt="昼休みに作った癒やし系ゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>昼休みに作った癒やし系ゲーム</b></a><br><sub><a href="https://x.com/Ltlisgood">@Ltlisgood</a> · <a href="prompts/ja/cozy-browser-break.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-184"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/eight-world-boat-ride.gif?v=b90353776ef470a5" alt="舟に乗って 8 つの世界を巡る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>舟に乗って 8 つの世界を巡る</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/ja/eight-world-boat-ride.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-185"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/harrow-survival.gif?v=353aa0c9d681ab51" alt="HARROW の廊下で生き延びる" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>HARROW の廊下で生き延びる</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="prompts/ja/harrow-survival.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-185"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/harrow-survival.gif?v=353aa0c9d681ab51" alt="HARROW の廊下で生き延びる" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>HARROW の廊下で生き延びる</b></a><br><sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · <a href="prompts/ja/harrow-survival.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-186"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/ice-hockey-browser.gif?v=543d3e9733e0f410" alt="ブラウザでアイスホッケー" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ブラウザでアイスホッケー</b></a><br><sub><a href="https://x.com/Rubzem">@Rubzem</a> · <a href="prompts/ja/ice-hockey-browser.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-187"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/tokyo-street-race.gif?v=f107b29baad1cfeb" alt="東京の街でストリートレース" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>東京の街でストリートレース</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/tokyo-street-race.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-188"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/last-drop-fuel.gif?v=3bbb638fa0d2930b" alt="燃料が尽きる前に最後の坂へ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>燃料が尽きる前に最後の坂へ</b></a><br><sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · <a href="prompts/ja/last-drop-fuel.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-188"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/last-drop-fuel.gif?v=3bbb638fa0d2930b" alt="燃料が尽きる前に最後の坂へ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>燃料が尽きる前に最後の坂へ</b></a><br><sub><a href="https://x.com/ItsMeTazzDev">@ItsMeTazzDev</a> · <a href="prompts/ja/last-drop-fuel.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-189"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/mountain-king-boss.gif?v=a86a2e71a0cd3a01" alt="Mountain King に挑む" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Mountain King に挑む</b></a><br><sub><a href="https://x.com/prasenx">@prasenx</a> · <a href="prompts/ja/mountain-king-boss.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-190"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/cold-smoke.gif?v=04d14fbc207bafb3" alt="スノーバイクでタイムアタック" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>スノーバイクでタイムアタック</b></a><br><sub><a href="https://x.com/exploraX_">@exploraX_</a> · <a href="prompts/ja/cold-smoke.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-191"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/find-them-in-time.gif?v=e199e901801fb19a" alt="時を超えて人物を探す" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>時を超えて人物を探す</b></a><br><sub><a href="https://x.com/sankitdev">@sankitdev</a> · <a href="prompts/ja/find-them-in-time.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-191"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/find-them-in-time.gif?v=e199e901801fb19a" alt="時を超えて人物を探す" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>時を超えて人物を探す</b></a><br><sub><a href="https://x.com/sankitdev">@sankitdev</a> · <a href="prompts/ja/find-them-in-time.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-192"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/last-light.gif?v=2f7542b7b0c4b332" alt="Last Light で太陽の光を取り戻す" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Last Light で太陽の光を取り戻す</b></a><br><sub><a href="https://x.com/aniketjart">@aniketjart</a> · <a href="prompts/ja/last-light.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-193"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/mega-ko.gif?v=88d828dc93506b08" alt="アーケード風のボクシング対決" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>アーケード風のボクシング対決</b></a><br><sub><a href="https://x.com/madeitallback">@madeitallback</a> · <a href="prompts/ja/mega-ko.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-194"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/centre-court-motion.gif?v=0470a129ca3995f4" alt="体の動きでテニスをプレイ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>体の動きでテニスをプレイ</b></a><br><sub><a href="https://x.com/rohitgrowth">@rohitgrowth</a> · <a href="prompts/ja/centre-court-motion.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-194"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/centre-court-motion.gif?v=0470a129ca3995f4" alt="体の動きでテニスをプレイ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>体の動きでテニスをプレイ</b></a><br><sub><a href="https://x.com/rohitgrowth">@rohitgrowth</a> · <a href="prompts/ja/centre-court-motion.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-195"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/low-sun-skating.gif?v=74aac7a07e88e514" alt="Low Sun で坂道を滑り降りる" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Low Sun で坂道を滑り降りる</b></a><br><sub><a href="https://x.com/RoundtableSpace">@RoundtableSpace</a> · <a href="prompts/ja/low-sun-skating.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-196"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/early-flight-prototype.gif?v=0946e3098551a741" alt="Unreal Engine で飛行に挑戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Unreal Engine で飛行に挑戦</b></a><br><sub><a href="https://x.com/arshi_mohib">@arshi_mohib</a> · <a href="prompts/ja/early-flight-prototype.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-197"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/famicom-prototypes.gif?v=41fa50e027e969b3" alt="ファミコン向けゲーム 3 本" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ファミコン向けゲーム 3 本</b></a><br><sub><a href="https://x.com/tonarino4chan">@tonarino4chan</a> · <a href="prompts/ja/famicom-prototypes.md">事例を読む · プロンプト</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-197"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/4501fc8df5892b60a8105818a8d9cecb09d25ccb/images/previews/famicom-prototypes.gif?v=41fa50e027e969b3" alt="ファミコン向けゲーム 3 本" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ファミコン向けゲーム 3 本</b></a><br><sub><a href="https://x.com/tonarino4chan">@tonarino4chan</a> · <a href="prompts/ja/famicom-prototypes.md">事例を読む · プロンプト</a></sub></td>
 <td width="33%" valign="top"><a id="case-138"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/eighties-scope.gif?v=e901fb8ce59b0780" alt="1980 年代が舞台の狙撃ゲーム試作版" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>1980 年代が舞台の狙撃ゲーム試作版</b></a><br><sub><a href="https://x.com/AllenSherrod">@AllenSherrod</a> · <a href="prompts/ja/eighties-scope.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-139"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/steer-a-drone.gif?v=c75fecdb5c020a17" alt="ドローンのモデルを操縦する" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ドローンのモデルを操縦する</b></a><br><sub><a href="https://x.com/VizRecap">@VizRecap</a> · <a href="prompts/ja/steer-a-drone.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-140"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/down-wild.gif?v=07dce4169fc81b57" alt="DOWN WILD で急坂を下る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>DOWN WILD で急坂を下る</b></a><br><sub><a href="https://x.com/iqbalsurya_p">@iqbalsurya_p</a> · <a href="prompts/ja/down-wild.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-140"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/down-wild.gif?v=07dce4169fc81b57" alt="DOWN WILD で急坂を下る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>DOWN WILD で急坂を下る</b></a><br><sub><a href="https://x.com/iqbalsurya_p">@iqbalsurya_p</a> · <a href="prompts/ja/down-wild.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-141"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/samurai-kassen-comparison.gif?v=173c48c48d109192" alt="Samurai Kassen の新旧バージョン" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Samurai Kassen の新旧バージョン</b></a><br><sub><a href="https://x.com/andreeliasdev">@andreeliasdev</a> · <a href="prompts/ja/samurai-kassen-comparison.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-142"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/tenochtitlan-builder.gif?v=ca5cd47b3056efe3" alt="テノチティトランの街づくり" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>テノチティトランの街づくり</b></a><br><sub><a href="https://x.com/cesargdm">@cesargdm</a> · <a href="prompts/ja/tenochtitlan-builder.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-143"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/glowmarch.gif?v=e4319ce24e664d44" alt="スマホで戦う戦略ゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>スマホで戦う戦略ゲーム</b></a><br><sub><a href="https://x.com/CipherJC">@CipherJC</a> · <a href="prompts/ja/glowmarch.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-143"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/glowmarch.gif?v=e4319ce24e664d44" alt="スマホで戦う戦略ゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>スマホで戦う戦略ゲーム</b></a><br><sub><a href="https://x.com/CipherJC">@CipherJC</a> · <a href="prompts/ja/glowmarch.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-144"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/times-table-countdown.gif?v=851ec4b588e32c06" alt="時間内にかけ算に挑戦" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>時間内にかけ算に挑戦</b></a><br><sub><a href="https://x.com/histaarmy">@histaarmy</a> · <a href="prompts/ja/times-table-countdown.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-145"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/two-pinball-tables.gif?v=059b37cba5ff68b0" alt="1 つの指示から 2 台のピンボール" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>1 つの指示から 2 台のピンボール</b></a><br><sub><a href="https://x.com/ZazaGDev">@ZazaGDev</a> · <a href="prompts/ja/two-pinball-tables.md">事例を読む · プロンプト</a></sub></td>
-<td width="33%" valign="top"><a id="case-146"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/last-drop.gif?v=a75f51b4c428fff6" alt="Last Drop で迫る血の波" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Last Drop で迫る血の波</b></a><br><sub><a href="https://x.com/rohit3a">@rohit3a</a> · <a href="prompts/ja/last-drop.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-146"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/last-drop.gif?v=a75f51b4c428fff6" alt="Last Drop で迫る血の波" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Last Drop で迫る血の波</b></a><br><sub><a href="https://x.com/rohit3a">@rohit3a</a> · <a href="prompts/ja/last-drop.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-147"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/race-through-eras.gif?v=fd63d50ea5bdb067" alt="1977 年から 2077 年まで走る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>1977 年から 2077 年まで走る</b></a><br><sub><a href="https://x.com/mkeremturhan">@mkeremturhan</a> · <a href="prompts/ja/race-through-eras.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-148"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/homestead-pair.gif?v=b6c84c23b8306198" alt="田舎暮らしを 2 通りに表現" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>田舎暮らしを 2 通りに表現</b></a><br><sub><a href="https://x.com/the_romaniuk">@the_romaniuk</a> · <a href="prompts/ja/homestead-pair.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-149"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/gem-vocabulary.gif?v=fbf022ab7c0dc513" alt="宝石を掘って英単語を学ぶ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>宝石を掘って英単語を学ぶ</b></a><br><sub><a href="https://x.com/rockpoppocom">@rockpoppocom</a> · <a href="prompts/ja/gem-vocabulary.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-149"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/gem-vocabulary.gif?v=fbf022ab7c0dc513" alt="宝石を掘って英単語を学ぶ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>宝石を掘って英単語を学ぶ</b></a><br><sub><a href="https://x.com/rockpoppocom">@rockpoppocom</a> · <a href="prompts/ja/gem-vocabulary.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-150"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/lane-battle-revisions.gif?v=346d1f28b6b12e01" alt="レーン対戦ゲームの改良" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>レーン対戦ゲームの改良</b></a><br><sub><a href="https://x.com/MrV_777">@MrV_777</a> · <a href="prompts/ja/lane-battle-revisions.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-151"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/dead-coast-express.gif?v=98cc5c3cd11b3ed4" alt="列車の屋根のゾンビ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>列車の屋根のゾンビ</b></a><br><sub><a href="https://x.com/Sajin_Chandran2">@Sajin_Chandran2</a> · <a href="prompts/ja/dead-coast-express.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-152"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/foot-tracking-race.gif?v=292263841fffe06f" alt="体の動きで車を運転" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>体の動きで車を運転</b></a><br><sub><a href="https://x.com/travelerkitty">@travelerkitty</a> · <a href="prompts/ja/foot-tracking-race.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-152"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/foot-tracking-race.gif?v=292263841fffe06f" alt="体の動きで車を運転" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>体の動きで車を運転</b></a><br><sub><a href="https://x.com/travelerkitty">@travelerkitty</a> · <a href="prompts/ja/foot-tracking-race.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-153"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/3e76462f2d2091c6ecd9c609784057d5744395eb/images/previews/rhythm-port-physics.gif?v=9fd4d09f14c01094" alt="物理挙動に不具合が残るリズムアクション" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>物理挙動に不具合が残るリズムアクション</b></a><br><sub><a href="https://x.com/HomuHomu833">@HomuHomu833</a> · <a href="prompts/ja/rhythm-port-physics.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-104"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/world-changing-race.gif?v=aef1c72e17fbe6cf" alt="周回ごとに変わるレースの世界" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>周回ごとに変わるレースの世界</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ja/world-changing-race.md">事例を読む · プロンプト</a></sub></td>
-<td width="33%" valign="top"><a id="case-105"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/big-wave-surfing.gif?v=32708d482eead45d" alt="ブラウザで大波を滑る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ブラウザで大波を滑る</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/big-wave-surfing.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/big-wave-surfing.gif?v=32708d482eead45d" alt="ブラウザで大波を滑る" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ブラウザで大波を滑る</b></a><br><sub><a href="https://x.com/Leo_Elory">@Leo_Elory</a> · <a href="prompts/ja/big-wave-surfing.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-106"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/blender-python-fps.gif?v=5756648274463ea2" alt="Blender と Python の一人称ゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Blender と Python の一人称ゲーム</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ja/blender-python-fps.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-107"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/runner-token-cost.gif?v=718ac2ffc83ad66b" alt="ランゲームのトークン使用量" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>ランゲームのトークン使用量</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="prompts/ja/runner-token-cost.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-108"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/powder-snowboarding.gif?v=686ebefb89ee39a6" alt="新雪に残るボードの軌跡" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>新雪に残るボードの軌跡</b></a><br><sub><a href="https://x.com/madmadhere">@madmadhere</a> · <a href="prompts/ja/powder-snowboarding.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/powder-snowboarding.gif?v=686ebefb89ee39a6" alt="新雪に残るボードの軌跡" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>新雪に残るボードの軌跡</b></a><br><sub><a href="https://x.com/madmadhere">@madmadhere</a> · <a href="prompts/ja/powder-snowboarding.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-109"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/stormy-naval-combat.gif?v=6e2c84a7eaa72ac3" alt="嵐の海と船体の損傷" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>嵐の海と船体の損傷</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ja/stormy-naval-combat.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-110"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/copilot-pinball.gif?v=72c9613978e26e53" alt="Copilot でピンボール台を選ぶ" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Copilot でピンボール台を選ぶ</b></a><br><sub><a href="https://x.com/github">@github</a> · <a href="prompts/ja/copilot-pinball.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-111"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/wet-track-racing.gif?v=01b19b815cc2a231" alt="雨のサーキットを走るレースシミュレーション" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雨のサーキットを走るレースシミュレーション</b></a><br><sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · <a href="prompts/ja/wet-track-racing.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/fe7c2687947cb49458c29aa84802578fd53bfc05/images/previews/wet-track-racing.gif?v=01b19b815cc2a231" alt="雨のサーキットを走るレースシミュレーション" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>雨のサーキットを走るレースシミュレーション</b></a><br><sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · <a href="prompts/ja/wet-track-racing.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-8"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/voxel-sandbox.gif?v=76fd994352357fb2" alt="単一 HTML のボクセルゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>単一 HTML のボクセルゲーム</b></a><br><sub><a href="https://x.com/intheworldofai">@intheworldofai</a> · <a href="prompts/ja/voxel-sandbox.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-9"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/threejs-first-person-game.gif?v=d98cb5d061e60290" alt="Three.js の一人称ゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Three.js の一人称ゲーム</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="prompts/ja/threejs-first-person-game.md">事例を読む</a></sub></td>
-<td width="33%" valign="top"><a id="case-10"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/tower-defense-trailer.gif?v=8c3480cdb537f405" alt="タワーディフェンスの予告編" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>タワーディフェンスの予告編</b></a><br><sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <a href="prompts/ja/tower-defense-trailer.md">事例を読む</a></sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a id="case-10"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/tower-defense-trailer.gif?v=8c3480cdb537f405" alt="タワーディフェンスの予告編" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>タワーディフェンスの予告編</b></a><br><sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <a href="prompts/ja/tower-defense-trailer.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-30"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/jensen-isometric-game.gif?v=74b25ef0c8c189f1" alt="クォータービューのジェンスンゲーム" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>クォータービューのジェンスンゲーム</b></a><br><sub><a href="https://x.com/shashin_bhaskar">@shashin_bhaskar</a> · <a href="prompts/ja/jensen-isometric-game.md">事例を読む</a></sub></td>
 <td width="33%" valign="top"><a id="case-78"></a><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_preview"><img src="https://raw.githubusercontent.com/cheercheung/awesome-opus-5-6-video-and-3d-games/main/images/previews/threejs-anti-gravity-racing.gif?v=e2f316fdfb94fbca" alt="Three.jsの反重力レース" width="100%"></a><br><a href="https://evolink.ai/claude-opus-5-6?utm_source=github&amp;utm_medium=gallery&amp;utm_campaign=awesome-opus-5-6-video-and-3d-games&amp;utm_content=gallery_title"><b>Three.jsの反重力レース</b></a><br><sub><a href="https://x.com/vib3coded">@vib3coded</a> · <a href="prompts/ja/threejs-anti-gravity-racing.md">事例を読む</a></sub></td>
-<td width="33%"></td>
 </tr>
 </table>
 
@@ -987,7 +1717,7 @@ Claude Opus 5.6 の作例を 396 件紹介。動画・アニメ 175 件、ゲー
 
 事例を共有した皆さんに感謝します。
 
-[@chetaslua](https://x.com/chetaslua), [@marcthecreatorr](https://x.com/marcthecreatorr), [@LeeLinAI123](https://x.com/LeeLinAI123), [@lemomo_ai](https://x.com/lemomo_ai), [@lucian__03](https://x.com/lucian__03), [@intheworldofai](https://x.com/intheworldofai), [@RezAIT00](https://x.com/RezAIT00), [@Mr_Salio](https://x.com/Mr_Salio), [@ishuagra02](https://x.com/ishuagra02), [@anstapnever](https://x.com/anstapnever), [@notjazii](https://x.com/notjazii), [@SPAC89](https://x.com/SPAC89), [@vib3coded](https://x.com/vib3coded), [@pr0mptcat](https://x.com/pr0mptcat), [@RJasonHA](https://x.com/RJasonHA), [@j4kcdq](https://x.com/j4kcdq), [@GKev1n](https://x.com/GKev1n), [@RUTURAJ_ROCks](https://x.com/RUTURAJ_ROCks), [@shashin_bhaskar](https://x.com/shashin_bhaskar), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@0xRhinoX](https://x.com/0xRhinoX), [@0xOrionVega](https://x.com/0xOrionVega), [@AndrewOnXYZ](https://x.com/AndrewOnXYZ), [@N1njaCodex](https://x.com/N1njaCodex), [@masamunecode](https://x.com/masamunecode), [@0xCodder](https://x.com/0xCodder), [@semichenkko](https://x.com/semichenkko), [@zuvexxx](https://x.com/zuvexxx), [@exploraX_](https://x.com/exploraX_), [@Marlenuii](https://x.com/Marlenuii), [@Pulkit_Kudiwal](https://x.com/Pulkit_Kudiwal), [@leo114119](https://x.com/leo114119), [@shmopixbzn](https://x.com/shmopixbzn), [@0xbobaaa](https://x.com/0xbobaaa), [@JamesMalsawm](https://x.com/JamesMalsawm), [@realdrovex](https://x.com/realdrovex), [@AIMind_Ai](https://x.com/AIMind_Ai), [@andreysuperior](https://x.com/andreysuperior), [@nayuengin](https://x.com/nayuengin), [@AmirMushich](https://x.com/AmirMushich), [@jaimintf](https://x.com/jaimintf), [@snicklink](https://x.com/snicklink), [@EmperorYTA](https://x.com/EmperorYTA), [@DamianoNotes](https://x.com/DamianoNotes), [@Dupxyz](https://x.com/Dupxyz), [@cammakingminds](https://x.com/cammakingminds), [@claudeai](https://x.com/claudeai), [@CuiMao](https://x.com/CuiMao), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Leo_Elory](https://x.com/Leo_Elory), [@adilinthewild](https://x.com/adilinthewild), [@madmadhere](https://x.com/madmadhere), [@github](https://x.com/github), [@alexalbert__](https://x.com/alexalbert__), [@ezjones_here](https://news.ycombinator.com/user?id=ezjones_here), [@00_fff0](https://x.com/00_fff0), [@rotejin](https://x.com/rotejin), [@yeemio](https://x.com/yeemio), [@hakanorens](https://x.com/hakanorens), [@wilianzilv](https://x.com/wilianzilv), [@jl19831113](https://x.com/jl19831113), [@routeking_](https://x.com/routeking_), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@JoshKarasik](https://x.com/JoshKarasik), [@tanabe_fragm](https://x.com/tanabe_fragm), [@h_tambareni](https://x.com/h_tambareni), [@pa_pa_cat](https://x.com/pa_pa_cat), [@kimura_0314](https://x.com/kimura_0314), [@koyuri1900](https://x.com/koyuri1900), [@ftsyus](https://x.com/ftsyus), [@nonclerr](https://x.com/nonclerr), [@DanielZambrini](https://x.com/DanielZambrini), [@DaLucasGonzalez](https://x.com/DaLucasGonzalez), [@SudoGundem](https://x.com/SudoGundem), [@cosmoscharf](https://x.com/cosmoscharf), [@CoderRw11326](https://x.com/CoderRw11326), [@Solidlod](https://x.com/Solidlod), [@rutgermegahertz](https://x.com/rutgermegahertz), [@AllenSherrod](https://x.com/AllenSherrod), [@VizRecap](https://x.com/VizRecap), [@iqbalsurya_p](https://x.com/iqbalsurya_p), [@andreeliasdev](https://x.com/andreeliasdev), [@cesargdm](https://x.com/cesargdm), [@CipherJC](https://x.com/CipherJC), [@histaarmy](https://x.com/histaarmy), [@ZazaGDev](https://x.com/ZazaGDev), [@rohit3a](https://x.com/rohit3a), [@mkeremturhan](https://x.com/mkeremturhan), [@the_romaniuk](https://x.com/the_romaniuk), [@rockpoppocom](https://x.com/rockpoppocom), [@MrV_777](https://x.com/MrV_777), [@Sajin_Chandran2](https://x.com/Sajin_Chandran2), [@travelerkitty](https://x.com/travelerkitty), [@HomuHomu833](https://x.com/HomuHomu833), [@Jeremybtc](https://x.com/Jeremybtc), [@koneeek](https://x.com/koneeek), [@AravSrinivas](https://x.com/AravSrinivas), [@xcfg](https://x.com/xcfg), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@boilerplatedev](https://x.com/boilerplatedev), [@studio_yebisu](https://x.com/studio_yebisu), [@vfxproxima](https://x.com/vfxproxima), [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ), [@FilmJouno](https://x.com/FilmJouno), [@hasanimer](https://x.com/hasanimer), [@FahrettinAltay_](https://x.com/FahrettinAltay_), [@SujinBuilds](https://x.com/SujinBuilds), [@Haruk9an](https://x.com/Haruk9an), [@sobedominik](https://x.com/sobedominik), [@j_h_h_3](https://x.com/j_h_h_3), [@LexnLin](https://x.com/LexnLin), [@loktar00](https://x.com/loktar00), [@Octoberry](https://x.com/Octoberry), [@MrAndy](https://x.com/MrAndy), [@premwomp](https://x.com/premwomp), [@Ltlisgood](https://x.com/Ltlisgood), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@TokenGremlin](https://x.com/TokenGremlin), [@Rubzem](https://x.com/Rubzem), [@ItsMeTazzDev](https://x.com/ItsMeTazzDev), [@prasenx](https://x.com/prasenx), [@sankitdev](https://x.com/sankitdev), [@aniketjart](https://x.com/aniketjart), [@madeitallback](https://x.com/madeitallback), [@rohitgrowth](https://x.com/rohitgrowth), [@RoundtableSpace](https://x.com/RoundtableSpace), [@arshi_mohib](https://x.com/arshi_mohib), [@tonarino4chan](https://x.com/tonarino4chan), [@0xKapri](https://x.com/0xKapri), [@kurotoppo](https://x.com/kurotoppo), [@akiyoshisan](https://x.com/akiyoshisan), [@PUNPUNinuhime](https://x.com/PUNPUNinuhime), [@Flikore](https://x.com/Flikore), [@afonsoG77](https://x.com/afonsoG77), [@vibeeval](https://x.com/vibeeval), [@MemesVsMachine](https://x.com/MemesVsMachine), [@MaAyyoub](https://x.com/MaAyyoub), [@learningLaJapan](https://x.com/learningLaJapan), [@kiAI_stable](https://x.com/kiAI_stable), [@xIrissy](https://x.com/xIrissy), [@axultan](https://x.com/axultan), [@haskologlu](https://x.com/haskologlu), [@internetphysics](https://x.com/internetphysics), [@ozansihay](https://x.com/ozansihay), [@0xaditin](https://x.com/0xaditin), [@SzymonDziak](https://x.com/SzymonDziak), [@BillVikingPNW](https://x.com/BillVikingPNW), [@BttpTo90804](https://x.com/BttpTo90804), [@takataka322018](https://x.com/takataka322018), [@neco1751662](https://x.com/neco1751662), [@NymkinGame](https://x.com/NymkinGame), [@pokekuma2021256](https://x.com/pokekuma2021256), [@almimeister](https://x.com/almimeister), [@ericshayhoward](https://x.com/ericshayhoward), [@abderrahmen_g](https://x.com/abderrahmen_g), [@knbef_](https://x.com/knbef_), [@vaidikkv](https://x.com/vaidikkv), [@RobertJBye](https://x.com/RobertJBye), [@offsyntax](https://x.com/offsyntax), [@lanyihou](https://x.com/lanyihou), [@marceloeduardo](https://x.com/marceloeduardo), [@PSDWizzard](https://x.com/PSDWizzard), [@skunzu](https://x.com/skunzu), [@wilhelmsenchris](https://x.com/wilhelmsenchris), [@romulusxyz](https://x.com/romulusxyz), [@M__Houser](https://x.com/M__Houser), [@builditiwill](https://x.com/builditiwill), [@amaansyed27](https://x.com/amaansyed27), [@Dain0x](https://x.com/Dain0x), [@KKM279147382814](https://x.com/KKM279147382814), [@burakeatsreal](https://x.com/burakeatsreal), [@hridyaagrawal](https://x.com/hridyaagrawal), [@demonegoo](https://x.com/demonegoo), [@offxaii](https://x.com/offxaii), [@tangelov_1989](https://x.com/tangelov_1989), [@krea_ai](https://x.com/krea_ai), [@MeganTec](https://x.com/MeganTec), [@defisensei7](https://x.com/defisensei7), [@daniel_nguyenx](https://x.com/daniel_nguyenx), [@huyphamm85](https://x.com/huyphamm85), [@edsviewz](https://x.com/edsviewz), [@0xDragoonLab](https://x.com/0xDragoonLab), [@pooyan_btc](https://x.com/pooyan_btc), [@BrenBuilds](https://x.com/BrenBuilds), [@boxobuilds](https://x.com/boxobuilds), [@MikeVillari](https://x.com/MikeVillari), [@shawntenam](https://x.com/shawntenam), [@joeyrichxrds](https://x.com/joeyrichxrds), [@tuzuminami](https://x.com/tuzuminami), [@realmrolympian](https://x.com/realmrolympian), [@norah_ai406](https://x.com/norah_ai406), [@kaorika_orika](https://x.com/kaorika_orika), [@iliazolotukhin](https://x.com/iliazolotukhin), [@horimacher](https://x.com/horimacher), [@boo2ai](https://x.com/boo2ai), [@ai_fudosan_ai](https://x.com/ai_fudosan_ai), [@natsu_tech_mom](https://x.com/natsu_tech_mom), [@nonbiri_AI](https://x.com/nonbiri_AI), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@shota7180](https://x.com/shota7180), [@29meat_ai](https://x.com/29meat_ai), [@TheHolidayAi](https://x.com/TheHolidayAi), [@CuriousOne_01](https://x.com/CuriousOne_01), [@alexmichael](https://x.com/alexmichael), [@snJHYZ0N0STl823](https://x.com/snJHYZ0N0STl823), [@taiyop](https://x.com/taiyop), [@mirudakeai](https://x.com/mirudakeai), [@miniii_codes](https://x.com/miniii_codes), [@artistdaddy](https://x.com/artistdaddy), [@pradeepXkapoor](https://x.com/pradeepXkapoor), [@DRPC777](https://x.com/DRPC777), [@qavhel](https://x.com/qavhel), [@dawgoncoc](https://x.com/dawgoncoc), [@capitolinogames](https://x.com/capitolinogames), [@ARTiV3RSE](https://x.com/ARTiV3RSE), [@tr_shaimaa](https://x.com/tr_shaimaa), [@1024DevHub](https://x.com/1024DevHub), [@Keledan](https://x.com/Keledan), [@yu_hito_00](https://x.com/yu_hito_00), [@merryz_everyday](https://x.com/merryz_everyday), [@0xEronn](https://x.com/0xEronn), [@The_Guv](https://x.com/The_Guv), [@dhruvalgolakiya](https://x.com/dhruvalgolakiya), [@AyomipoOduntan](https://x.com/AyomipoOduntan), [@kazumarudrive](https://x.com/kazumarudrive), [@tcakroglu](https://x.com/tcakroglu), [@manxlab](https://x.com/manxlab), [@rewind02](https://x.com/rewind02), [@Dipper_pol](https://x.com/Dipper_pol), [@tessmoro](https://x.com/tessmoro), [@aytyen](https://x.com/aytyen), [@defimeron](https://x.com/defimeron), [@0X_Vetra](https://x.com/0X_Vetra), [@Runexbt](https://x.com/Runexbt), [@Zyphorrl](https://x.com/Zyphorrl), [@devaly3n](https://x.com/devaly3n), [@JustMicrock](https://x.com/JustMicrock), [@thehypedotnews](https://x.com/thehypedotnews), [@thewahkeen](https://x.com/thewahkeen), [@bozurik](https://x.com/bozurik), [@BuiltByMarKy](https://x.com/BuiltByMarKy), [@bossriceshark](https://x.com/bossriceshark), [@psnpotato](https://x.com/psnpotato), [@Jackson77li](https://x.com/Jackson77li), [@nobanashi2023](https://x.com/nobanashi2023), [@OrbitSpazzy](https://x.com/OrbitSpazzy), [@koher](https://x.com/koher), [@DanSanchez](https://x.com/DanSanchez), [@_iducanh](https://x.com/_iducanh), [@greenhill_pharm](https://x.com/greenhill_pharm), [@nathanvsn12](https://x.com/nathanvsn12), [@_pingcheng](https://x.com/_pingcheng), [@frog_tadano](https://x.com/frog_tadano), [@theoscompute](https://x.com/theoscompute), [@YoRuHub](https://x.com/YoRuHub), [@Cayden970207](https://x.com/Cayden970207), [@gin1910410](https://x.com/gin1910410), [@rafagandiab2b](https://x.com/rafagandiab2b), [@sibyog13](https://x.com/sibyog13), [@OmedVibeCodes](https://x.com/OmedVibeCodes), [@albertoomagno](https://x.com/albertoomagno), [@krishhgg](https://x.com/krishhgg), [@cuichunxue1984](https://x.com/cuichunxue1984), [@jhello26](https://x.com/jhello26), [@Kujar3](https://x.com/Kujar3), [@MangRBLX](https://x.com/MangRBLX), [@aihelper_1](https://x.com/aihelper_1), [@manimaniDay](https://x.com/manimaniDay), [@monocotyan](https://x.com/monocotyan), [@MoneyPlaneIdol](https://x.com/MoneyPlaneIdol), [@Tekgu92](https://x.com/Tekgu92), [@kitsutoma1345](https://x.com/kitsutoma1345), [@yzr_koba](https://x.com/yzr_koba), [@n_wunderlich_](https://x.com/n_wunderlich_), [@FarzyGee](https://x.com/FarzyGee), [@RealDistol](https://x.com/RealDistol), [@szounft](https://x.com/szounft), [@hewarsaber](https://x.com/hewarsaber), [@mr_igor_sanz](https://x.com/mr_igor_sanz), [@terhechte](https://x.com/terhechte), [@dhaniyaluu](https://x.com/dhaniyaluu), [@DhruvvSaroha](https://x.com/DhruvvSaroha), [@chafsnaceri](https://x.com/chafsnaceri), [@augiebarr](https://x.com/augiebarr), [@insidethekumo](https://x.com/insidethekumo), [@holyliquidd](https://x.com/holyliquidd), [@psymike12](https://x.com/psymike12), [@primalpaul](https://x.com/primalpaul), [@Tim_LB](https://x.com/Tim_LB), [@HosamAPK](https://x.com/HosamAPK), [@mindblown_ai](https://x.com/mindblown_ai), [@mkrupinski](https://x.com/mkrupinski), [@iamfounder_](https://x.com/iamfounder_), [@flxrnc](https://x.com/flxrnc), [@_justanengineer](https://x.com/_justanengineer), [@bigbroGPT](https://x.com/bigbroGPT), [@Turner_exe](https://x.com/Turner_exe), [@cristicrtu](https://x.com/cristicrtu), [@bladevsworld](https://x.com/bladevsworld), [@BeardyBrandon](https://x.com/BeardyBrandon)
+[@chetaslua](https://x.com/chetaslua), [@marcthecreatorr](https://x.com/marcthecreatorr), [@LeeLinAI123](https://x.com/LeeLinAI123), [@lemomo_ai](https://x.com/lemomo_ai), [@lucian__03](https://x.com/lucian__03), [@intheworldofai](https://x.com/intheworldofai), [@RezAIT00](https://x.com/RezAIT00), [@Mr_Salio](https://x.com/Mr_Salio), [@ishuagra02](https://x.com/ishuagra02), [@anstapnever](https://x.com/anstapnever), [@notjazii](https://x.com/notjazii), [@SPAC89](https://x.com/SPAC89), [@vib3coded](https://x.com/vib3coded), [@pr0mptcat](https://x.com/pr0mptcat), [@RJasonHA](https://x.com/RJasonHA), [@j4kcdq](https://x.com/j4kcdq), [@GKev1n](https://x.com/GKev1n), [@RUTURAJ_ROCks](https://x.com/RUTURAJ_ROCks), [@shashin_bhaskar](https://x.com/shashin_bhaskar), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@0xRhinoX](https://x.com/0xRhinoX), [@0xOrionVega](https://x.com/0xOrionVega), [@AndrewOnXYZ](https://x.com/AndrewOnXYZ), [@N1njaCodex](https://x.com/N1njaCodex), [@masamunecode](https://x.com/masamunecode), [@0xCodder](https://x.com/0xCodder), [@semichenkko](https://x.com/semichenkko), [@zuvexxx](https://x.com/zuvexxx), [@exploraX_](https://x.com/exploraX_), [@Marlenuii](https://x.com/Marlenuii), [@Pulkit_Kudiwal](https://x.com/Pulkit_Kudiwal), [@leo114119](https://x.com/leo114119), [@shmopixbzn](https://x.com/shmopixbzn), [@0xbobaaa](https://x.com/0xbobaaa), [@JamesMalsawm](https://x.com/JamesMalsawm), [@realdrovex](https://x.com/realdrovex), [@AIMind_Ai](https://x.com/AIMind_Ai), [@andreysuperior](https://x.com/andreysuperior), [@nayuengin](https://x.com/nayuengin), [@AmirMushich](https://x.com/AmirMushich), [@jaimintf](https://x.com/jaimintf), [@snicklink](https://x.com/snicklink), [@EmperorYTA](https://x.com/EmperorYTA), [@DamianoNotes](https://x.com/DamianoNotes), [@Dupxyz](https://x.com/Dupxyz), [@cammakingminds](https://x.com/cammakingminds), [@claudeai](https://x.com/claudeai), [@CuiMao](https://x.com/CuiMao), [@higgsfield_ai](https://x.com/higgsfield_ai), [@Leo_Elory](https://x.com/Leo_Elory), [@adilinthewild](https://x.com/adilinthewild), [@madmadhere](https://x.com/madmadhere), [@github](https://x.com/github), [@alexalbert__](https://x.com/alexalbert__), [@ezjones_here](https://news.ycombinator.com/user?id=ezjones_here), [@00_fff0](https://x.com/00_fff0), [@rotejin](https://x.com/rotejin), [@yeemio](https://x.com/yeemio), [@hakanorens](https://x.com/hakanorens), [@wilianzilv](https://x.com/wilianzilv), [@jl19831113](https://x.com/jl19831113), [@routeking_](https://x.com/routeking_), [@Kashiko_AIart](https://x.com/Kashiko_AIart), [@JoshKarasik](https://x.com/JoshKarasik), [@tanabe_fragm](https://x.com/tanabe_fragm), [@h_tambareni](https://x.com/h_tambareni), [@pa_pa_cat](https://x.com/pa_pa_cat), [@kimura_0314](https://x.com/kimura_0314), [@koyuri1900](https://x.com/koyuri1900), [@ftsyus](https://x.com/ftsyus), [@nonclerr](https://x.com/nonclerr), [@DanielZambrini](https://x.com/DanielZambrini), [@DaLucasGonzalez](https://x.com/DaLucasGonzalez), [@SudoGundem](https://x.com/SudoGundem), [@cosmoscharf](https://x.com/cosmoscharf), [@CoderRw11326](https://x.com/CoderRw11326), [@Solidlod](https://x.com/Solidlod), [@rutgermegahertz](https://x.com/rutgermegahertz), [@AllenSherrod](https://x.com/AllenSherrod), [@VizRecap](https://x.com/VizRecap), [@iqbalsurya_p](https://x.com/iqbalsurya_p), [@andreeliasdev](https://x.com/andreeliasdev), [@cesargdm](https://x.com/cesargdm), [@CipherJC](https://x.com/CipherJC), [@histaarmy](https://x.com/histaarmy), [@ZazaGDev](https://x.com/ZazaGDev), [@rohit3a](https://x.com/rohit3a), [@mkeremturhan](https://x.com/mkeremturhan), [@the_romaniuk](https://x.com/the_romaniuk), [@rockpoppocom](https://x.com/rockpoppocom), [@MrV_777](https://x.com/MrV_777), [@Sajin_Chandran2](https://x.com/Sajin_Chandran2), [@travelerkitty](https://x.com/travelerkitty), [@HomuHomu833](https://x.com/HomuHomu833), [@Jeremybtc](https://x.com/Jeremybtc), [@koneeek](https://x.com/koneeek), [@AravSrinivas](https://x.com/AravSrinivas), [@xcfg](https://x.com/xcfg), [@MiraMusic_AI](https://x.com/MiraMusic_AI), [@boilerplatedev](https://x.com/boilerplatedev), [@studio_yebisu](https://x.com/studio_yebisu), [@vfxproxima](https://x.com/vfxproxima), [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ), [@FilmJouno](https://x.com/FilmJouno), [@hasanimer](https://x.com/hasanimer), [@FahrettinAltay_](https://x.com/FahrettinAltay_), [@SujinBuilds](https://x.com/SujinBuilds), [@Haruk9an](https://x.com/Haruk9an), [@sobedominik](https://x.com/sobedominik), [@j_h_h_3](https://x.com/j_h_h_3), [@LexnLin](https://x.com/LexnLin), [@loktar00](https://x.com/loktar00), [@Octoberry](https://x.com/Octoberry), [@MrAndy](https://x.com/MrAndy), [@premwomp](https://x.com/premwomp), [@Ltlisgood](https://x.com/Ltlisgood), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@TokenGremlin](https://x.com/TokenGremlin), [@Rubzem](https://x.com/Rubzem), [@ItsMeTazzDev](https://x.com/ItsMeTazzDev), [@prasenx](https://x.com/prasenx), [@sankitdev](https://x.com/sankitdev), [@aniketjart](https://x.com/aniketjart), [@madeitallback](https://x.com/madeitallback), [@rohitgrowth](https://x.com/rohitgrowth), [@RoundtableSpace](https://x.com/RoundtableSpace), [@arshi_mohib](https://x.com/arshi_mohib), [@tonarino4chan](https://x.com/tonarino4chan), [@0xKapri](https://x.com/0xKapri), [@kurotoppo](https://x.com/kurotoppo), [@akiyoshisan](https://x.com/akiyoshisan), [@PUNPUNinuhime](https://x.com/PUNPUNinuhime), [@Flikore](https://x.com/Flikore), [@afonsoG77](https://x.com/afonsoG77), [@vibeeval](https://x.com/vibeeval), [@MemesVsMachine](https://x.com/MemesVsMachine), [@MaAyyoub](https://x.com/MaAyyoub), [@learningLaJapan](https://x.com/learningLaJapan), [@kiAI_stable](https://x.com/kiAI_stable), [@xIrissy](https://x.com/xIrissy), [@axultan](https://x.com/axultan), [@haskologlu](https://x.com/haskologlu), [@internetphysics](https://x.com/internetphysics), [@ozansihay](https://x.com/ozansihay), [@0xaditin](https://x.com/0xaditin), [@SzymonDziak](https://x.com/SzymonDziak), [@BillVikingPNW](https://x.com/BillVikingPNW), [@BttpTo90804](https://x.com/BttpTo90804), [@takataka322018](https://x.com/takataka322018), [@neco1751662](https://x.com/neco1751662), [@NymkinGame](https://x.com/NymkinGame), [@pokekuma2021256](https://x.com/pokekuma2021256), [@almimeister](https://x.com/almimeister), [@ericshayhoward](https://x.com/ericshayhoward), [@abderrahmen_g](https://x.com/abderrahmen_g), [@knbef_](https://x.com/knbef_), [@vaidikkv](https://x.com/vaidikkv), [@RobertJBye](https://x.com/RobertJBye), [@offsyntax](https://x.com/offsyntax), [@lanyihou](https://x.com/lanyihou), [@marceloeduardo](https://x.com/marceloeduardo), [@PSDWizzard](https://x.com/PSDWizzard), [@skunzu](https://x.com/skunzu), [@wilhelmsenchris](https://x.com/wilhelmsenchris), [@romulusxyz](https://x.com/romulusxyz), [@M__Houser](https://x.com/M__Houser), [@builditiwill](https://x.com/builditiwill), [@amaansyed27](https://x.com/amaansyed27), [@Dain0x](https://x.com/Dain0x), [@KKM279147382814](https://x.com/KKM279147382814), [@burakeatsreal](https://x.com/burakeatsreal), [@hridyaagrawal](https://x.com/hridyaagrawal), [@demonegoo](https://x.com/demonegoo), [@offxaii](https://x.com/offxaii), [@tangelov_1989](https://x.com/tangelov_1989), [@krea_ai](https://x.com/krea_ai), [@MeganTec](https://x.com/MeganTec), [@defisensei7](https://x.com/defisensei7), [@daniel_nguyenx](https://x.com/daniel_nguyenx), [@huyphamm85](https://x.com/huyphamm85), [@edsviewz](https://x.com/edsviewz), [@0xDragoonLab](https://x.com/0xDragoonLab), [@pooyan_btc](https://x.com/pooyan_btc), [@BrenBuilds](https://x.com/BrenBuilds), [@boxobuilds](https://x.com/boxobuilds), [@MikeVillari](https://x.com/MikeVillari), [@shawntenam](https://x.com/shawntenam), [@joeyrichxrds](https://x.com/joeyrichxrds), [@tuzuminami](https://x.com/tuzuminami), [@realmrolympian](https://x.com/realmrolympian), [@norah_ai406](https://x.com/norah_ai406), [@kaorika_orika](https://x.com/kaorika_orika), [@iliazolotukhin](https://x.com/iliazolotukhin), [@horimacher](https://x.com/horimacher), [@boo2ai](https://x.com/boo2ai), [@ai_fudosan_ai](https://x.com/ai_fudosan_ai), [@natsu_tech_mom](https://x.com/natsu_tech_mom), [@nonbiri_AI](https://x.com/nonbiri_AI), [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru), [@shota7180](https://x.com/shota7180), [@29meat_ai](https://x.com/29meat_ai), [@TheHolidayAi](https://x.com/TheHolidayAi), [@CuriousOne_01](https://x.com/CuriousOne_01), [@alexmichael](https://x.com/alexmichael), [@snJHYZ0N0STl823](https://x.com/snJHYZ0N0STl823), [@taiyop](https://x.com/taiyop), [@mirudakeai](https://x.com/mirudakeai), [@miniii_codes](https://x.com/miniii_codes), [@artistdaddy](https://x.com/artistdaddy), [@pradeepXkapoor](https://x.com/pradeepXkapoor), [@DRPC777](https://x.com/DRPC777), [@qavhel](https://x.com/qavhel), [@dawgoncoc](https://x.com/dawgoncoc), [@capitolinogames](https://x.com/capitolinogames), [@ARTiV3RSE](https://x.com/ARTiV3RSE), [@tr_shaimaa](https://x.com/tr_shaimaa), [@1024DevHub](https://x.com/1024DevHub), [@Keledan](https://x.com/Keledan), [@yu_hito_00](https://x.com/yu_hito_00), [@merryz_everyday](https://x.com/merryz_everyday), [@0xEronn](https://x.com/0xEronn), [@The_Guv](https://x.com/The_Guv), [@dhruvalgolakiya](https://x.com/dhruvalgolakiya), [@AyomipoOduntan](https://x.com/AyomipoOduntan), [@kazumarudrive](https://x.com/kazumarudrive), [@tcakroglu](https://x.com/tcakroglu), [@manxlab](https://x.com/manxlab), [@rewind02](https://x.com/rewind02), [@Dipper_pol](https://x.com/Dipper_pol), [@tessmoro](https://x.com/tessmoro), [@aytyen](https://x.com/aytyen), [@defimeron](https://x.com/defimeron), [@0X_Vetra](https://x.com/0X_Vetra), [@Runexbt](https://x.com/Runexbt), [@Zyphorrl](https://x.com/Zyphorrl), [@devaly3n](https://x.com/devaly3n), [@JustMicrock](https://x.com/JustMicrock), [@thehypedotnews](https://x.com/thehypedotnews), [@thewahkeen](https://x.com/thewahkeen), [@bozurik](https://x.com/bozurik), [@BuiltByMarKy](https://x.com/BuiltByMarKy), [@bossriceshark](https://x.com/bossriceshark), [@psnpotato](https://x.com/psnpotato), [@Jackson77li](https://x.com/Jackson77li), [@nobanashi2023](https://x.com/nobanashi2023), [@OrbitSpazzy](https://x.com/OrbitSpazzy), [@koher](https://x.com/koher), [@DanSanchez](https://x.com/DanSanchez), [@_iducanh](https://x.com/_iducanh), [@greenhill_pharm](https://x.com/greenhill_pharm), [@nathanvsn12](https://x.com/nathanvsn12), [@_pingcheng](https://x.com/_pingcheng), [@frog_tadano](https://x.com/frog_tadano), [@theoscompute](https://x.com/theoscompute), [@YoRuHub](https://x.com/YoRuHub), [@Cayden970207](https://x.com/Cayden970207), [@gin1910410](https://x.com/gin1910410), [@rafagandiab2b](https://x.com/rafagandiab2b), [@sibyog13](https://x.com/sibyog13), [@OmedVibeCodes](https://x.com/OmedVibeCodes), [@albertoomagno](https://x.com/albertoomagno), [@krishhgg](https://x.com/krishhgg), [@cuichunxue1984](https://x.com/cuichunxue1984), [@jhello26](https://x.com/jhello26), [@Kujar3](https://x.com/Kujar3), [@MangRBLX](https://x.com/MangRBLX), [@aihelper_1](https://x.com/aihelper_1), [@manimaniDay](https://x.com/manimaniDay), [@monocotyan](https://x.com/monocotyan), [@MoneyPlaneIdol](https://x.com/MoneyPlaneIdol), [@Tekgu92](https://x.com/Tekgu92), [@kitsutoma1345](https://x.com/kitsutoma1345), [@yzr_koba](https://x.com/yzr_koba), [@n_wunderlich_](https://x.com/n_wunderlich_), [@FarzyGee](https://x.com/FarzyGee), [@RealDistol](https://x.com/RealDistol), [@szounft](https://x.com/szounft), [@hewarsaber](https://x.com/hewarsaber), [@mr_igor_sanz](https://x.com/mr_igor_sanz), [@terhechte](https://x.com/terhechte), [@dhaniyaluu](https://x.com/dhaniyaluu), [@DhruvvSaroha](https://x.com/DhruvvSaroha), [@chafsnaceri](https://x.com/chafsnaceri), [@augiebarr](https://x.com/augiebarr), [@insidethekumo](https://x.com/insidethekumo), [@holyliquidd](https://x.com/holyliquidd), [@psymike12](https://x.com/psymike12), [@primalpaul](https://x.com/primalpaul), [@Tim_LB](https://x.com/Tim_LB), [@HosamAPK](https://x.com/HosamAPK), [@mindblown_ai](https://x.com/mindblown_ai), [@mkrupinski](https://x.com/mkrupinski), [@iamfounder_](https://x.com/iamfounder_), [@flxrnc](https://x.com/flxrnc), [@_justanengineer](https://x.com/_justanengineer), [@bigbroGPT](https://x.com/bigbroGPT), [@Turner_exe](https://x.com/Turner_exe), [@cristicrtu](https://x.com/cristicrtu), [@bladevsworld](https://x.com/bladevsworld), [@BeardyBrandon](https://x.com/BeardyBrandon), [@iantic3d](https://x.com/iantic3d), [@NiphermeDave](https://x.com/NiphermeDave), [@KanaWorks_AI](https://x.com/KanaWorks_AI), [@JohnKlerAI](https://x.com/JohnKlerAI), [@livelaughgreg](https://x.com/livelaughgreg), [@AIPRE_GALLOP](https://x.com/AIPRE_GALLOP), [@AnAIRenaissance](https://x.com/AnAIRenaissance), [@niramayo2096](https://x.com/niramayo2096), [@christoph_roh](https://x.com/christoph_roh), [@azakhary](https://x.com/azakhary), [@Diesol](https://x.com/Diesol), [@thesekinah](https://x.com/thesekinah), [@EnvolDev](https://x.com/EnvolDev), [@aadrivv_](https://x.com/aadrivv_), [@ksy8624](https://x.com/ksy8624), [@Thorn_luxury](https://x.com/Thorn_luxury), [@tj3CaLeQ0IUxlhx](https://x.com/tj3CaLeQ0IUxlhx), [@futatabi_rojode](https://x.com/futatabi_rojode), [@barisgcynr](https://x.com/barisgcynr), [@ArenaSiegeGame](https://x.com/ArenaSiegeGame), [@MaxCasu](https://x.com/MaxCasu), [@miyayu_jp](https://x.com/miyayu_jp), [@imjustnewatai](https://x.com/imjustnewatai), [@loshmi](https://x.com/loshmi), [@Lionieio](https://x.com/Lionieio), [@learnbyIsmail](https://x.com/learnbyIsmail), [@ElevenCreative](https://x.com/ElevenCreative), [@lumpusai](https://x.com/lumpusai), [@AIPlayerDayu](https://x.com/AIPlayerDayu), [@AshizawaKamome](https://x.com/AshizawaKamome), [@synergyproduct5](https://x.com/synergyproduct5), [@Aventurinedre_m](https://x.com/Aventurinedre_m), [@Lourdy_PIERRE](https://x.com/Lourdy_PIERRE), [@_Tony_TT_](https://x.com/_Tony_TT_), [@Tito_Kiragu](https://x.com/Tito_Kiragu), [@michail_bul](https://x.com/michail_bul), [@lima9910](https://x.com/lima9910), [@Oasiszn](https://x.com/Oasiszn), [@agentgid](https://x.com/agentgid), [@capajj](https://x.com/capajj), [@nevesbdev](https://x.com/nevesbdev), [@Brandondoyle](https://x.com/Brandondoyle), [@SnooptyX](https://x.com/SnooptyX), [@charliejhills](https://x.com/charliejhills), [@9nty_official](https://x.com/9nty_official), [@buildwithmikee](https://x.com/buildwithmikee), [@kachersoft](https://x.com/kachersoft), [@theLazyLuigi](https://x.com/theLazyLuigi), [@babo_dark](https://x.com/babo_dark), [@BigAL1486](https://x.com/BigAL1486), [@adam_rosler](https://x.com/adam_rosler), [@0xKense1](https://x.com/0xKense1), [@ForkedPush](https://x.com/ForkedPush), [@DeepAI](https://x.com/DeepAI), [@42Ohms](https://x.com/42Ohms), [@BenjaminDEKR](https://x.com/BenjaminDEKR), [@titepommee](https://x.com/titepommee), [@jeffbruchado](https://x.com/jeffbruchado), [@ratelimited_](https://x.com/ratelimited_), [@DevoidSloth](https://x.com/DevoidSloth), [@BackshotsFGC](https://x.com/BackshotsFGC), [@maymunakli](https://x.com/maymunakli), [@NGBxShpend](https://x.com/NGBxShpend), [@bijanbowen](https://x.com/bijanbowen), [@UBTaylor](https://x.com/UBTaylor), [@0xVitalya](https://x.com/0xVitalya), [@10thusername](https://x.com/10thusername), [@jensmansfeld](https://x.com/jensmansfeld), [@blakthor0](https://x.com/blakthor0), [@AyontMe](https://x.com/AyontMe), [@dresnite](https://x.com/dresnite), [@hazem_ozmen](https://x.com/hazem_ozmen), [@Shuo_C](https://x.com/Shuo_C), [@suriadesign](https://x.com/suriadesign), [@acevail_](https://x.com/acevail_), [@wisefool](https://x.com/wisefool), [@hammertime_one](https://x.com/hammertime_one), [@C_Revul](https://x.com/C_Revul), [@constechDev](https://x.com/constechDev), [@cufaloza](https://x.com/cufaloza), [@HaloEsports](https://x.com/HaloEsports), [@MengTo](https://x.com/MengTo), [@minzutv](https://x.com/minzutv), [@dhinckley](https://x.com/dhinckley), [@freaktopusWho](https://x.com/freaktopusWho), [@dharmautomo](https://x.com/dharmautomo), [@robertocamber2](https://x.com/robertocamber2), [@Untethered_X](https://x.com/Untethered_X), [@Tattsu_0722](https://x.com/Tattsu_0722), [@Robin_QQQ](https://x.com/Robin_QQQ), [@EmrecanGulay](https://x.com/EmrecanGulay), [@bigironchris](https://x.com/bigironchris), [@numankarakas_](https://x.com/numankarakas_), [@uthgames](https://x.com/uthgames), [@Nightowl_Vt](https://x.com/Nightowl_Vt), [@volkopat2](https://news.ycombinator.com/user?id=volkopat2), [@tc_lnx](https://x.com/tc_lnx), [@saro_vivek](https://x.com/saro_vivek), [@0xvosss](https://x.com/0xvosss)
 
 出典の訂正や削除のご依頼は Issue でお知らせください。
 
